@@ -1,0 +1,1220 @@
+[
+  {
+    "id": "ma-chelmsford-country-club",
+    "name": "Chelmsford Country Club",
+    "address": null,
+    "town": "Chelmsford",
+    "state": "MA",
+    "zip": null,
+    "lat": 42.5911,
+    "lng": -71.3556,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "chelmsford-country-club",
+      "facilityIds": [
+        5723
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://chelmsford-country-club.book.teeitup.golf/"
+    },
+    "booking_url": "https://chelmsford-country-club.book.teeitup.golf/",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup {\"alias\":\"chelmsford-country-club\",\"facilityIds\":[5723],\"timeZone\":\"America/New_York\",\"bookingUrl\":\"https://chelmsford-country-club.book.teeitup.golf/\"}"
+  },
+  {
+    "id": "ma-chicopee-country-club",
+    "name": "Chicopee Country Club",
+    "address": null,
+    "town": "Chicopee",
+    "state": "MA",
+    "zip": null,
+    "lat": 42.17198,
+    "lng": -72.5896,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "chicopee-country-club",
+      "facilityIds": [
+        5659
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://chicopee-country-club.book.teeitup.golf/"
+    },
+    "booking_url": "https://chicopee-country-club.book.teeitup.golf/",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup {\"alias\":\"chicopee-country-club\",\"facilityIds\":[5659],\"timeZone\":\"America/New_York\",\"bookingUrl\":\"https://chicopee-country-club.book.teeitup.golf/\"}"
+  },
+  {
+    "id": "ma-little-harbor-golf-club",
+    "name": "Little Harbor Golf Club",
+    "address": null,
+    "town": "Wareham",
+    "state": "MA",
+    "zip": null,
+    "lat": 41.7541,
+    "lng": -70.7116,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "little-harbor-country-club",
+      "facilityIds": [
+        11466
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://little-harbor-country-club.book.teeitup.golf/"
+    },
+    "booking_url": "https://little-harbor-country-club.book.teeitup.golf/",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup {\"alias\":\"little-harbor-country-club\",\"facilityIds\":[11466],\"timeZone\":\"America/New_York\",\"bookingUrl\":\"https://little-harbor-country-club.book.teeitup.golf/\"}"
+  },
+  {
+    "id": "ma-merrimack-valley-golf-course",
+    "name": "Merrimack Valley Golf Course",
+    "address": null,
+    "town": "Methuen",
+    "state": "MA",
+    "zip": null,
+    "lat": 42.728,
+    "lng": -71.181,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "merrimack-valley-golf-club",
+      "facilityIds": [
+        16619
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://merrimack-valley-golf-club.book.teeitup.golf/"
+    },
+    "booking_url": "https://merrimack-valley-golf-club.book.teeitup.golf/",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup {\"alias\":\"merrimack-valley-golf-club\",\"facilityIds\":[16619],\"timeZone\":\"America/New_York\",\"bookingUrl\":\"https://merrimack-valley-golf-club.book.teeitup.golf/\"}"
+  },
+  {
+    "id": "ma-olde-scotland-links",
+    "name": "Olde Scotland Links",
+    "address": null,
+    "town": "Bridgewater",
+    "state": "MA",
+    "zip": null,
+    "lat": 41.9823,
+    "lng": -70.97255,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "7c60cf72-5f0a-45cc-bfcb-2075f12c45ab",
+      "facilityIds": [
+        15419
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://7c60cf72-5f0a-45cc-bfcb-2075f12c45ab.book.teeitup.com/"
+    },
+    "booking_url": "https://7c60cf72-5f0a-45cc-bfcb-2075f12c45ab.book.teeitup.com/",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup {\"alias\":\"7c60cf72-5f0a-45cc-bfcb-2075f12c45ab\",\"facilityIds\":[15419],\"timeZone\":\"America/New_York\",\"bookingUrl\":\"https://7c60cf72-5f0a-45cc-bfcb-2075f12c45ab.book.teeitup.com/\"}"
+  },
+  {
+    "id": "ma-stoneham-oaks-golf-course",
+    "name": "Stoneham Oaks Golf Course",
+    "address": null,
+    "town": "Stoneham",
+    "state": "MA",
+    "zip": null,
+    "lat": 42.4828,
+    "lng": -71.0978,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "stoneham-oaks-golf-course",
+      "facilityIds": [
+        13987
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://stoneham-oaks-golf-course.book.teeitup.golf/"
+    },
+    "booking_url": "https://stoneham-oaks-golf-course.book.teeitup.golf/",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup {\"alias\":\"stoneham-oaks-golf-course\",\"facilityIds\":[13987],\"timeZone\":\"America/New_York\",\"bookingUrl\":\"https://stoneham-oaks-golf-course.book.teeitup.golf/\"}"
+  },
+  {
+    "id": "ma-unicorn-golf-course",
+    "name": "Unicorn Golf Course",
+    "address": null,
+    "town": "Stoneham",
+    "state": "MA",
+    "zip": null,
+    "lat": 42.4828,
+    "lng": -71.0978,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "unicorn-golf-course",
+      "facilityIds": [
+        13988
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://unicorn-golf-course.book.teeitup.golf/"
+    },
+    "booking_url": "https://unicorn-golf-course.book.teeitup.golf/",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup {\"alias\":\"unicorn-golf-course\",\"facilityIds\":[13988],\"timeZone\":\"America/New_York\",\"bookingUrl\":\"https://unicorn-golf-course.book.teeitup.golf/\"}"
+  },
+  {
+    "id": "ma-waverly-oaks-golf-club",
+    "name": "Waverly Oaks Golf Club",
+    "address": null,
+    "town": "Plymouth",
+    "state": "MA",
+    "zip": null,
+    "lat": 41.94643,
+    "lng": -70.67023,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "waverly-oaks-golf-club",
+      "facilityIds": [
+        6345
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://waverly-oaks-golf-club.book.teeitup.golf/"
+    },
+    "booking_url": "https://waverly-oaks-golf-club.book.teeitup.golf/",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup {\"alias\":\"waverly-oaks-golf-club\",\"facilityIds\":[6345],\"timeZone\":\"America/New_York\",\"bookingUrl\":\"https://waverly-oaks-golf-club.book.teeitup.golf/\"}"
+  },
+  {
+    "id": "ma-agawam-municipal-golf-course",
+    "name": "Agawam Municipal Golf Course",
+    "address": null,
+    "town": "Agawam",
+    "state": "MA",
+    "zip": null,
+    "lat": 42.0702,
+    "lng": -72.6227,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "agawam-municipal-golf-course",
+      "facilityIds": [
+        8592
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://agawam-municipal-golf-course.book.teeitup.golf/"
+    },
+    "booking_url": "https://agawam-municipal-golf-course.book.teeitup.golf/",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup {\"alias\":\"agawam-municipal-golf-course\",\"facilityIds\":[8592],\"timeZone\":\"America/New_York\",\"bookingUrl\":\"https://agawam-municipal-golf-course.book.teeitup.golf/\"}"
+  },
+  {
+    "id": "ma-braintree-municipal-golf-course",
+    "name": "Braintree Municipal Golf Course",
+    "address": null,
+    "town": "Braintree",
+    "state": "MA",
+    "zip": null,
+    "lat": 42.19465,
+    "lng": -71.04275,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "braintree-municipal-golf-course",
+      "facilityIds": [
+        16026
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://braintree-municipal-golf-course.book.teeitup.golf/"
+    },
+    "booking_url": "https://braintree-municipal-golf-course.book.teeitup.golf/",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup {\"alias\":\"braintree-municipal-golf-course\",\"facilityIds\":[16026],\"timeZone\":\"America/New_York\",\"bookingUrl\":\"https://braintree-municipal-golf-course.book.teeitup.golf/\"}"
+  },
+  {
+    "id": "ma-the-brookside-club",
+    "name": "The Brookside Club",
+    "address": null,
+    "town": "Bourne",
+    "state": "MA",
+    "zip": null,
+    "lat": 41.7415,
+    "lng": -70.5998,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "the-brookside-club",
+      "facilityIds": [
+        5684
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://the-brookside-club.book.teeitup.golf/"
+    },
+    "booking_url": "https://the-brookside-club.book.teeitup.golf/",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup {\"alias\":\"the-brookside-club\",\"facilityIds\":[5684],\"timeZone\":\"America/New_York\",\"bookingUrl\":\"https://the-brookside-club.book.teeitup.golf/\"}"
+  },
+  {
+    "id": "ma-cranberry-valley-golf-course",
+    "name": "Cranberry Valley Golf Course",
+    "address": null,
+    "town": "Harwich",
+    "state": "MA",
+    "zip": null,
+    "lat": 41.7008,
+    "lng": -70.0579,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "cranberry-valley-golf-course",
+      "facilityIds": [
+        5212
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://cranberry-valley-golf-course.book.teeitup.golf/"
+    },
+    "booking_url": "https://cranberry-valley-golf-course.book.teeitup.golf/",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup {\"alias\":\"cranberry-valley-golf-course\",\"facilityIds\":[5212],\"timeZone\":\"America/New_York\",\"bookingUrl\":\"https://cranberry-valley-golf-course.book.teeitup.golf/\"}"
+  },
+  {
+    "id": "ma-gardner-municipal-golf-course",
+    "name": "Gardner Municipal Golf Course",
+    "address": null,
+    "town": "Gardner",
+    "state": "MA",
+    "zip": null,
+    "lat": 42.574,
+    "lng": -71.9898,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "gardner-municipal-golf-course",
+      "facilityIds": [
+        13110
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://gardner-municipal-golf-course.book.teeitup.golf/"
+    },
+    "booking_url": "https://gardner-municipal-golf-course.book.teeitup.golf/",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup {\"alias\":\"gardner-municipal-golf-course\",\"facilityIds\":[13110],\"timeZone\":\"America/New_York\",\"bookingUrl\":\"https://gardner-municipal-golf-course.book.teeitup.golf/\"}"
+  },
+  {
+    "id": "ma-hyannis-golf-course",
+    "name": "Hyannis Golf Course",
+    "address": null,
+    "town": "Hyannis",
+    "state": "MA",
+    "zip": null,
+    "lat": 41.6601,
+    "lng": -70.2967,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "hyannis-golf-club",
+      "facilityIds": [
+        5476
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://hyannis-golf-club.book.teeitup.golf/"
+    },
+    "booking_url": "https://hyannis-golf-club.book.teeitup.golf/",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup {\"alias\":\"hyannis-golf-club\",\"facilityIds\":[5476],\"timeZone\":\"America/New_York\",\"bookingUrl\":\"https://hyannis-golf-club.book.teeitup.golf/\"}"
+  },
+  {
+    "id": "ma-lakeville-country-club",
+    "name": "Lakeville Country Club",
+    "address": null,
+    "town": "Lakeville",
+    "state": "MA",
+    "zip": null,
+    "lat": 41.84165,
+    "lng": -70.95385,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "lakeville-country-club",
+      "facilityIds": [
+        6696
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://lakeville-country-club.book.teeitup.golf/"
+    },
+    "booking_url": "https://lakeville-country-club.book.teeitup.golf/",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup {\"alias\":\"lakeville-country-club\",\"facilityIds\":[6696],\"timeZone\":\"America/New_York\",\"bookingUrl\":\"https://lakeville-country-club.book.teeitup.golf/\"}"
+  },
+  {
+    "id": "ma-ledges-golf-club",
+    "name": "Ledges Golf Club",
+    "address": null,
+    "town": "South Hadley",
+    "state": "MA",
+    "zip": null,
+    "lat": 42.2375,
+    "lng": -72.5811,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "ledges-golf-club",
+      "facilityIds": [
+        4934
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://ledges-golf-club.book.teeitup.golf/"
+    },
+    "booking_url": "https://ledges-golf-club.book.teeitup.golf/",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup {\"alias\":\"ledges-golf-club\",\"facilityIds\":[4934],\"timeZone\":\"America/New_York\",\"bookingUrl\":\"https://ledges-golf-club.book.teeitup.golf/\"}"
+  },
+  {
+    "id": "ma-maynard-golf-course",
+    "name": "Maynard Golf Course",
+    "address": null,
+    "town": "Maynard",
+    "state": "MA",
+    "zip": null,
+    "lat": 42.4321,
+    "lng": -71.455,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "maynard-golf-course",
+      "facilityIds": [
+        15974
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://maynard-golf-course.book.teeitup.golf/"
+    },
+    "booking_url": "https://maynard-golf-course.book.teeitup.golf/",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup {\"alias\":\"maynard-golf-course\",\"facilityIds\":[15974],\"timeZone\":\"America/New_York\",\"bookingUrl\":\"https://maynard-golf-course.book.teeitup.golf/\"}"
+  },
+  {
+    "id": "ma-norwood-country-club",
+    "name": "Norwood Country Club",
+    "address": null,
+    "town": "Norwood",
+    "state": "MA",
+    "zip": null,
+    "lat": 42.1868,
+    "lng": -71.2033,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "norwood-country-club",
+      "facilityIds": [
+        5720
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://norwood-country-club.book.teeitup.golf/"
+    },
+    "booking_url": "https://norwood-country-club.book.teeitup.golf/",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup {\"alias\":\"norwood-country-club\",\"facilityIds\":[5720],\"timeZone\":\"America/New_York\",\"bookingUrl\":\"https://norwood-country-club.book.teeitup.golf/\"}"
+  },
+  {
+    "id": "ma-rockland-golf-course",
+    "name": "Rockland Golf Course",
+    "address": null,
+    "town": "Rockland",
+    "state": "MA",
+    "zip": null,
+    "lat": 42.1293,
+    "lng": -70.9133,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "rockland-golf-course",
+      "facilityIds": [
+        11063
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://rockland-golf-course.book.teeitup.golf/"
+    },
+    "booking_url": "https://rockland-golf-course.book.teeitup.golf/",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup {\"alias\":\"rockland-golf-course\",\"facilityIds\":[11063],\"timeZone\":\"America/New_York\",\"bookingUrl\":\"https://rockland-golf-course.book.teeitup.golf/\"}"
+  },
+  {
+    "id": "ma-sandwich-hollows-golf-club",
+    "name": "Sandwich Hollows Golf Club",
+    "address": null,
+    "town": "Sandwich",
+    "state": "MA",
+    "zip": null,
+    "lat": 41.7113,
+    "lng": -70.4775,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "sandwich-hollows-golf-club",
+      "facilityIds": [
+        11207
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://sandwich-hollows-golf-club.book.teeitup.golf/"
+    },
+    "booking_url": "https://sandwich-hollows-golf-club.book.teeitup.golf/",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup {\"alias\":\"sandwich-hollows-golf-club\",\"facilityIds\":[11207],\"timeZone\":\"America/New_York\",\"bookingUrl\":\"https://sandwich-hollows-golf-club.book.teeitup.golf/\"}"
+  },
+  {
+    "id": "ma-st-anne-country-club",
+    "name": "St. Anne Country Club",
+    "address": null,
+    "town": "Feeding Hills",
+    "state": "MA",
+    "zip": null,
+    "lat": 42.0718,
+    "lng": -72.6751,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "st-anne-country-club",
+      "facilityIds": [
+        13629
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://st-anne-country-club.book.teeitup.golf/"
+    },
+    "booking_url": "https://st-anne-country-club.book.teeitup.golf/",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup {\"alias\":\"st-anne-country-club\",\"facilityIds\":[13629],\"timeZone\":\"America/New_York\",\"bookingUrl\":\"https://st-anne-country-club.book.teeitup.golf/\"}"
+  },
+  {
+    "id": "ma-south-shore-country-club",
+    "name": "South Shore Country Club",
+    "address": null,
+    "town": "Hingham",
+    "state": "MA",
+    "zip": null,
+    "lat": 42.23315,
+    "lng": -70.89045,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "south-shore-country-club",
+      "facilityIds": [
+        4926
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://south-shore-country-club.book.teeitup.golf/"
+    },
+    "booking_url": "https://south-shore-country-club.book.teeitup.golf/",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup {\"alias\":\"south-shore-country-club\",\"facilityIds\":[4926],\"timeZone\":\"America/New_York\",\"bookingUrl\":\"https://south-shore-country-club.book.teeitup.golf/\"}"
+  },
+  {
+    "id": "ma-cold-spring-country-club",
+    "name": "Cold Spring Country Club",
+    "address": null,
+    "town": "Belchertown",
+    "state": "MA",
+    "zip": null,
+    "lat": 42.2751,
+    "lng": -72.411,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "cold-spring-country-club",
+      "facilityIds": [
+        9516
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://cold-spring-country-club.book.teeitup.golf/"
+    },
+    "booking_url": "https://cold-spring-country-club.book.teeitup.golf/",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup {\"alias\":\"cold-spring-country-club\",\"facilityIds\":[9516],\"timeZone\":\"America/New_York\",\"bookingUrl\":\"https://cold-spring-country-club.book.teeitup.golf/\"}"
+  },
+  {
+    "id": "ma-river-run-golf-club",
+    "name": "River Run Golf Club",
+    "address": null,
+    "town": "Brookfield",
+    "state": "MA",
+    "zip": "01535",
+    "lat": 42.2665,
+    "lng": -72.0821,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup {\"alias\":\"river-run-golf-club\",\"facilityIds\":[950],\"timeZone\":\"America/New_York\",\"bookingUrl\":\"https://river-run-golf-club.book.teeitup.golf/\"}",
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "river-run-golf-club",
+      "facilityIds": [
+        950
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://river-run-golf-club.book.teeitup.golf/"
+    },
+    "booking_url": "https://river-run-golf-club.book.teeitup.golf/"
+  },
+  {
+    "id": "ma-kings-way-golf-club",
+    "name": "Kings Way Golf Club",
+    "address": null,
+    "town": "Yarmouth Port",
+    "state": "MA",
+    "zip": "02675",
+    "lat": 41.711971830028,
+    "lng": -70.227,
+    "phone": "508-362-8870",
+    "website": null,
+    "holes_total": 18,
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup {\"alias\":\"kings-way-golf-club\",\"facilityIds\":[8376],\"timeZone\":\"America/New_York\",\"bookingUrl\":\"https://kings-way-golf-club.book.teeitup.golf/\"}",
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "kings-way-golf-club",
+      "facilityIds": [
+        8376
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://kings-way-golf-club.book.teeitup.golf/"
+    },
+    "booking_url": "https://kings-way-golf-club.book.teeitup.golf/"
+  },
+  {
+    "id": "ma-presidents-golf-course",
+    "name": "Presidents Golf Course",
+    "address": null,
+    "town": "Quincy",
+    "state": "MA",
+    "zip": null,
+    "lat": 42.2629,
+    "lng": -71.0107,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "presidents-golf-course",
+      "facilityIds": [
+        17943
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://presidents-golf-course.book.teeitup.golf/"
+    },
+    "booking_url": "https://presidents-golf-course.book.teeitup.golf/",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup {\"alias\":\"presidents-golf-course\",\"facilityIds\":[17943],\"timeZone\":\"America/New_York\",\"bookingUrl\":\"https://presidents-golf-course.book.teeitup.golf/\"}"
+  },
+  {
+    "id": "ma-crosswinds-golf-club",
+    "name": "Crosswinds Golf Club",
+    "address": null,
+    "town": "Plymouth",
+    "state": "MA",
+    "zip": null,
+    "lat": 41.94643,
+    "lng": -70.67023,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "crosswinds-golf-club",
+      "facilityIds": [
+        4839
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://crosswinds-golf-club.book.teeitup.golf/"
+    },
+    "booking_url": "https://crosswinds-golf-club.book.teeitup.golf/",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup {\"alias\":\"crosswinds-golf-club\",\"facilityIds\":[4839],\"timeZone\":\"America/New_York\",\"bookingUrl\":\"https://crosswinds-golf-club.book.teeitup.golf/\"}"
+  },
+  {
+    "id": "ma-hillview-golf-club",
+    "name": "Hillview Golf Club",
+    "address": null,
+    "town": "North Reading",
+    "state": "MA",
+    "zip": null,
+    "lat": 42.5762,
+    "lng": -71.09433,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "hillview-golf-course",
+      "facilityIds": [
+        4404
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://hillview-golf-course.book.teeitup.golf/"
+    },
+    "booking_url": "https://hillview-golf-course.book.teeitup.golf/",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup {\"alias\":\"hillview-golf-course\",\"facilityIds\":[4404],\"timeZone\":\"America/New_York\",\"bookingUrl\":\"https://hillview-golf-course.book.teeitup.golf/\"}"
+  },
+  {
+    "id": "ma-ponkapoag-golf-club",
+    "name": "Ponkapoag Golf Club",
+    "address": null,
+    "town": "Canton",
+    "state": "MA",
+    "zip": null,
+    "lat": 42.1645,
+    "lng": -71.1355,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "ponkapoag-golf-course",
+      "facilityIds": [
+        17927
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://ponkapoag-golf-course.book.teeitup.golf/"
+    },
+    "booking_url": "https://ponkapoag-golf-course.book.teeitup.golf/",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup {\"alias\":\"ponkapoag-golf-course\",\"facilityIds\":[17927],\"timeZone\":\"America/New_York\",\"bookingUrl\":\"https://ponkapoag-golf-course.book.teeitup.golf/\"}"
+  },
+  {
+    "id": "ma-winthrop-golf-club",
+    "name": "Winthrop Golf Club",
+    "address": null,
+    "town": "Winthrop",
+    "state": "MA",
+    "zip": null,
+    "lat": 42.3763,
+    "lng": -70.98,
+    "phone": null,
+    "website": null,
+    "holes_total": 9,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "winthrop-golf-club",
+      "facilityIds": [
+        15263
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://winthrop-golf-club.book.teeitup.golf/"
+    },
+    "booking_url": "https://winthrop-golf-club.book.teeitup.golf/",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup {\"alias\":\"winthrop-golf-club\",\"facilityIds\":[15263],\"timeZone\":\"America/New_York\",\"bookingUrl\":\"https://winthrop-golf-club.book.teeitup.golf/\"}"
+  },
+  {
+    "id": "ma-bedrock-golf-club",
+    "name": "Bedrock Golf Club",
+    "address": "87 Barre-Paxton Rd",
+    "town": "Rutland",
+    "state": "MA",
+    "zip": null,
+    "lat": 42.335998,
+    "lng": -71.973104,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "bedrock-golf-club",
+      "facilityIds": [
+        13256
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://bedrock-golf-club.book.teeitup.golf/"
+    },
+    "booking_url": "https://bedrock-golf-club.book.teeitup.golf/",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup {\"alias\":\"bedrock-golf-club\",\"facilityIds\":[13256],\"timeZone\":\"America/New_York\",\"bookingUrl\":\"https://bedrock-golf-club.book.teeitup.golf/\"}"
+  },
+  {
+    "id": "ma-crystal-lake-golf-club",
+    "name": "Crystal Lake Golf Club",
+    "address": null,
+    "town": "Haverhill",
+    "state": "MA",
+    "zip": null,
+    "lat": 42.77218,
+    "lng": -71.097,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "crystal-lake-golf",
+      "facilityIds": [
+        13676
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://crystal-lake-golf.book.teeitup.golf/"
+    },
+    "booking_url": "https://crystal-lake-golf.book.teeitup.golf/",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup {\"alias\":\"crystal-lake-golf\",\"facilityIds\":[13676],\"timeZone\":\"America/New_York\",\"bookingUrl\":\"https://crystal-lake-golf.book.teeitup.golf/\"}"
+  },
+  {
+    "id": "ma-olde-scotland-links-at-bridgewater",
+    "name": "Olde Scotland Links at Bridgewater",
+    "address": "690 Pine St",
+    "town": "Bridgewater",
+    "state": "MA",
+    "zip": null,
+    "lat": 41.949267,
+    "lng": -71.010813,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "7c60cf72-5f0a-45cc-bfcb-2075f12c45ab",
+      "facilityIds": [
+        15419
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://7c60cf72-5f0a-45cc-bfcb-2075f12c45ab.book.teeitup.golf/"
+    },
+    "booking_url": "https://7c60cf72-5f0a-45cc-bfcb-2075f12c45ab.book.teeitup.golf/",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup {\"alias\":\"7c60cf72-5f0a-45cc-bfcb-2075f12c45ab\",\"facilityIds\":[15419],\"timeZone\":\"America/New_York\",\"bookingUrl\":\"https://7c60cf72-5f0a-45cc-bfcb-2075f12c45ab.book.teeitup.golf/\"}"
+  },
+  {
+    "id": "ma-squirrel-run-country-club",
+    "name": "Squirrel Run Country Club",
+    "address": "Carver Rd",
+    "town": "Plymouth",
+    "state": "MA",
+    "zip": null,
+    "lat": 41.93503,
+    "lng": -70.7226,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "squirrel-run-golf-club",
+      "facilityIds": [
+        4328
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://squirrel-run-golf-club.book.teeitup.golf/"
+    },
+    "booking_url": "https://squirrel-run-golf-club.book.teeitup.golf/",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup {\"alias\":\"squirrel-run-golf-club\",\"facilityIds\":[4328],\"timeZone\":\"America/New_York\",\"bookingUrl\":\"https://squirrel-run-golf-club.book.teeitup.golf/\"}"
+  },
+  {
+    "id": "ma-quail-hollow-country-club",
+    "name": "Quail Hollow Country Club",
+    "address": "1822 Turnpike Rd",
+    "town": "Oakham",
+    "state": "MA",
+    "zip": null,
+    "lat": 42.360463,
+    "lng": -72.089674,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "quail-hollow-country-club-4",
+      "facilityIds": [
+        15927
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://quail-hollow-country-club-4.book.teeitup.golf/"
+    },
+    "booking_url": "https://quail-hollow-country-club-4.book.teeitup.golf/",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup {\"alias\":\"quail-hollow-country-club-4\",\"facilityIds\":[15927],\"timeZone\":\"America/New_York\",\"bookingUrl\":\"https://quail-hollow-country-club-4.book.teeitup.golf/\"}"
+  },
+  {
+    "id": "ma-butternut-farm-golf-club",
+    "name": "Butternut Farm Golf Club",
+    "address": "115 Wheeler Rd",
+    "town": "Stow",
+    "state": "MA",
+    "zip": null,
+    "lat": 42.429527,
+    "lng": -71.51493,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "butternut-farm-golf-club",
+      "facilityIds": [
+        17036
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://butternut-farm-golf-club.book.teeitup.golf/"
+    },
+    "booking_url": "https://butternut-farm-golf-club.book.teeitup.golf/",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup facility 17036 (verified live 2026-07-07 iter6, 31 slots)"
+  },
+  {
+    "id": "ma-pinehills-golf-club",
+    "name": "Pinehills Golf Club",
+    "address": null,
+    "town": "Plymouth",
+    "state": "MA",
+    "zip": null,
+    "lat": 41.94643,
+    "lng": -70.67023,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "pinehills-golf-club",
+      "facilityIds": [
+        4981
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://pinehills-golf-club.book.teeitup.golf/"
+    },
+    "booking_url": "https://pinehills-golf-club.book.teeitup.golf/",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup facility 4981 (verified live 2026-07-07 iter6, sparse ~1 slot/day -- memory previously flagged Pinehills Cloudflare-walled via a different route, this teeitup facility bypasses that)"
+  },
+  {
+    "id": "ma-ridder-farm-golf-and-country-club",
+    "name": "Ridder Farm Golf & Country Club",
+    "address": "300 Oak St",
+    "town": "East Bridgewater",
+    "state": "MA",
+    "zip": null,
+    "lat": 42.061702,
+    "lng": -70.917424,
+    "phone": null,
+    "website": "https://www.ridderfarm.com/",
+    "holes_total": 18,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "ridder-farm-golf-club",
+      "facilityIds": [
+        4930
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://ridder-farm-golf-club.book.teeitup.com/"
+    },
+    "booking_url": "https://ridder-farm-golf-club.book.teeitup.com/",
+    "google_rating": 4.4,
+    "google_reviews": 339,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup facility 4930 (verified live 2026-07-07 iter8, 17-44 slots/day; alias found via .book.teeitup.com not .golf TLD variant -- my earlier batch slugify missed ridder-farm-golf-club as a candidate since db name is Ridder Farm Golf & Country Club)"
+  },
+  {
+    "id": "ma-acushnet-river-valley-golf-course",
+    "name": "Acushnet River Valley Golf Course",
+    "address": "685 Main St",
+    "town": "Acushnet",
+    "state": "MA",
+    "zip": null,
+    "lat": 41.71223,
+    "lng": -70.885492,
+    "phone": null,
+    "website": "http://www.golfacushnet.com/",
+    "holes_total": 18,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "677b9ba7-7e70-4e1a-a56d-d090c8490152",
+      "facilityIds": [
+        15464
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://677b9ba7-7e70-4e1a-a56d-d090c8490152.play.teeitup.golf/"
+    },
+    "booking_url": "https://677b9ba7-7e70-4e1a-a56d-d090c8490152.play.teeitup.golf/",
+    "google_rating": 4.1,
+    "google_reviews": 718,
+    "golfpass_rating": 4.6,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup facility 15464 (verified live 2026-07-07 iter11, 3-11 slots/day). Alias is a UUID (.play.teeitup.golf subdomain), not a name-slug -- my batch sweep only guesses name-based slugs so this was structurally unreachable by that method; found by inspecting the course own tee-times page iframe src directly."
+  },
+  {
+    "id": "ma-wampanoag-golf-course",
+    "name": "Wampanoag Golf Course",
+    "address": "168 Old Providence Rd",
+    "town": "North Swansea",
+    "state": "MA",
+    "zip": null,
+    "lat": 41.771965,
+    "lng": -71.27596,
+    "phone": null,
+    "website": "http://wampanoaggolfcourseswansea.com/",
+    "holes_total": 18,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "3ba7798a-60cb-453d-90ec-1bd1ef2f1345",
+      "facilityIds": [
+        15969
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://3ba7798a-60cb-453d-90ec-1bd1ef2f1345.play.teeitup.golf/"
+    },
+    "booking_url": "https://3ba7798a-60cb-453d-90ec-1bd1ef2f1345.play.teeitup.golf/",
+    "google_rating": 3.6,
+    "google_reviews": 74,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup facility 15969 (verified live 2026-07-07 iter15, 49-56 slots/day). Found via UUID iframe on courses own dedicated /teetimes/ page after chronogolf marketplace confirmed empty in iter5 -- same UUID-alias pattern as Acushnet (iter11), batch sweep structurally cannot find these."
+  },
+  {
+    "id": "ma-berlin-country-club",
+    "name": "Berlin Country Club",
+    "address": "25 Carr Rd",
+    "town": "Berlin",
+    "state": "MA",
+    "zip": null,
+    "lat": 42.405144,
+    "lng": -71.632575,
+    "phone": null,
+    "website": "https://www.berlincountryclub.com/",
+    "holes_total": 18,
+    "google_rating": 5,
+    "google_reviews": 2,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup facility 16635, UUID alias a89cc128-41e4-4dc8-ad22-e24ddd3f1af3.play.teeitup.golf (verified live 2026-07-07 iter19, 42 slots/day both holes, 24 of which 18-hole). Found via own /tee-times/ page, chronogolf marketplace was already confirmed empty in iter5.",
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "a89cc128-41e4-4dc8-ad22-e24ddd3f1af3",
+      "facilityIds": [
+        16635
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://a89cc128-41e4-4dc8-ad22-e24ddd3f1af3.play.teeitup.golf"
+    },
+    "booking_url": "https://a89cc128-41e4-4dc8-ad22-e24ddd3f1af3.play.teeitup.golf"
+  },
+  {
+    "id": "ma-the-woods-of-westminster",
+    "name": "The Woods of Westminster",
+    "address": "90 Bean Porridge Hill Rd",
+    "town": "Westminster",
+    "state": "MA",
+    "zip": null,
+    "lat": 42.583766,
+    "lng": -71.873856,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup facility 14066, UUID alias ba85b61d-1403-471d-bef2-7744c5d5a019.book.teeitup.com -- verified live 2026-07-08, 51-66 slots/day. Found via own site's westminster-golf-club-ma.book.teeitup.com widget (naive alias guess resolved to nothing; real alias captured via headless browser network trace).",
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "ba85b61d-1403-471d-bef2-7744c5d5a019",
+      "facilityIds": [
+        14066
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://westminster-golf-club-ma.book.teeitup.com/"
+    },
+    "booking_url": "https://westminster-golf-club-ma.book.teeitup.com/"
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "id": "tn-franklin-bridge-golf-club",
+    "name": "Franklin Bridge Golf Club",
+    "address": null, "town": "Franklin", "state": "TN", "zip": null,
+    "lat": 35.9252060, "lng": -86.8689419,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Second TN batch, via the St. Louis-centered chronogolf onlineBookingEnabled=true sweep (round 30), deduped against the 4 TN courses already shipped round 23. chronogolf's own city/province fields say Franklin, Tennessee correctly (confirmed by its own description referencing the Harpeth River, a real Franklin TN landmark), but its raw location lat/lon field was wrong (placed it in Missouri, ~450mi off) -- same wrong-coordinates bug class as il-clear-creek-golf-club and several prior rounds. Corrected via geocoding Franklin, TN. chronogolf club 19317, course 24224, aff 127733 -- verified live 2026-07-09, 11/77 clean on the near-term date but confirmed genuine via a long (16+ day) booking window and real non-zero green fees on a far date -- just a busy, popular course, not restricted.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19317, "courses": [{ "id": 24224, "holes": [18] }], "affiliationTypeId": 127733 },
+    "booking_url": "https://www.chronogolf.com/club/franklin-bridge-golf-club"
+  },
+  {
+    "id": "tn-wynridge-golf-club",
+    "name": "Wynridge Golf Club",
+    "address": null, "town": "Troy", "state": "TN", "zip": null,
+    "lat": 36.33861, "lng": -89.159977,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 13407, course 15353 ('Wynridge Golf Course'), aff 54450 -- verified live 2026-07-09, 72/73 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 13407, "courses": [{ "id": 15353, "holes": [18] }], "affiliationTypeId": 54450 },
+    "booking_url": "https://www.chronogolf.com/club/wynridge-greens-golf-club"
+  },
+  {
+    "id": "tn-persimmon-hills-golf-course",
+    "name": "Persimmon Hills Golf Course",
+    "address": null, "town": "Sharon", "state": "TN", "zip": null,
+    "lat": 36.2305451, "lng": -88.7992586,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 18800, course 22651, aff 104743 -- verified live 2026-07-09, 60/65 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 18800, "courses": [{ "id": 22651, "holes": [18] }], "affiliationTypeId": 104743 },
+    "booking_url": "https://www.chronogolf.com/club/persimmon-hills-golf-course"
+  }
+]

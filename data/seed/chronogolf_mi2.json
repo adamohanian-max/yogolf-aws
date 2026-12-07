@@ -1,0 +1,15 @@
+[
+  {
+    "id": "mi-drummond-island-resort",
+    "name": "Drummond Island Resort",
+    "address": null, "town": "Drummond Island", "state": "MI", "zip": null,
+    "lat": 46.0091155, "lng": -83.6542429,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Second MI entry, via the Pittsburgh-centered chronogolf onlineBookingEnabled=true sweep (round 32), deduped against the 10 MI courses already shipped round 22. chronogolf's own city/province fields correctly say Drummond Island, Michigan, but its raw location lat/lon field was wrong (placed it ~350mi off in northeastern Ohio) -- same recurring wrong-coordinates bug class as several prior rounds. Corrected via geocoding. chronogolf club 19075, course 23513 ('The Rock'), aff 117926 -- verified live 2026-07-09, 29/67 clean under a plain 'Public' label.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19075, "courses": [{ "id": 23513, "holes": [18] }], "affiliationTypeId": 117926 },
+    "booking_url": "https://www.chronogolf.com/club/drummond-island-resort-and-conference-center"
+  }
+]

@@ -1,0 +1,205 @@
+[
+  {
+    "id": "nh-waukewan-golf-club",
+    "name": "Waukewan Golf Club",
+    "address": "Waukewan Rd",
+    "town": "Meredith",
+    "state": "NH",
+    "zip": "03253",
+    "lat": 43.67977,
+    "lng": -71.52535,
+    "phone": null,
+    "website": "https://www.waukewangolfclub.com/",
+    "holes_total": 18,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "waukewan-golf-club",
+      "facilityIds": [
+        7259
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://waukewan-golf-club.book.teeitup.com/"
+    },
+    "booking_url": "https://waukewan-golf-club.book.teeitup.com/",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "teeitup {\"alias\": \"waukewan-golf-club\", \"facilityIds\": [7259], \"timeZone\": \"America/New_York\", \"bookingUrl\": \"https://waukewan-golf-club.book.teeitup.com/\"}. Alias verified by construction, not name-matched: waukewangolfclub.com/tee-times/ links to waukewan-golf-club.book.teeitup.com, and scripts/teeitup_discover.ts resolves that alias to facilityId 7259. (Alias brute-forcing alone is unsafe here -- kenna.io exposes no address, and NH course names collide with other states'.)"
+  },
+  {
+    "id": "nh-bill-flynns-windham-country-club",
+    "name": "Bill Flynns Windham Country Club",
+    "address": "1 Country Club Dr",
+    "town": "Windham",
+    "state": "NH",
+    "zip": null,
+    "lat": 42.81683,
+    "lng": -71.312431,
+    "phone": null,
+    "website": "https://www.windhamcc.com/",
+    "holes_total": 18,
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "windham-country",
+      "facilityIds": [
+        15931
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://windham-country.book.teeitup.com/"
+    },
+    "booking_url": "https://windham-country.book.teeitup.com/",
+    "notes": "teeitup {\"alias\": \"windham-country\", \"facilityIds\": [15931], \"timeZone\": \"America/New_York\", \"bookingUrl\": \"https://windham-country.book.teeitup.com/\"}. Provider and ids read off the course's own website, reached via the newhampshiregolf.com detail page's 'Visit Course Website' / 'Book Tee Time - Direct' redirects (scripts/directory_sites.ts) -- so the course identity is verified by construction, not name-matched against a national provider."
+  },
+  {
+    "id": "nh-campbells-scottish-highlands-golf-course",
+    "name": "Campbells Scottish Highlands Golf Course",
+    "address": "79 Brady Ave",
+    "town": "Salem",
+    "state": "NH",
+    "zip": null,
+    "lat": 42.756397,
+    "lng": -71.246094,
+    "phone": null,
+    "website": "https://scottishhighlandsgolf.com/",
+    "holes_total": 18,
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "6391c422-2e57-4bc3-a1b3-8a6676c82588",
+      "facilityIds": [
+        15773
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://6391c422-2e57-4bc3-a1b3-8a6676c82588.book.teeitup.com/"
+    },
+    "booking_url": "https://6391c422-2e57-4bc3-a1b3-8a6676c82588.book.teeitup.com/",
+    "notes": "teeitup {\"alias\": \"6391c422-2e57-4bc3-a1b3-8a6676c82588\", \"facilityIds\": [15773], \"timeZone\": \"America/New_York\", \"bookingUrl\": \"https://6391c422-2e57-4bc3-a1b3-8a6676c82588.book.teeitup.com/\"}. Provider and ids read off the course's own website, reached via the newhampshiregolf.com detail page's 'Visit Course Website' / 'Book Tee Time - Direct' redirects (scripts/directory_sites.ts) -- so the course identity is verified by construction, not name-matched against a national provider."
+  },
+  {
+    "id": "nh-crotched-mountain-golf-resort",
+    "name": "Crotched Mountain Golf Resort",
+    "address": "740 Second New Hampshire Tnpk N",
+    "town": "Francestown",
+    "state": "NH",
+    "zip": null,
+    "lat": 43.023364,
+    "lng": -71.871624,
+    "phone": null,
+    "website": "https://www.crotchedmtngolf.com/",
+    "holes_total": 18,
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "crotched-mountain-golf-club",
+      "facilityIds": [
+        5040
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://crotched-mountain-golf-club.book.teeitup.com/"
+    },
+    "booking_url": "https://crotched-mountain-golf-club.book.teeitup.com/",
+    "notes": "teeitup {\"alias\": \"crotched-mountain-golf-club\", \"facilityIds\": [5040], \"timeZone\": \"America/New_York\", \"bookingUrl\": \"https://crotched-mountain-golf-club.book.teeitup.com/\"}. Provider and ids read off the course's own website, reached via the newhampshiregolf.com detail page's 'Visit Course Website' / 'Book Tee Time - Direct' redirects (scripts/directory_sites.ts) -- so the course identity is verified by construction, not name-matched against a national provider."
+  },
+  {
+    "id": "nh-loudon-country-club",
+    "name": "Loudon Country Club",
+    "address": "653 Route 106 N",
+    "town": "Loudon",
+    "state": "NH",
+    "zip": null,
+    "lat": 43.326783,
+    "lng": -71.477422,
+    "phone": null,
+    "website": "https://www.loudoncc.com/",
+    "holes_total": 18,
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "loudon-country-club",
+      "facilityIds": [
+        11410
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://loudon-country-club.book.teeitup.golf/"
+    },
+    "booking_url": "https://loudon-country-club.book.teeitup.golf/",
+    "notes": "teeitup {\"alias\": \"loudon-country-club\", \"facilityIds\": [11410], \"timeZone\": \"America/New_York\", \"bookingUrl\": \"https://loudon-country-club.book.teeitup.golf/\"}. Provider and ids read off the course's own website, reached via the newhampshiregolf.com detail page's 'Visit Course Website' / 'Book Tee Time - Direct' redirects (scripts/directory_sites.ts) -- so the course identity is verified by construction, not name-matched against a national provider."
+  },
+  {
+    "id": "nh-den-brae-golf-club",
+    "name": "Den Brae Golf Club",
+    "address": "80 Prescott Rd",
+    "town": "Sanbornton",
+    "state": "NH",
+    "zip": null,
+    "lat": 43.500097,
+    "lng": -71.631937,
+    "phone": null,
+    "website": "https://www.denbrae.com/",
+    "holes_total": 18,
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "528c8020-9708-44af-a2fc-20c0bee558f9",
+      "facilityIds": [
+        16113
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://528c8020-9708-44af-a2fc-20c0bee558f9.book.teeitup.com/"
+    },
+    "booking_url": "https://528c8020-9708-44af-a2fc-20c0bee558f9.book.teeitup.com/",
+    "notes": "teeitup {\"alias\": \"528c8020-9708-44af-a2fc-20c0bee558f9\", \"facilityIds\": [16113], \"timeZone\": \"America/New_York\", \"bookingUrl\": \"https://528c8020-9708-44af-a2fc-20c0bee558f9.book.teeitup.com/\"}. Alias captured by scripts/booking_sniff.ts loading denbrae.com/teetimes/ in a real browser -- the widget is JS-injected, so no static scrape of the page names it (static detection wrongly read a GolfNow badge here)."
+  },
+  {
+    "id": "nh-exeter-country-club",
+    "name": "Exeter Country Club",
+    "address": "58 Jady Hill Ave",
+    "town": "Exeter",
+    "state": "NH",
+    "zip": null,
+    "lat": 42.985086,
+    "lng": -70.942938,
+    "phone": null,
+    "website": "https://www.exetercountryclub.com/",
+    "holes_total": 18,
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "provider": "teeitup",
+    "provider_config": {
+      "alias": "exeter-country-club",
+      "facilityIds": [
+        10753
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://exeter-country-club.book.teeitup.com/"
+    },
+    "booking_url": "https://exeter-country-club.book.teeitup.com/",
+    "notes": "teeitup {\"alias\": \"exeter-country-club\", \"facilityIds\": [10753], \"timeZone\": \"America/New_York\", \"bookingUrl\": \"https://exeter-country-club.book.teeitup.com/\"}. Alias captured by scripts/booking_sniff.ts loading exetercountryclub.com/public-tee-times/ in a real browser -- the widget is JS-injected, so no static scrape of the page names it (static detection wrongly read a GolfNow badge here)."
+  }
+]

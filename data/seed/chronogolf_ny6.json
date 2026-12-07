@@ -1,0 +1,15 @@
+[
+  {
+    "id": "ny-shepard-hills-country-club",
+    "name": "Shepard Hills Country Club",
+    "address": null, "town": "Waverly", "state": "NY", "zip": null,
+    "lat": 42.0060385, "lng": -76.5530411,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Via a Binghamton-centered chronogolf onlineBookingEnabled=true sweep (round 110, NY Southern Tier, previously untouched -- fills the Albany/Utica/Binghamton/Elmira gap partially). chronogolf club 19118, course 23683 ('Shepard Hills'), aff 119912 -- verified live 2026-07-11, clean unrestricted slots.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19118, "courses": [{ "id": 23683, "holes": [18] }], "affiliationTypeId": 119912 },
+    "booking_url": "https://www.chronogolf.com/club/shepard-hills-country-club-new-york-waverly"
+  }
+]

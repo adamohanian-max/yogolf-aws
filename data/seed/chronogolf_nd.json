@@ -1,0 +1,28 @@
+[
+  {
+    "id": "nd-maple-river-golf-club",
+    "name": "Maple River Golf Club",
+    "address": null, "town": "Mapleton", "state": "ND", "zip": null,
+    "lat": 46.891258, "lng": -97.052753,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "First ND batch (final new state this session), via a fresh chronogolf onlineBookingEnabled=true sweep centered on Fargo (round 40). chronogolf club 9532, course 10952, aff 38950 -- verified live 2026-07-09; normal 3-day window under a 'Public Walking' label confirms genuine public access.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 9532, "courses": [{ "id": 10952, "holes": [18] }], "affiliationTypeId": 38950 },
+    "booking_url": "https://www.chronogolf.com/club/maple-river-golf-club"
+  },
+  {
+    "id": "nd-mayville-golf-club",
+    "name": "Mayville Golf Club",
+    "address": null, "town": "Mayville", "state": "ND", "zip": null,
+    "lat": 47.82176258552729, "lng": -97.41137262401188,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 9533, course 10953, aff 38954 -- verified live 2026-07-09, 46/88 clean (nb_holes=9).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 9533, "courses": [{ "id": 10953, "holes": [9] }], "affiliationTypeId": 38954 },
+    "booking_url": "https://www.chronogolf.com/club/mayville-golf-club-north-dakota"
+  }
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "id": "ky-rolling-hills-golf-course",
+    "name": "Rolling Hills Golf Course",
+    "address": null, "town": "Russellville", "state": "KY", "zip": null,
+    "lat": 36.81726290625406, "lng": -86.87776844603452,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "First KY entry, via the Memphis-centered chronogolf onlineBookingEnabled=true sweep (round 35). chronogolf club 6991, course 8018, aff 28786 -- verified live 2026-07-09, 58/68 clean. Distinct from ar-russellville-country-club (Russellville, AR, this same round) -- same town name, different state.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 6991, "courses": [{ "id": 8018, "holes": [18] }], "affiliationTypeId": 28786 },
+    "booking_url": "https://www.chronogolf.com/club/rolling-hills-golf-course-kentucky"
+  }
+]

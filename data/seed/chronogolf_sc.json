@@ -1,0 +1,67 @@
+[
+  {
+    "id": "sc-the-club-at-brookstone",
+    "name": "The Club at Brookstone",
+    "address": null, "town": "Anderson", "state": "SC", "zip": null,
+    "lat": 34.622973, "lng": -82.6238676,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "First SC batch, via the Atlanta-centered chronogolf onlineBookingEnabled=true sweep (round 23). chronogolf club 18799, course 22646 ('Normal Tee Sheet'), aff 104668 -- verified live 2026-07-08, 93/93 slots unrestricted.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 18799, "courses": [{ "id": 22646, "holes": [18] }], "affiliationTypeId": 104668 },
+    "booking_url": "https://www.chronogolf.com/club/the-club-at-brookstone"
+  },
+  {
+    "id": "sc-smithfields-country-club",
+    "name": "Smithfields Country Club",
+    "address": null, "town": "Easley", "state": "SC", "zip": null,
+    "lat": 34.80524, "lng": -82.556587,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 12982, course 14884, aff 133981 -- verified live 2026-07-08, 78/78 slots unrestricted.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 12982, "courses": [{ "id": 14884, "holes": [18] }], "affiliationTypeId": 133981 },
+    "booking_url": "https://www.chronogolf.com/club/smithfields-country-club"
+  },
+  {
+    "id": "sc-ware-shoals-golf-course",
+    "name": "Ware Shoals Golf Course",
+    "address": null, "town": "Ware Shoals", "state": "SC", "zip": null,
+    "lat": 34.388484, "lng": -82.235769,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 13043, course 14952, aff 52994 -- verified live 2026-07-08, 67/67 slots unrestricted (nb_holes=9).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 13043, "courses": [{ "id": 14952, "holes": [9] }], "affiliationTypeId": 52994 },
+    "booking_url": "https://www.chronogolf.com/club/ware-shoals-golf-course"
+  },
+  {
+    "id": "sc-grand-harbor-golf-yacht-club",
+    "name": "Grand Harbor Golf & Yacht Club",
+    "address": null, "town": "Ninety Six", "state": "SC", "zip": null,
+    "lat": 34.20595, "lng": -81.96893,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 18703, course 22446 ('The Patriot'), aff 128133 -- verified live 2026-07-08, 61/61 slots unrestricted.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 18703, "courses": [{ "id": 22446, "holes": [18] }], "affiliationTypeId": 128133 },
+    "booking_url": "https://www.chronogolf.com/club/grand-harbor-golf-yacht-club"
+  },
+  {
+    "id": "sc-midland-valley-golf-club",
+    "name": "Midland Valley Golf Club",
+    "address": null, "town": "Graniteville", "state": "SC", "zip": null,
+    "lat": 33.5537158, "lng": -81.8383012,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19353, course 26782, aff 128623 -- verified live 2026-07-08, 61/61 slots unrestricted.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19353, "courses": [{ "id": 26782, "holes": [18] }], "affiliationTypeId": 128623 },
+    "booking_url": "https://www.chronogolf.com/club/midland-valley-golf-club"
+  }
+]

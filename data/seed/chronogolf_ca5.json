@@ -1,0 +1,15 @@
+[
+  {
+    "id": "ca-laguna-lake-golf-course",
+    "name": "Laguna Lake Golf Course",
+    "address": null, "town": "San Luis Obispo", "state": "CA", "zip": null,
+    "lat": 35.262574, "lng": -120.697498,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Via a San Luis Obispo-centered chronogolf onlineBookingEnabled=true sweep (round 106, Central Coast CA, previously untouched). chronogolf club 2762, course 3151 -- physically a 10-hole layout, which would normally hit the app's 9/18-hole schema limit, but the club's own bookableHoles array is [9,10], so booked here as nb_holes=9 (same workaround technique as round 84's Belmont Golf Course). aff 11870 -- verified live 2026-07-11, clean unrestricted slots.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 2762, "courses": [{ "id": 3151, "holes": [9] }], "affiliationTypeId": 11870 },
+    "booking_url": "https://www.chronogolf.com/club/laguna-lake-golf-course"
+  }
+]

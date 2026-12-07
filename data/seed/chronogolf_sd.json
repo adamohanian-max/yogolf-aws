@@ -1,0 +1,15 @@
+[
+  {
+    "id": "sd-whetstone-creek-golf-course",
+    "name": "Whetstone Creek Golf Course",
+    "address": null, "town": "Milbank", "state": "SD", "zip": null,
+    "lat": 45.2626411, "lng": -96.630223,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "First SD entry, via the Minneapolis-centered chronogolf onlineBookingEnabled=true sweep (round 29). chronogolf club 19567, course 27531 ('Whetstone'), aff 139805 -- verified live 2026-07-08, empty on first 2 dates, confirmed real on a 3rd date (74 clean slots).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19567, "courses": [{ "id": 27531, "holes": [18] }], "affiliationTypeId": 139805 },
+    "booking_url": "https://www.chronogolf.com/club/whetstone-creek-golf-course"
+  }
+]

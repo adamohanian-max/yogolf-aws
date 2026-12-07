@@ -1,0 +1,15 @@
+[
+  {
+    "id": "wi-grand-view-golf-club",
+    "name": "Grand View Golf Club",
+    "address": null, "town": "Hortonville", "state": "WI", "zip": null,
+    "lat": 44.339515, "lng": -88.635538,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Via a Green Bay-centered chronogolf onlineBookingEnabled=true sweep (round 97; Milwaukee checked same round, confirmed already fully covered). chronogolf club 15033, course 17267 ('Grand View'), aff 60954 ('Public', 5-day window) -- verified live 2026-07-11, clean unrestricted slots (nb_holes=9).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 15033, "courses": [{ "id": 17267, "holes": [9] }], "affiliationTypeId": 60954 },
+    "booking_url": "https://www.chronogolf.com/club/grand-view-golf-club-wisconsin"
+  }
+]

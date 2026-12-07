@@ -1,0 +1,15 @@
+[
+  {
+    "id": "wy-kingham-prairie-view-golf-course",
+    "name": "Kingham Prairie View Golf Course",
+    "address": null, "town": "Cheyenne", "state": "WY", "zip": null,
+    "lat": 41.152932, "lng": -104.779093,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "First WY entry, via the Denver-centered chronogolf onlineBookingEnabled=true sweep (round 28). chronogolf club 15486, course 17785 ('Prairie View'), aff 62766 -- verified live 2026-07-08, 26/74 clean (nb_holes=9).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 15486, "courses": [{ "id": 17785, "holes": [9] }], "affiliationTypeId": 62766 },
+    "booking_url": "https://www.chronogolf.com/club/prairie-view-golf-course"
+  }
+]

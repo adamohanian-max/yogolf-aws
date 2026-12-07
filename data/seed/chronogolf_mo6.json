@@ -1,0 +1,28 @@
+[
+  {
+    "id": "mo-fremont-hills-country-club",
+    "name": "Fremont Hills Country Club",
+    "address": null, "town": "Nixa", "state": "MO", "zip": null,
+    "lat": 37.099145, "lng": -93.5470971,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Via a Springfield-centered chronogolf onlineBookingEnabled=true sweep (round 114, southern MO/Ozarks, previously untouched). chronogolf club 19129, course 23708 ('Fremont Hills Country Club'), aff 120499 -- verified live 2026-07-12, clean unrestricted slots.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19129, "courses": [{ "id": 23708, "holes": [18] }], "affiliationTypeId": 120499 },
+    "booking_url": "https://www.chronogolf.com/club/fremont-hills-country-club-missouri-nixa"
+  },
+  {
+    "id": "mo-hidden-valley-golf-links",
+    "name": "Hidden Valley Golf Links",
+    "address": null, "town": "Clever", "state": "MO", "zip": null,
+    "lat": 36.9839578480712, "lng": -93.36905217791012,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 8681, course 10019 ('Hidden Valley'), aff 35546 -- verified live 2026-07-12, clean unrestricted slots.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 8681, "courses": [{ "id": 10019, "holes": [18] }], "affiliationTypeId": 35546 },
+    "booking_url": "https://www.chronogolf.com/club/hidden-valley-golf-links"
+  }
+]

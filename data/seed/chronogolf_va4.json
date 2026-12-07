@@ -1,0 +1,15 @@
+[
+  {
+    "id": "va-belmont-golf-course",
+    "name": "Belmont Golf Course",
+    "address": null, "town": "Richmond", "state": "VA", "zip": null,
+    "lat": 37.61868, "lng": -77.46226,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Via a Richmond-centered chronogolf onlineBookingEnabled=true sweep (round 84). chronogolf club 14281, course 16382 ('Belmont 12 Hole Course', a 12-hole layout) -- the club's own bookableHoles array includes both [12,18], so booked here as nb_holes=18 to fit the app's 9/18-hole schema; verified live 2026-07-10 with real slots at nb_holes=18 both dates checked. aff 118193. Note: the same sweep's other new hit, Elson Redmond Memorial Driving Range, was excluded -- genuinely 6 holes (a driving-range product, not a real course, and below the app's minimum representable hole count anyway).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 14281, "courses": [{ "id": 16382, "holes": [18] }], "affiliationTypeId": 118193 },
+    "booking_url": "https://www.chronogolf.com/club/belmont-golf-course-virginia"
+  }
+]

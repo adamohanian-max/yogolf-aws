@@ -1,0 +1,41 @@
+[
+  {
+    "id": "tx-llano-grande-golf-course",
+    "name": "Llano Grande Golf Course",
+    "address": null, "town": "Mercedes", "state": "TX", "zip": null,
+    "lat": 26.134854, "lng": -97.944389,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Via a McAllen-centered chronogolf onlineBookingEnabled=true sweep (round 89, TX's Rio Grande Valley -- far south TX -- had never been touched; El Paso also checked this round, confirmed 0 chronogolf presence there). chronogolf club 13751, course 24027 ('Llano Grande Golf Course'), aff 151713 -- needed the standard multi-date check (empty at +3 days, real slots at +7 days), confirmed genuine 2026-07-11.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 13751, "courses": [{ "id": 24027, "holes": [18] }], "affiliationTypeId": 151713 },
+    "booking_url": "https://www.chronogolf.com/club/llano-grande-golf-course"
+  },
+  {
+    "id": "tx-river-bend-resort-golf-club",
+    "name": "River Bend Resort Golf Club",
+    "address": null, "town": "Brownsville", "state": "TX", "zip": null,
+    "lat": 25.95745081631992, "lng": -97.57146973558173,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19695, course 27842 ('River Bend'), aff 145272 -- verified live 2026-07-11, clean unrestricted slots.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19695, "courses": [{ "id": 27842, "holes": [18] }], "affiliationTypeId": 145272 },
+    "booking_url": "https://www.chronogolf.com/club/river-bend-resort-golf-club"
+  },
+  {
+    "id": "tx-south-padre-island-golf-club",
+    "name": "South Padre Island Golf Club",
+    "address": null, "town": "Laguna Vista", "state": "TX", "zip": null,
+    "lat": 26.111711, "lng": -97.30928,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 13979, course 16035 ('South Padre Island'), aff 56738 -- verified live 2026-07-11, clean unrestricted slots. Sweep also found 1 dead lead: Monte Cristo Golf & Country Club (Edinburg TX) -- empty across its entire confirmed 5-day 'Public Green Fee' booking window, no alternate course_id.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 13979, "courses": [{ "id": 16035, "holes": [18] }], "affiliationTypeId": 56738 },
+    "booking_url": "https://www.chronogolf.com/club/south-padre-island-golf-club"
+  }
+]

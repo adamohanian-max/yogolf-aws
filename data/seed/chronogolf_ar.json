@@ -1,0 +1,28 @@
+[
+  {
+    "id": "ar-vache-grasse-country-club",
+    "name": "Vache Grasse Country Club",
+    "address": null, "town": "Greenwood", "state": "AR", "zip": null,
+    "lat": 35.2002865, "lng": -94.226265,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "First AR batch, via the Oklahoma City-centered chronogolf onlineBookingEnabled=true sweep (round 34). chronogolf club 19232, course 23971, aff 124822 -- verified live 2026-07-09, 112/157 clean under a plain 'Public' label.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19232, "courses": [{ "id": 23971, "holes": [18] }], "affiliationTypeId": 124822 },
+    "booking_url": "https://www.chronogolf.com/club/vache-grasse-country-club-arkansas-greenwood"
+  },
+  {
+    "id": "ar-stonebridge-meadows-golf-club",
+    "name": "Stonebridge Meadows Golf Club",
+    "address": null, "town": "Fayetteville", "state": "AR", "zip": null,
+    "lat": 36.04489062264532, "lng": -94.11235197301065,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 2119, course 2439, aff 9298 -- verified live 2026-07-09, 30/54 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 2119, "courses": [{ "id": 2439, "holes": [18] }], "affiliationTypeId": 9298 },
+    "booking_url": "https://www.chronogolf.com/club/stonebridge-meadows-golf-club"
+  }
+]

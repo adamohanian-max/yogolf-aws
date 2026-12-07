@@ -1,0 +1,15 @@
+[
+  {
+    "id": "me-the-bath-golf-club",
+    "name": "The Bath Golf Club",
+    "address": null, "town": "Bath", "state": "ME", "zip": null,
+    "lat": 43.94125, "lng": -69.85223,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Via a Bangor-centered chronogolf onlineBookingEnabled=true sweep (round 76, aimed at northern ME -- most of the sweep's other new hits were New Brunswick, Canada, out of scope). chronogolf club 7655, course 27382 ('The Bath Golf Club'), aff 31442 -- verified live 2026-07-10, clean unrestricted slots. Also confirmed HI fully covered this round (Honolulu-centered 250mi sweep, 0 new).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 7655, "courses": [{ "id": 27382, "holes": [18] }], "affiliationTypeId": 31442 },
+    "booking_url": "https://www.chronogolf.com/club/the-bath-golf-club"
+  }
+]

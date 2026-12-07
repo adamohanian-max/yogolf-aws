@@ -1,0 +1,28 @@
+[
+  {
+    "id": "wy-star-valley-ranch",
+    "name": "Star Valley Ranch Association",
+    "address": null, "town": "Star Valley Ranch", "state": "WY", "zip": null,
+    "lat": 42.970473, "lng": -110.956525,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Second WY batch, via the Salt Lake City-centered chronogolf onlineBookingEnabled=true sweep (round 31), deduped against the 1 WY course already shipped round 28. chronogolf club 15494, course 17793 ('Cedar Creek Golf Course'), aff 123344 -- verified live 2026-07-09, 49/72 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 15494, "courses": [{ "id": 17793, "holes": [18] }], "affiliationTypeId": 123344 },
+    "booking_url": "https://www.chronogolf.com/club/star-valley-ranch"
+  },
+  {
+    "id": "wy-rendezvous-meadows-golf-course",
+    "name": "Rendezvous Meadows Golf Course",
+    "address": null, "town": "Pinedale", "state": "WY", "zip": null,
+    "lat": 42.863192, "lng": -109.882513,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 15488, course 22630 ('Rendezvous Meadows 9 holes'), aff 62774 -- verified live 2026-07-09, 61/66 clean (nb_holes=9).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 15488, "courses": [{ "id": 22630, "holes": [9] }], "affiliationTypeId": 62774 },
+    "booking_url": "https://www.chronogolf.com/club/rendezvous-meadows-public-golf-club"
+  }
+]

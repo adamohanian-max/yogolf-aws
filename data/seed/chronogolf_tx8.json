@@ -1,0 +1,15 @@
+[
+  {
+    "id": "tx-comanche-trail-municipal-golf-course",
+    "name": "Comanche Trail Municipal Golf Course",
+    "address": null, "town": "Big Spring", "state": "TX", "zip": null,
+    "lat": 32.2133683, "lng": -101.4831864,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Via a Midland-centered chronogolf onlineBookingEnabled=true sweep (round 94, Permian Basin/west TX, previously untouched -- Amarillo checked same round, confirmed already covered by the Lubbock sweep's radius, round 93). chronogolf club 19274, course 24105 ('Comanche Trail'), aff 126697 -- verified live 2026-07-11, clean unrestricted slots.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19274, "courses": [{ "id": 24105, "holes": [18] }], "affiliationTypeId": 126697 },
+    "booking_url": "https://www.chronogolf.com/club/comanche-trail-municipal-golf-course"
+  }
+]

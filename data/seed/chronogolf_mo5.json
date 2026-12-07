@@ -1,0 +1,15 @@
+[
+  {
+    "id": "mo-copper-hill-golf-club",
+    "name": "Copper Hill Golf Club",
+    "address": null, "town": "St Joseph", "state": "MO", "zip": null,
+    "lat": 39.70976291845763, "lng": -94.75065912883656,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Fifth MO batch, via the Omaha-centered chronogolf onlineBookingEnabled=true sweep (round 63), deduped against 12 MO courses already shipped rounds 30/34/35/60. chronogolf club 19856, course 28289, aff 151349 -- verified live 2026-07-09, 47/47 clean (nb_holes=9).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19856, "courses": [{ "id": 28289, "holes": [9] }], "affiliationTypeId": 151349 },
+    "booking_url": "https://www.chronogolf.com/club/copper-hill-golf-club"
+  }
+]

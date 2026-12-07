@@ -1,0 +1,77 @@
+[
+  {
+    "id": "nh-beaver-meadow-golf-club",
+    "name": "Beaver Meadow Golf Club",
+    "address": "1 Beaver Meadow Dr",
+    "town": "Concord",
+    "state": "NH",
+    "zip": null,
+    "lat": 43.259178,
+    "lng": -71.570209,
+    "phone": null,
+    "website": "https://www.beavermeadowgolfcourse.com/",
+    "holes_total": 18,
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "provider": "teesnap",
+    "provider_config": {
+      "subdomain": "beavermeadow",
+      "courseId": 340
+    },
+    "booking_url": "https://beavermeadow.teesnap.net/book-a-tee-time",
+    "notes": "teesnap beavermeadow course 340 (courseId sniffed off the widget by scripts/teesnap_discover.ts). Provider and ids read off the course's own website, reached via the newhampshiregolf.com detail page's 'Visit Course Website' / 'Book Tee Time - Direct' redirects (scripts/directory_sites.ts) -- so the course identity is verified by construction, not name-matched against a national provider."
+  },
+  {
+    "id": "nh-lakeview-golf-club",
+    "name": "Lakeview Golf Club",
+    "address": "Ladd Hill Rd",
+    "town": "Laconia",
+    "state": "NH",
+    "zip": null,
+    "lat": 43.50247,
+    "lng": -71.49256,
+    "phone": null,
+    "website": "https://lakeviewatbelmont.teesnap.net/",
+    "holes_total": 18,
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "provider": "teesnap",
+    "provider_config": {
+      "subdomain": "lakeviewatbelmont",
+      "courseId": 1319
+    },
+    "booking_url": "https://lakeviewatbelmont.teesnap.net/book-a-tee-time",
+    "notes": "teesnap lakeviewatbelmont course 1319 (courseId sniffed off the widget by scripts/teesnap_discover.ts). Provider and ids read off the course's own website, reached via the newhampshiregolf.com detail page's 'Visit Course Website' / 'Book Tee Time - Direct' redirects (scripts/directory_sites.ts) -- so the course identity is verified by construction, not name-matched against a national provider."
+  },
+  {
+    "id": "nh-the-shattuck-golf-club",
+    "name": "The Shattuck Golf Club",
+    "address": "50 Dublin Rd",
+    "town": "Jaffrey",
+    "state": "NH",
+    "zip": null,
+    "lat": 42.835117,
+    "lng": -72.063857,
+    "phone": null,
+    "website": "https://shattuckgolf.com/",
+    "holes_total": 18,
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "provider": "teesnap",
+    "provider_config": {
+      "subdomain": "theshattuck",
+      "courseId": 981
+    },
+    "booking_url": "https://theshattuck.teesnap.net/book-a-tee-time",
+    "notes": "teesnap theshattuck course 981. Subdomain captured by scripts/booking_sniff.ts loading shattuckgolf.com in a browser (the widget is JS-injected, invisible to a static scrape); courseId sniffed by scripts/teesnap_discover.ts."
+  }
+]

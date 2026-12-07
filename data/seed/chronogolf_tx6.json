@@ -1,0 +1,15 @@
+[
+  {
+    "id": "tx-falconhead-golf-club",
+    "name": "Falconhead Golf Club",
+    "address": null, "town": "Austin", "state": "TX", "zip": null,
+    "lat": 30.3181862, "lng": -97.991986,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Via an Austin-centered chronogolf onlineBookingEnabled=true sweep (round 92, TX Hill Country/central TX, distinct from Houston/Dallas/San Antonio/RGV sweeps already done). chronogolf club 13592, course 15567 ('Falconhead'), aff 55190 -- verified live 2026-07-11, clean unrestricted slots. Sweep also found 2 dead leads, both confirmed empty across their entire 14-day booking window with no alternate course_id: Bastrop River Club (Bastrop) -- 'Public' rate; Berry Creek Country Club (Georgetown) -- 'Guest' rate.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 13592, "courses": [{ "id": 15567, "holes": [18] }], "affiliationTypeId": 55190 },
+    "booking_url": "https://www.chronogolf.com/club/falconhead-golf-club"
+  }
+]

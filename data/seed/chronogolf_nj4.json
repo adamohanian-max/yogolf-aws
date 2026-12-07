@@ -1,0 +1,15 @@
+[
+  {
+    "id": "nj-lbi-national-golf-resort",
+    "name": "LBI National Golf Resort",
+    "address": null, "town": "Little Egg Harbor", "state": "NJ", "zip": null,
+    "lat": 39.5799861, "lng": -74.2789147,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Surfaced via a Syracuse-centered chronogolf sweep (round 108) despite being an NJ shore course -- chronogolf's own location field placed it in central NY near Oneida while city/province correctly said 'Little Egg Harbor, New Jersey'. WRONG-COORDINATES BUG (recurring pattern this session) -- coords here geocoded via Nominatim instead. chronogolf club 19788, course 28099 ('LBI National'), aff 148698 -- verified live 2026-07-11, clean unrestricted slots.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19788, "courses": [{ "id": 28099, "holes": [18] }], "affiliationTypeId": 148698 },
+    "booking_url": "https://www.chronogolf.com/club/lbi-national-golf-resort"
+  }
+]

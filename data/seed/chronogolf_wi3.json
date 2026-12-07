@@ -1,0 +1,41 @@
+[
+  {
+    "id": "wi-maxwelton-braes-golf-course",
+    "name": "Maxwelton Braes Golf Course",
+    "address": null, "town": "Baileys Harbor", "state": "WI", "zip": null,
+    "lat": 45.0440411579721, "lng": -87.13559903862715,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Fourth WI batch (Door County area), via the Traverse City-centered chronogolf onlineBookingEnabled=true sweep (round 58), deduped against the 31 WI courses already shipped rounds 21/29. chronogolf club 19474, course 27229, aff 135328 -- verified live 2026-07-09, 49/66 clean (nb_holes=9).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19474, "courses": [{ "id": 27229, "holes": [9] }], "affiliationTypeId": 135328 },
+    "booking_url": "https://www.chronogolf.com/club/maxwelton-braes-golf-course"
+  },
+  {
+    "id": "wi-northbrook-golf-and-grill",
+    "name": "Northbrook Golf & Grill",
+    "address": null, "town": "Luxemburg", "state": "WI", "zip": null,
+    "lat": 44.545269, "lng": -87.703329,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 15157, course 17420 ('NorthBrook'), aff 61450 -- verified live 2026-07-09, 14/97 clean; confirmed genuine via normal 7-day window under plain 'Public' label.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 15157, "courses": [{ "id": 17420, "holes": [18] }], "affiliationTypeId": 61450 },
+    "booking_url": "https://www.chronogolf.com/club/northbrook-country-club"
+  },
+  {
+    "id": "wi-pine-acres-golf-course",
+    "name": "Pine Acres Golf Course",
+    "address": null, "town": "Abrams", "state": "WI", "zip": null,
+    "lat": 44.791607, "lng": -88.047989,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 15181, course 17446, aff 61546 -- verified live 2026-07-09, 47/48 clean (nb_holes=9).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 15181, "courses": [{ "id": 17446, "holes": [9] }], "affiliationTypeId": 61546 },
+    "booking_url": "https://www.chronogolf.com/club/pine-acres-golf-course"
+  }
+]

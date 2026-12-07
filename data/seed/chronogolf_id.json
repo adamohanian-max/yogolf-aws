@@ -1,0 +1,15 @@
+[
+  {
+    "id": "id-american-falls-golf-course",
+    "name": "American Falls Golf Course",
+    "address": null, "town": "American Falls", "state": "ID", "zip": null,
+    "lat": 42.7849062147646, "lng": -112.8580859460323,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "First ID entry, via the Salt Lake City-centered chronogolf onlineBookingEnabled=true sweep (round 31). chronogolf club 5440, course 6354, aff 22582 -- verified live 2026-07-09, 22/28 clean (nb_holes=9).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 5440, "courses": [{ "id": 6354, "holes": [9] }], "affiliationTypeId": 22582 },
+    "booking_url": "https://www.chronogolf.com/club/american-falls-golf-course"
+  }
+]

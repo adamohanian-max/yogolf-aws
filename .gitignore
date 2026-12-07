@@ -1,0 +1,13 @@
+node_modules/
+.next/
+data/courses.db
+data/courses.db-*
+scripts/*.png
+scripts/dbg.ts
+data/seed/test_smoke.json
+*.log
+.DS_Store
+
+data/credentials.json
+data/.ratings_cache.json
+.vercel

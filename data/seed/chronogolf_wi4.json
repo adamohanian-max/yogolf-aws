@@ -1,0 +1,15 @@
+[
+  {
+    "id": "wi-darlington-country-club",
+    "name": "Darlington Country Club",
+    "address": null, "town": "Darlington", "state": "WI", "zip": null,
+    "lat": 42.66155739637123, "lng": -90.15422629205628,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Via a Cedar Rapids-centered chronogolf onlineBookingEnabled=true sweep (round 79, aimed at eastern IA). chronogolf club 14981, course 17204 ('Darlington'), aff 60746 -- verified live 2026-07-10, clean unrestricted slots (nb_holes=9). Note: the same sweep re-surfaced Ames Golf & Country Club (already known-excluded round 60, bare 'Member' default rate, no public alt).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 14981, "courses": [{ "id": 17204, "holes": [9] }], "affiliationTypeId": 60746 },
+    "booking_url": "https://www.chronogolf.com/club/darlington-country-club-wisconsin"
+  }
+]

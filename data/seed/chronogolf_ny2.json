@@ -1,0 +1,28 @@
+[
+  {
+    "id": "ny-chautauqua-institution-golf-club",
+    "name": "Chautauqua Institution Golf Club",
+    "address": null, "town": "Chautauqua", "state": "NY", "zip": null,
+    "lat": 42.2054386703608, "lng": -79.4726622,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Second NY batch, via the Pittsburgh-centered chronogolf onlineBookingEnabled=true sweep (round 32), deduped against the 19 NY courses already shipped round 17. chronogolf club 19202, course 24095 ('Lake Course'), aff 123044 -- verified live 2026-07-09, 34/67 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19202, "courses": [{ "id": 24095, "holes": [18] }], "affiliationTypeId": 123044 },
+    "booking_url": "https://www.chronogolf.com/club/chautauqua-institution-golf-club"
+  },
+  {
+    "id": "ny-tri-county-country-club",
+    "name": "Tri County Country Club",
+    "address": null, "town": "Forestville", "state": "NY", "zip": null,
+    "lat": 42.457943, "lng": -79.103382,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 10942, course 12562, aff 44590 -- verified live 2026-07-09, 46/79 clean under a 'Public Player' rate.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 10942, "courses": [{ "id": 12562, "holes": [18] }], "affiliationTypeId": 44590 },
+    "booking_url": "https://www.chronogolf.com/club/tri-county-country-club-new-york"
+  }
+]

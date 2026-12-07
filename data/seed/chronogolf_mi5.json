@@ -1,0 +1,15 @@
+[
+  {
+    "id": "mi-bella-vista-golf-course",
+    "name": "Bella Vista Golf Course",
+    "address": null, "town": "Coldwater", "state": "MI", "zip": null,
+    "lat": 41.8240235, "lng": -84.9607314,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Via a Fort Wayne-centered chronogolf onlineBookingEnabled=true sweep (round 95, aimed at NE Indiana; TX confirmed essentially fully mined this round after Abilene/Wichita Falls/Tyler all came back 0-new). chronogolf club 19153, course 23747 ('Bella Vista'), aff 120972 -- verified live 2026-07-11, clean unrestricted slots.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19153, "courses": [{ "id": 23747, "holes": [18] }], "affiliationTypeId": 120972 },
+    "booking_url": "https://www.chronogolf.com/club/bella-vista-golf-course"
+  }
+]

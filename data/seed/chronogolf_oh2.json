@@ -1,0 +1,54 @@
+[
+  {
+    "id": "oh-hueston-woods-golf-club",
+    "name": "Hueston Woods Golf Club",
+    "address": null, "town": "Oxford", "state": "OH", "zip": null,
+    "lat": 39.56012, "lng": -84.75217,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Second OH batch, via the Indianapolis-centered chronogolf onlineBookingEnabled=true sweep (round 45), deduped against the 21 OH courses already shipped round 32. chronogolf club 11288, course 12948, aff 45974 -- verified live 2026-07-09, 79/87 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 11288, "courses": [{ "id": 12948, "holes": [18] }], "affiliationTypeId": 45974 },
+    "booking_url": "https://www.chronogolf.com/club/hueston-woods-golf-course"
+  },
+  {
+    "id": "oh-stillwater-valley-golf-club",
+    "name": "Stillwater Valley Golf Club",
+    "address": null, "town": "Versailles", "state": "OH", "zip": null,
+    "lat": 40.181542, "lng": -84.464638,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 11553, course 13251, aff 47034 -- verified live 2026-07-09, 49/81 clean under a plain 'Golfer' rate.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 11553, "courses": [{ "id": 13251, "holes": [18] }], "affiliationTypeId": 47034 },
+    "booking_url": "https://www.chronogolf.com/club/stillwater-valley-golf-club-at-versailles"
+  },
+  {
+    "id": "oh-legendary-run-golf-club",
+    "name": "Legendary Run Golf Club",
+    "address": null, "town": "Cincinnati", "state": "OH", "zip": null,
+    "lat": 39.030914, "lng": -84.274347,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 11329, course 12992, aff 144185 -- verified live 2026-07-09, 31/103 clean under an 'Online' rate.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 11329, "courses": [{ "id": 12992, "holes": [18] }], "affiliationTypeId": 144185 },
+    "booking_url": "https://www.chronogolf.com/club/legendary-run-golf-club"
+  },
+  {
+    "id": "oh-beavercreek-golf-club",
+    "name": "Beavercreek Golf Club",
+    "address": null, "town": "Beavercreek", "state": "OH", "zip": null,
+    "lat": 39.770715, "lng": -84.027978,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 11049, course 12690, aff 45018 -- verified live 2026-07-09, 43/90 clean under a 'Non-Resident' rate -- normal municipal resident-tiering pattern.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 11049, "courses": [{ "id": 12690, "holes": [18] }], "affiliationTypeId": 45018 },
+    "booking_url": "https://www.chronogolf.com/club/beavercreek-golf-club"
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "id": "md-thousand-acres-golf-club",
+    "name": "Thousand Acres Golf Club",
+    "address": null, "town": "Swanton", "state": "MD", "zip": null,
+    "lat": 39.483591, "lng": -79.260967,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Second MD batch, via the Pittsburgh-centered chronogolf onlineBookingEnabled=true sweep (round 32), deduped against the 9 MD courses already shipped round 19. chronogolf club 18588, course 22172, aff 98835 -- verified live 2026-07-09, 38/73 clean under a plain 'Public' label.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 18588, "courses": [{ "id": 22172, "holes": [18] }], "affiliationTypeId": 98835 },
+    "booking_url": "https://www.chronogolf.com/club/thousand-acres-golf-course"
+  },
+  {
+    "id": "md-fore-sisters-golf-club",
+    "name": "Fore Sisters Golf Club",
+    "address": null, "town": "Rawlings", "state": "MD", "zip": null,
+    "lat": 39.5434936221578, "lng": -78.8878942156509,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19031, course 23386, aff 116495 -- verified live 2026-07-09, 58/58 clean on a second date (first date sampled was a fully booked-out 0-slot day).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19031, "courses": [{ "id": 23386, "holes": [18] }], "affiliationTypeId": 116495 },
+    "booking_url": "https://www.chronogolf.com/club/fore-sisters-golf-club-maryland-rawlings"
+  }
+]

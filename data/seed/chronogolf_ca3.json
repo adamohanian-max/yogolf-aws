@@ -1,0 +1,54 @@
+[
+  {
+    "id": "ca-whitehawk-ranch-golf-club",
+    "name": "Whitehawk Ranch Golf Club",
+    "address": null, "town": "Clio", "state": "CA", "zip": null,
+    "lat": 39.7169916, "lng": -120.5479896,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Third CA batch, via the Reno-centered chronogolf onlineBookingEnabled=true sweep (round 59), deduped against the 35 CA courses already shipped rounds 25/50. Sierra Nevada/Plumas County area not reached by either the LA or SF sweep. chronogolf club 18803, course 22659, aff 105006 -- verified live 2026-07-09, 13/58 clean on the near-term date; confirmed genuine via a far date showing real non-zero green fees ($159) and a mix of open/booked slots, no restrictions -- a busy premium resort course, not access-restricted.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 18803, "courses": [{ "id": 22659, "holes": [18] }], "affiliationTypeId": 105006 },
+    "booking_url": "https://www.chronogolf.com/club/whitehawk-ranch-golf-club"
+  },
+  {
+    "id": "ca-nakoma-resort-golf-course",
+    "name": "The Dragon Golf Course at Nakoma Resort",
+    "address": null, "town": "Clio", "state": "CA", "zip": null,
+    "lat": 39.7686959, "lng": -120.5266701,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 18988, course 23216 ('The Dragon'), aff 113658 -- verified live 2026-07-09, 41/55 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 18988, "courses": [{ "id": 23216, "holes": [18] }], "affiliationTypeId": 113658 },
+    "booking_url": "https://www.chronogolf.com/club/nakoma-resort-golf-course"
+  },
+  {
+    "id": "ca-graeagle-meadows-golf-course",
+    "name": "Graeagle Meadows Golf Course",
+    "address": null, "town": "Graeagle", "state": "CA", "zip": null,
+    "lat": 39.762345, "lng": -120.6133913,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 2710, course 3097, aff 11662 -- verified live 2026-07-09, 40/66 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 2710, "courses": [{ "id": 3097, "holes": [18] }], "affiliationTypeId": 11662 },
+    "booking_url": "https://www.chronogolf.com/club/graeagle-meadows-golf-course"
+  },
+  {
+    "id": "ca-bailey-creek-golf-course",
+    "name": "Bailey Creek Golf Course",
+    "address": null, "town": "Lake Almanor", "state": "CA", "zip": null,
+    "lat": 40.29113024167758, "lng": -121.1405980171963,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 2495, course 2877, aff 10802 -- verified live 2026-07-09, 28/56 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 2495, "courses": [{ "id": 2877, "holes": [18] }], "affiliationTypeId": 10802 },
+    "booking_url": "https://www.chronogolf.com/club/bailey-creek-golf-course"
+  }
+]

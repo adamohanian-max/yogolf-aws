@@ -1,0 +1,80 @@
+[
+  {
+    "id": "tn-jackson-national-bent-tree",
+    "name": "Jackson National / Bent Tree",
+    "address": null, "town": "Jackson", "state": "TN", "zip": null,
+    "lat": 35.6145, "lng": -88.8139,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Third TN batch, via the Memphis-centered chronogolf onlineBookingEnabled=true sweep (round 35), deduped against the 7 TN courses already shipped rounds 23/30. chronogolf club 17228, course 19735 ('Jackson National Golf Club'), aff 76337 -- verified live 2026-07-09, 82/84 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 17228, "courses": [{ "id": 19735, "holes": [18] }], "affiliationTypeId": 76337 },
+    "booking_url": "https://www.chronogolf.com/club/jackson-national-bent-tree"
+  },
+  {
+    "id": "tn-shiloh-falls-golf-club",
+    "name": "Shiloh Falls Golf Club",
+    "address": null, "town": "Counce", "state": "TN", "zip": null,
+    "lat": 34.96055922426135, "lng": -88.48551833558213,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 13340, course 15280, aff 54182 -- verified live 2026-07-09, 41/41 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 13340, "courses": [{ "id": 15280, "holes": [18] }], "affiliationTypeId": 54182 },
+    "booking_url": "https://www.chronogolf.com/club/shiloh-falls-golf-club"
+  },
+  {
+    "id": "tn-milan-golf-country-club",
+    "name": "Milan Golf & Country Club",
+    "address": null, "town": "Milan", "state": "TN", "zip": null,
+    "lat": 35.93314466643863, "lng": -88.72831336137652,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 13281, course 15221, aff 53946 -- verified live 2026-07-09, 81/81 clean on a second date (first date sampled was a fully booked-out 0-slot day).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 13281, "courses": [{ "id": 15221, "holes": [18] }], "affiliationTypeId": 53946 },
+    "booking_url": "https://www.chronogolf.com/club/milan-golf-country-club"
+  },
+  {
+    "id": "tn-pillow-springs-golf-course",
+    "name": "Pillow Springs Golf Course",
+    "address": null, "town": "Columbia", "state": "TN", "zip": null,
+    "lat": 35.56747180197765, "lng": -87.07594775174196,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19315, course 24205, aff 127619 -- verified live 2026-07-09, 67/70 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19315, "courses": [{ "id": 24205, "holes": [18] }], "affiliationTypeId": 127619 },
+    "booking_url": "https://www.chronogolf.com/club/pillow-springs-golf-course"
+  },
+  {
+    "id": "tn-the-river-club-golf-learning-center",
+    "name": "The River Club Golf & Learning Center",
+    "address": null, "town": "Clarksville", "state": "TN", "zip": null,
+    "lat": 36.5368370547286, "lng": -87.2848729022443,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 18779, course 22583 ('The River Club Golf'), aff 103566 -- verified live 2026-07-09, 51/70 clean (nb_holes=9). Despite 'Learning Center' in the name, this is a real bookable 9-hole course, not a practice-only facility.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 18779, "courses": [{ "id": 22583, "holes": [9] }], "affiliationTypeId": 103566 },
+    "booking_url": "https://www.chronogolf.com/club/the-river-club-golf-learning-center-tennessee"
+  },
+  {
+    "id": "tn-harpeth-hills-golf-course",
+    "name": "Harpeth Hills Golf Course",
+    "address": null, "town": "Nashville", "state": "TN", "zip": null,
+    "lat": 36.04907, "lng": -86.878198,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 13238, course 15170 ('Harpeth Hills 18 Holes Front'), aff 53774 -- verified live 2026-07-09, 2/75 clean; confirmed genuine via normal 7-day window under plain 'Public' label (nb_holes=9).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 13238, "courses": [{ "id": 15170, "holes": [9] }], "affiliationTypeId": 53774 },
+    "booking_url": "https://www.chronogolf.com/club/harpeth-hills-golf-course"
+  }
+]

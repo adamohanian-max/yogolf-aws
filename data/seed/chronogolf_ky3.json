@@ -1,0 +1,15 @@
+[
+  {
+    "id": "ky-emerald-greens-golf-course",
+    "name": "Emerald Greens Golf Course",
+    "address": null, "town": "Pikeville", "state": "KY", "zip": null,
+    "lat": 37.28299514194218, "lng": -83.18888305767088,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Third KY batch, via a Charleston WV-centered chronogolf onlineBookingEnabled=true sweep (round 66, motivated by WV's thin 2-course count). chronogolf club 19460, course 27190 ('Emerald Greens'), aff 134862 -- verified live 2026-07-10, clean unrestricted slots both near-term dates checked. Note: the sweep's other WV candidate, Grand Patrician Golf Course (Milton), was excluded -- its 'GPR Golf Course' entry returned zero slots across its ENTIRE 90-day booking window despite active/published status (only its pickleball courts appear actually live for online booking); see [[yogolf-dead-listings]] round 66.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19460, "courses": [{ "id": 27190, "holes": [18] }], "affiliationTypeId": 134862 },
+    "booking_url": "https://www.chronogolf.com/club/emerald-greens-golf-course-kentucky"
+  }
+]

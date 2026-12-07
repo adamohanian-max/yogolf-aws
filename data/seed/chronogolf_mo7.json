@@ -1,0 +1,54 @@
+[
+  {
+    "id": "mo-royal-meadows-golf-club",
+    "name": "Royal Meadows Golf Club",
+    "address": null, "town": "Kansas City", "state": "MO", "zip": null,
+    "lat": 39.0792719167473, "lng": -94.4448946728565,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Via a Kansas City-centered chronogolf onlineBookingEnabled=true sweep (round 115, KC metro never touched before -- big haul on both the MO and KS sides). chronogolf club 19347, course 26773 ('Royal Meadows'), aff 130739 -- verified live 2026-07-12, clean unrestricted slots.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19347, "courses": [{ "id": 26773, "holes": [18] }], "affiliationTypeId": 130739 },
+    "booking_url": "https://www.chronogolf.com/club/royal-meadows-golf-club-missouri-kansas-city"
+  },
+  {
+    "id": "mo-drumm-farm-golf-club",
+    "name": "Drumm Farm Golf Club",
+    "address": null, "town": "Independence", "state": "MO", "zip": null,
+    "lat": 39.1807048233387, "lng": -94.3878109207617,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19341, course 26765 ('Drumm Farm'), aff 130735 -- verified live 2026-07-12, clean unrestricted slots.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19341, "courses": [{ "id": 26765, "holes": [18] }], "affiliationTypeId": 130735 },
+    "booking_url": "https://www.chronogolf.com/club/drumm-farm-golf-club-missouri-independence"
+  },
+  {
+    "id": "mo-blue-springs-country-club",
+    "name": "Blue Springs Country Club",
+    "address": null, "town": "Blue Springs", "state": "MO", "zip": null,
+    "lat": 39.236421750583, "lng": -94.4219163724323,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19336, course 26760 ('Blue Springs'), aff 130745 -- verified live 2026-07-12, clean unrestricted slots.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19336, "courses": [{ "id": 26760, "holes": [18] }], "affiliationTypeId": 130745 },
+    "booking_url": "https://www.chronogolf.com/club/blue-springs-country-club"
+  },
+  {
+    "id": "mo-staley-farms-golf-club",
+    "name": "Staley Farms Golf Club",
+    "address": null, "town": "Kansas City", "state": "MO", "zip": null,
+    "lat": 39.2819904, "lng": -94.6112719,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19344, course 26771 ('Staley Farms'), aff 128525 -- verified live 2026-07-12, clean unrestricted slots.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19344, "courses": [{ "id": 26771, "holes": [18] }], "affiliationTypeId": 128525 },
+    "booking_url": "https://www.chronogolf.com/club/staley-farms-golf-club"
+  }
+]

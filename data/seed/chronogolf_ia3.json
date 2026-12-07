@@ -1,0 +1,15 @@
+[
+  {
+    "id": "ia-whispering-creek-golf-club",
+    "name": "Whispering Creek Golf Club",
+    "address": null, "town": "Sioux City", "state": "IA", "zip": null,
+    "lat": 42.475946, "lng": -96.3013432,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Third IA batch, via the Omaha-centered chronogolf onlineBookingEnabled=true sweep (round 63), deduped against the 7 IA courses already shipped rounds 29/60. chronogolf club 5427, course 6338 ('Whispering Creek Golf Club Championship'), aff 22530 -- verified live 2026-07-09, 15/17 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 5427, "courses": [{ "id": 6338, "holes": [18] }], "affiliationTypeId": 22530 },
+    "booking_url": "https://www.chronogolf.com/club/whispering-creek-golf-club"
+  }
+]

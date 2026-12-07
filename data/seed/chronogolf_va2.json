@@ -1,0 +1,15 @@
+[
+  {
+    "id": "va-mariners-landing-country-club",
+    "name": "Mariner's Landing Country Club",
+    "address": null, "town": "Huddleston", "state": "VA", "zip": null,
+    "lat": 37.141378, "lng": -79.488409,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Second VA entry, via the Charlotte-centered chronogolf onlineBookingEnabled=true sweep (round 43), deduped against the 1 VA course already shipped round 32. chronogolf club 14433, course 16561 ('Mariners Club Golf Course'), aff 58554 -- verified live 2026-07-09, 39/51 clean under a plain 'Public' label.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 14433, "courses": [{ "id": 16561, "holes": [18] }], "affiliationTypeId": 58554 },
+    "booking_url": "https://www.chronogolf.com/club/mariners-landing-golf-country-club"
+  }
+]

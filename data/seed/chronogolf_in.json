@@ -1,0 +1,93 @@
+[
+  {
+    "id": "in-creekside-golf-course",
+    "name": "Creekside Golf Course & Training Center",
+    "address": null, "town": "Valparaiso", "state": "IN", "zip": null,
+    "lat": 41.4765895640984, "lng": -87.0893810831146,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "First IN batch, via the Chicago-centered chronogolf onlineBookingEnabled=true sweep (round 21/22). chronogolf club 19391, course 26909, aff 130208 -- verified live 2026-07-08, 64/64 slots unrestricted (nb_holes=9).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19391, "courses": [{ "id": 26909, "holes": [9] }], "affiliationTypeId": 130208 },
+    "booking_url": "https://www.chronogolf.com/club/creekside-golf-course-indiana"
+  },
+  {
+    "id": "in-forest-park-golf-course",
+    "name": "Forest Park Golf Course",
+    "address": null, "town": "Valparaiso", "state": "IN", "zip": null,
+    "lat": 41.4868105789004, "lng": -87.0743563499972,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19392, course 26910, aff 130214 -- verified live 2026-07-08, 67/67 slots unrestricted. Distinct from ma-forest-park-country-club (Adams, MA, phone-only) -- same/similar name, different course.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19392, "courses": [{ "id": 26910, "holes": [18] }], "affiliationTypeId": 130214 },
+    "booking_url": "https://www.chronogolf.com/club/forest-park-golf-course-indiana-valparaiso"
+  },
+  {
+    "id": "in-pretty-lake-golf-club",
+    "name": "Pretty Lake Golf Club",
+    "address": null, "town": "Plymouth", "state": "IN", "zip": null,
+    "lat": 41.3281, "lng": -86.3767,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 18150, course 21141, aff 84500 -- verified live 2026-07-08, 60/60 slots unrestricted.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 18150, "courses": [{ "id": 21141, "holes": [18] }], "affiliationTypeId": 84500 },
+    "booking_url": "https://www.chronogolf.com/club/pretty-lake-golf-club"
+  },
+  {
+    "id": "in-mccormick-creek-golf-course",
+    "name": "McCormick Creek Golf Course",
+    "address": null, "town": "Nappanee", "state": "IN", "zip": null,
+    "lat": 41.45300774903635, "lng": -85.98797977116489,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 6383, course 7369, aff 26354 -- verified live 2026-07-08, 72/72 slots unrestricted.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 6383, "courses": [{ "id": 7369, "holes": [18] }], "affiliationTypeId": 26354 },
+    "booking_url": "https://www.chronogolf.com/club/mccormick-creek-golf-course"
+  },
+  {
+    "id": "in-the-farm-evansville",
+    "name": "The Farm",
+    "address": null, "town": "Evansville", "state": "IN", "zip": null,
+    "lat": 40.46253603603281, "lng": -87.61133474637165,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19532, course 27444, aff 138582 -- verified live 2026-07-08, 56/56 slots unrestricted. Distinct from pa-the-farm-golf-club (Mifflinburg, PA -- excluded, genuinely 6-hole, round 18) -- unrelated same-name course, this one genuinely 18 holes.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19532, "courses": [{ "id": 27444, "holes": [18] }], "affiliationTypeId": 138582 },
+    "booking_url": "https://www.chronogolf.com/club/the-farm"
+  },
+  {
+    "id": "in-coyote-crossing-golf-club",
+    "name": "Coyote Crossing Golf Club",
+    "address": null, "town": "West Lafayette", "state": "IN", "zip": null,
+    "lat": 40.50004675322822, "lng": -86.90094524232863,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19360, course 26800, aff 128901 -- verified live 2026-07-08, 76/76 slots unrestricted on a second date checked (first date sampled was a closed/booked-out 0-slot day).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19360, "courses": [{ "id": 26800, "holes": [18] }], "affiliationTypeId": 128901 },
+    "booking_url": "https://www.chronogolf.com/club/coyote-crossing-golf-club-indiana"
+  },
+  {
+    "id": "in-rock-hollow-golf-club",
+    "name": "Rock Hollow Golf Club",
+    "address": null, "town": "Peru", "state": "IN", "zip": null,
+    "lat": 40.753985, "lng": -86.120795,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 6458, course 7456, aff 26654 -- verified live 2026-07-08, 39/39 slots unrestricted.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 6458, "courses": [{ "id": 7456, "holes": [18] }], "affiliationTypeId": 26654 },
+    "booking_url": "https://www.chronogolf.com/club/rock-hollow-golf-club"
+  }
+]

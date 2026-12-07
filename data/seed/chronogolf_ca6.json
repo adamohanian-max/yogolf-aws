@@ -1,0 +1,15 @@
+[
+  {
+    "id": "ca-foothill-golf-course",
+    "name": "Foothill Golf Course",
+    "address": null, "town": "Citrus Heights", "state": "CA", "zip": null,
+    "lat": 38.691647, "lng": -121.324549,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Via a Sacramento-centered chronogolf onlineBookingEnabled=true sweep (round 107). Club's own courses array has 3 entries -- 'Simulator' (1 hole, non-golf), 'Foothill' (9 holes, the real course), 'Golf Lessons' (9 holes, a lessons product, not a real bookable round) -- picked the middle one. chronogolf club 2679, course 3066 ('Foothill'), aff 11538 ('Adult Public', 7-day window) -- verified live 2026-07-11, real slots on 5 of 6 dates checked across the full window.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 2679, "courses": [{ "id": 3066, "holes": [9] }], "affiliationTypeId": 11538 },
+    "booking_url": "https://www.chronogolf.com/club/foothill-golf-par3"
+  }
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "id": "tx-flying-l-guest-ranch-golf-club",
+    "name": "Flying L Guest Ranch Golf Club",
+    "address": null, "town": "Bandera", "state": "TX", "zip": null,
+    "lat": 29.712582, "lng": -99.047867,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Via a San Antonio-centered chronogolf onlineBookingEnabled=true sweep (round 91, TX Hill Country west of San Antonio, previously untouched). chronogolf club 13599, course 15578 ('Flying L Golf Course'), aff 55218 -- verified live 2026-07-11, clean unrestricted slots.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 13599, "courses": [{ "id": 15578, "holes": [18] }], "affiliationTypeId": 55218 },
+    "booking_url": "https://www.chronogolf.com/club/flying-l-guest-ranch-golf-club"
+  }
+]

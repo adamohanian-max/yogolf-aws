@@ -1,0 +1,41 @@
+[
+  {
+    "id": "mt-buffalo-hill-golf-club",
+    "name": "Buffalo Hill Golf Club",
+    "address": null, "town": "Kalispell", "state": "MT", "zip": null,
+    "lat": 48.21338838238522, "lng": -114.3157119409895,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Second MT batch, via a fresh chronogolf onlineBookingEnabled=true sweep centered on Missoula/Kalispell (round 62) -- MT had only ever been swept from Billings (eastern MT, round 39), which never reached western MT. chronogolf club 8933, course 10289 ('Championship Course'), aff 36554 -- verified live 2026-07-09, 74/76 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 8933, "courses": [{ "id": 10289, "holes": [18] }], "affiliationTypeId": 36554 },
+    "booking_url": "https://www.chronogolf.com/club/buffalo-hill-golf-club"
+  },
+  {
+    "id": "mt-village-greens-golf-course",
+    "name": "Village Greens Golf Course",
+    "address": null, "town": "Kalispell", "state": "MT", "zip": null,
+    "lat": 48.226525, "lng": -114.29876,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 8968, course 10325, aff 36694 -- only a 5-day 'Daily Green Fee' window, verified live 2026-07-09, 64/74 unrestricted within that window.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 8968, "courses": [{ "id": 10325, "holes": [18] }], "affiliationTypeId": 36694 },
+    "booking_url": "https://www.chronogolf.com/club/village-greens-golf-course-montana"
+  },
+  {
+    "id": "mt-meadow-lake-golf-resort",
+    "name": "Meadow Lake Golf Course",
+    "address": null, "town": "Columbia Falls", "state": "MT", "zip": null,
+    "lat": 48.38732304757261, "lng": -114.2089011306886,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 8952, course 10308 ('Meadow Lake'), aff 36630 -- verified live 2026-07-09, 69/80 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 8952, "courses": [{ "id": 10308, "holes": [18] }], "affiliationTypeId": 36630 },
+    "booking_url": "https://www.chronogolf.com/club/meadow-lake-golf-resort"
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "id": "ar-foxwood-country-club",
+    "name": "Foxwood Country Club",
+    "address": null, "town": "Jacksonville", "state": "AR", "zip": null,
+    "lat": 34.8928004, "lng": -92.0831776,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Second AR batch, via the Memphis-centered chronogolf onlineBookingEnabled=true sweep (round 35), deduped against the 2 AR courses already shipped round 34. chronogolf club 19233, course 23972 ('Foxwood'), aff 124827 -- verified live 2026-07-09, 50/58 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19233, "courses": [{ "id": 23972, "holes": [18] }], "affiliationTypeId": 124827 },
+    "booking_url": "https://www.chronogolf.com/club/foxwood-country-club-arkansas-jacksonville"
+  },
+  {
+    "id": "ar-russellville-country-club",
+    "name": "Russellville Country Club",
+    "address": null, "town": "Russellville", "state": "AR", "zip": null,
+    "lat": 35.34008959527983, "lng": -93.13984008836171,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 2111, course 2432, aff 9266 -- verified live 2026-07-09, 26/28 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 2111, "courses": [{ "id": 2432, "holes": [18] }], "affiliationTypeId": 9266 },
+    "booking_url": "https://www.chronogolf.com/club/russellville-country-club-arkansas"
+  }
+]

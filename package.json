@@ -1,0 +1,37 @@
+{
+  "name": "yogolf",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "npm run directory && npm run seed && next build",
+    "start": "next start",
+    "lint": "eslint",
+    "authoritative": "tsx scripts/build_authoritative.ts",
+    "places": "tsx scripts/build_places.ts",
+    "directory": "tsx scripts/build_directory_seed.ts",
+    "seed": "YOGOLF_DB_WRITABLE=1 tsx scripts/seed.ts",
+    "ratings": "tsx scripts/fetch_ratings.ts",
+    "audit": "tsx scripts/audit_coverage.ts",
+    "build:data": "npm run directory && npm run seed && npm run audit",
+    "test": "playwright test"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1",
+    "better-sqlite3": "^12.11.1",
+    "next": "16.2.10",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.10",
+    "tsx": "^4.23.0",
+    "typescript": "^5"
+  }
+}

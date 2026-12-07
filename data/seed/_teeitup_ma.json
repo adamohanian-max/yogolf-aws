@@ -1,0 +1,320 @@
+{
+  "_comment": "TeeItUp alias + facilityIds (kenna.io). timeZone for UTC->local. Consumed by build_provider_seed.ts.",
+  "courses": [
+    {
+      "match": "Chelmsford Country Club",
+      "alias": "chelmsford-country-club",
+      "facilityIds": [
+        5723
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://chelmsford-country-club.book.teeitup.golf/"
+    },
+    {
+      "match": "Chicopee Country Club",
+      "alias": "chicopee-country-club",
+      "facilityIds": [
+        5659
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://chicopee-country-club.book.teeitup.golf/"
+    },
+    {
+      "match": "Little Harbor Golf Club",
+      "alias": "little-harbor-country-club",
+      "facilityIds": [
+        11466
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://little-harbor-country-club.book.teeitup.golf/"
+    },
+    {
+      "match": "Merrimack Valley Golf Course",
+      "alias": "merrimack-valley-golf-club",
+      "facilityIds": [
+        16619
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://merrimack-valley-golf-club.book.teeitup.golf/"
+    },
+    {
+      "match": "Olde Scotland Links",
+      "alias": "7c60cf72-5f0a-45cc-bfcb-2075f12c45ab",
+      "facilityIds": [
+        15419
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://7c60cf72-5f0a-45cc-bfcb-2075f12c45ab.book.teeitup.com/"
+    },
+    {
+      "match": "Stoneham Oaks Golf Course",
+      "alias": "stoneham-oaks-golf-course",
+      "facilityIds": [
+        13987
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://stoneham-oaks-golf-course.book.teeitup.golf/"
+    },
+    {
+      "match": "Unicorn Golf Course",
+      "alias": "unicorn-golf-course",
+      "facilityIds": [
+        13988
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://unicorn-golf-course.book.teeitup.golf/"
+    },
+    {
+      "match": "Waverly Oaks Golf Club",
+      "alias": "waverly-oaks-golf-club",
+      "facilityIds": [
+        6345
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://waverly-oaks-golf-club.book.teeitup.golf/"
+    },
+    {
+      "match": "Agawam Municipal Golf Course",
+      "alias": "agawam-municipal-golf-course",
+      "facilityIds": [
+        8592
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://agawam-municipal-golf-course.book.teeitup.golf/"
+    },
+    {
+      "match": "Braintree Municipal Golf Course",
+      "alias": "braintree-municipal-golf-course",
+      "facilityIds": [
+        16026
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://braintree-municipal-golf-course.book.teeitup.golf/"
+    },
+    {
+      "match": "The Brookside Club",
+      "alias": "the-brookside-club",
+      "facilityIds": [
+        5684
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://the-brookside-club.book.teeitup.golf/"
+    },
+    {
+      "match": "Cranberry Valley Golf Course",
+      "alias": "cranberry-valley-golf-course",
+      "facilityIds": [
+        5212
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://cranberry-valley-golf-course.book.teeitup.golf/"
+    },
+    {
+      "match": "Gardner Municipal Golf Course",
+      "alias": "gardner-municipal-golf-course",
+      "facilityIds": [
+        13110
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://gardner-municipal-golf-course.book.teeitup.golf/"
+    },
+    {
+      "match": "Hyannis Golf Course",
+      "alias": "hyannis-golf-club",
+      "facilityIds": [
+        5476
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://hyannis-golf-club.book.teeitup.golf/"
+    },
+    {
+      "match": "Lakeville Country Club",
+      "alias": "lakeville-country-club",
+      "facilityIds": [
+        6696
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://lakeville-country-club.book.teeitup.golf/"
+    },
+    {
+      "match": "Ledges Golf Club",
+      "alias": "ledges-golf-club",
+      "facilityIds": [
+        4934
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://ledges-golf-club.book.teeitup.golf/"
+    },
+    {
+      "match": "Maynard Golf Course",
+      "alias": "maynard-golf-course",
+      "facilityIds": [
+        15974
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://maynard-golf-course.book.teeitup.golf/"
+    },
+    {
+      "match": "Norwood Country Club",
+      "alias": "norwood-country-club",
+      "facilityIds": [
+        5720
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://norwood-country-club.book.teeitup.golf/"
+    },
+    {
+      "match": "Rockland Golf Course",
+      "alias": "rockland-golf-course",
+      "facilityIds": [
+        11063
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://rockland-golf-course.book.teeitup.golf/"
+    },
+    {
+      "match": "Sandwich Hollows Golf Club",
+      "alias": "sandwich-hollows-golf-club",
+      "facilityIds": [
+        11207
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://sandwich-hollows-golf-club.book.teeitup.golf/"
+    },
+    {
+      "match": "St. Anne Country Club",
+      "alias": "st-anne-country-club",
+      "facilityIds": [
+        13629
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://st-anne-country-club.book.teeitup.golf/"
+    },
+    {
+      "match": "South Shore Country Club",
+      "alias": "south-shore-country-club",
+      "facilityIds": [
+        4926
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://south-shore-country-club.book.teeitup.golf/"
+    },
+    {
+      "match": "Cold Spring Country Club",
+      "alias": "cold-spring-country-club",
+      "facilityIds": [
+        9516
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://cold-spring-country-club.book.teeitup.golf/"
+    },
+    {
+      "match": "River Run Golf Club",
+      "alias": "river-run-golf-club",
+      "facilityIds": [
+        950
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://river-run-golf-club.book.teeitup.golf/"
+    },
+    {
+      "match": "Kings Way Golf Club",
+      "alias": "kings-way-golf-club",
+      "facilityIds": [
+        8376
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://kings-way-golf-club.book.teeitup.golf/"
+    },
+    {
+      "match": "Presidents Golf Course",
+      "alias": "presidents-golf-course",
+      "facilityIds": [
+        17943
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://presidents-golf-course.book.teeitup.golf/"
+    },
+    {
+      "match": "Crosswinds Golf Club",
+      "alias": "crosswinds-golf-club",
+      "facilityIds": [
+        4839
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://crosswinds-golf-club.book.teeitup.golf/"
+    },
+    {
+      "match": "Hillview Golf Course",
+      "alias": "hillview-golf-course",
+      "facilityIds": [
+        4404
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://hillview-golf-course.book.teeitup.golf/"
+    },
+    {
+      "match": "Ponkapoag Golf Club",
+      "alias": "ponkapoag-golf-course",
+      "facilityIds": [
+        17927
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://ponkapoag-golf-course.book.teeitup.golf/"
+    },
+    {
+      "match": "Winthrop Golf Club",
+      "alias": "winthrop-golf-club",
+      "facilityIds": [
+        15263
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://winthrop-golf-club.book.teeitup.golf/"
+    },
+    {
+      "match": "Bedrock Golf Club",
+      "alias": "bedrock-golf-club",
+      "facilityIds": [
+        13256
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://bedrock-golf-club.book.teeitup.golf/"
+    },
+    {
+      "match": "Crystal Lake Golf Club",
+      "alias": "crystal-lake-golf",
+      "facilityIds": [
+        13676
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://crystal-lake-golf.book.teeitup.golf/"
+    },
+    {
+      "match": "Olde Scotland Links at Bridgewater",
+      "alias": "7c60cf72-5f0a-45cc-bfcb-2075f12c45ab",
+      "facilityIds": [
+        15419
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://7c60cf72-5f0a-45cc-bfcb-2075f12c45ab.book.teeitup.golf/"
+    },
+    {
+      "match": "Squirrel Run Country Club",
+      "alias": "squirrel-run-golf-club",
+      "facilityIds": [
+        4328
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://squirrel-run-golf-club.book.teeitup.golf/"
+    },
+    {
+      "match": "Quail Hollow Country Club",
+      "alias": "quail-hollow-country-club-4",
+      "facilityIds": [
+        15927
+      ],
+      "timeZone": "America/New_York",
+      "bookingUrl": "https://quail-hollow-country-club-4.book.teeitup.golf/"
+    }
+  ]
+}

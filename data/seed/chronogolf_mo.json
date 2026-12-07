@@ -1,0 +1,93 @@
+[
+  {
+    "id": "mo-missouri-bluffs-golf-club",
+    "name": "Missouri Bluffs Golf Club",
+    "address": null, "town": "St. Charles", "state": "MO", "zip": null,
+    "lat": 38.7022633, "lng": -90.6746794,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "First MO batch, via a fresh chronogolf onlineBookingEnabled=true sweep centered on St. Louis (round 30). chronogolf club 8723, course 10063, aff 35714 -- verified live 2026-07-09, 45/77 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 8723, "courses": [{ "id": 10063, "holes": [18] }], "affiliationTypeId": 35714 },
+    "booking_url": "https://www.chronogolf.com/club/missouri-bluffs-golf-club"
+  },
+  {
+    "id": "mo-the-links-at-dardenne",
+    "name": "The Links at Dardenne",
+    "address": null, "town": "O'Fallon", "state": "MO", "zip": null,
+    "lat": 38.755007, "lng": -90.706608,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 8800, course 10150, aff 36022 -- verified live 2026-07-09, 63/94 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 8800, "courses": [{ "id": 10150, "holes": [18] }], "affiliationTypeId": 36022 },
+    "booking_url": "https://www.chronogolf.com/club/the-links-at-dardenne"
+  },
+  {
+    "id": "mo-golf-club-of-wentzville",
+    "name": "Golf Club of Wentzville",
+    "address": null, "town": "Wentzville", "state": "MO", "zip": null,
+    "lat": 38.7860284, "lng": -90.8954005,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 8671, course 10009 ('Wentzville'), aff 35506 -- verified live 2026-07-09, 74/93 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 8671, "courses": [{ "id": 10009, "holes": [18] }], "affiliationTypeId": 35506 },
+    "booking_url": "https://www.chronogolf.com/club/golf-club-of-wentzville"
+  },
+  {
+    "id": "mo-meramec-lakes-golf-course",
+    "name": "Meramec Lakes Golf Course",
+    "address": null, "town": "St. Clair", "state": "MO", "zip": null,
+    "lat": 38.3186, "lng": -90.9153,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19517, course 27378, aff 137306 -- verified live 2026-07-09, 16/29 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19517, "courses": [{ "id": 27378, "holes": [18] }], "affiliationTypeId": 137306 },
+    "booking_url": "https://www.chronogolf.com/club/meramec-lakes-golf-course"
+  },
+  {
+    "id": "mo-holiday-ranch-golf-club",
+    "name": "Holiday Ranch Golf Club",
+    "address": null, "town": "Cuba", "state": "MO", "zip": null,
+    "lat": 38.04197688391132, "lng": -91.3965364576702,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19772, course 28067 ('Holiday Ranch'), aff 148029 -- verified live 2026-07-09, 87/87 clean (nb_holes=9).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19772, "courses": [{ "id": 28067, "holes": [9] }], "affiliationTypeId": 148029 },
+    "booking_url": "https://www.chronogolf.com/club/holiday-ranch-golf-club"
+  },
+  {
+    "id": "mo-st-james-golf-club",
+    "name": "St James Golf Club",
+    "address": null, "town": "St. James", "state": "MO", "zip": null,
+    "lat": 37.98326889405456, "lng": -91.59726215767141,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 8778, course 10125 ('St James Golf Club'), aff 35934 -- verified live 2026-07-09, 51/51 clean on a second date (first date sampled was a fully booked-out 0-slot day) (nb_holes=9).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 8778, "courses": [{ "id": 10125, "holes": [9] }], "affiliationTypeId": 35934 },
+    "booking_url": "https://www.chronogolf.com/club/st-james-golf-club"
+  },
+  {
+    "id": "mo-cape-girardeau-country-club",
+    "name": "Cape Girardeau Country Club",
+    "address": null, "town": "Cape Girardeau", "state": "MO", "zip": null,
+    "lat": 37.330771, "lng": -89.507471,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 8629, course 9960 ('Cape Girardeau'), aff 35338 -- verified live 2026-07-09, 64/64 clean on a second date (first date sampled was a fully booked-out 0-slot day).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 8629, "courses": [{ "id": 9960, "holes": [18] }], "affiliationTypeId": 35338 },
+    "booking_url": "https://www.chronogolf.com/club/cape-girardeau-country-club"
+  }
+]

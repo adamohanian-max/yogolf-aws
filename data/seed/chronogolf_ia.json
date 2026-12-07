@@ -1,0 +1,15 @@
+[
+  {
+    "id": "ia-brooks-golf",
+    "name": "Brooks Golf",
+    "address": null, "town": "Okoboji", "state": "IA", "zip": null,
+    "lat": 43.38913, "lng": -95.13098,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "First IA entry, via the Minneapolis-centered chronogolf onlineBookingEnabled=true sweep (round 29). chronogolf club 5121, course 21775 ('Links / Mounds'), aff 21306 -- verified live 2026-07-08, 40/73 clean (nb_holes=9).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 5121, "courses": [{ "id": 21775, "holes": [9] }], "affiliationTypeId": 21306 },
+    "booking_url": "https://www.chronogolf.com/club/brooks-national-golf-club"
+  }
+]

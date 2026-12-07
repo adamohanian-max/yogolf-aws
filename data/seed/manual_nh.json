@@ -1,0 +1,50 @@
+[
+  {
+    "id": "nh-hidden-creek-golf-club",
+    "name": "Hidden Creek Golf Club",
+    "address": null,
+    "town": "Litchfield",
+    "state": "NH",
+    "zip": "03052",
+    "lat": 42.843,
+    "lng": -71.455,
+    "phone": "603-262-9272",
+    "website": "http://hiddencreeknh.com/",
+    "holes_total": 9,
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "provider": "foreup",
+    "provider_config": {
+      "courseId": 20454,
+      "scheduleId": 4585,
+      "bookingClass": 14991
+    },
+    "booking_url": "https://foreupsoftware.com/index.php/booking/20454/4585",
+    "notes": "foreup course 20454, schedule 4585, booking class 14991 (Online Booking). NOT in the newhampshiregolf.com directory -- a real public NH course the roster source simply omits, surfaced only by the id sweep. Found by an id sweep of ForeUp scoped to NH (scripts/foreup_harvest.ts --scan 17500 23600 --state NH); the account itself reports state=NH, so identity is verified by construction. Coordinates are the 03052 zip centroid (data/zips.csv); replace with the real ones if a better source appears."
+  },
+  {
+    "id": "nh-canterbury-woods-country-club",
+    "name": "Canterbury Woods Country Club",
+    "address": null,
+    "town": "Canterbury",
+    "state": "NH",
+    "zip": "03224",
+    "lat": 43.357,
+    "lng": -71.557,
+    "phone": "603-783-9400",
+    "website": "https://www.canterburywoodscc.com/",
+    "holes_total": 18,
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "provider": "fallback",
+    "provider_config": {},
+    "booking_url": "https://www.google.com/search?q=Canterbury+Woods+Country+Club+Canterbury+NH+golf+tee+times",
+    "notes": "NOT in the newhampshiregolf.com directory -- surfaced by the ForeUp NH id sweep as course 20478 (state=NH), but that account publishes no schedules, so there is nothing live to read. Booking link only. Coordinates are the 03224 zip centroid."
+  }
+]

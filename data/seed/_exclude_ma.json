@@ -1,0 +1,154 @@
+{
+  "_comment": "Applied by seed.ts and the build_* scripts, GLOBALLY across all states (not MA-scoped despite the filename). junkPatterns are case-insensitive regex fragments matched against course name (test/admin/duplicate/non-golf ForeUp accounts). privateClubs are members-only MA clubs with no public tee times \u2014 excluded per 'public courses only'. Semi-private courses that sell public tee times are intentionally KEPT. `closed` (permanently closed) and `knownGap` (a public course we knowingly cannot cover) are reasoned exemptions read ONLY by scripts/audit_coverage.ts: a roster course listed here counts as reconciled instead of failing the coverage gate. Each entry is {name, reason}. 2026-07-08: removed the `^old ` junkPattern -- it was meant to catch 'Old Pakachoag Golf Course' (already separately excluded by exact id in duplicateIds), but as the roster expanded past MA it started wrongly killing legitimately-named courses like 'Old Tappan Golf Course' (NJ, a real town name, not a stale duplicate). Prefer exact duplicateIds over broad name-prefix patterns when the collision risk isn't MA-local. Also removed `tennis$` for the same reason: its real target (`ma-trull-brook-tennis`, a stale duplicate listing) is already covered by exact id in duplicateIds, but the bare regex was killing real golf-and-tennis clubs whose name legitimately ends in 'Tennis' (e.g. Colonial Golf & Tennis, PA) once the roster expanded past MA. 2026-07-08 (round 22): also removed the bare `\\bspa\\b` pattern for the same reason -- it was killing 'Grand Geneva Resort & Spa' (WI, real, live, verified). Unlike the two prior fixes, I couldn't confirm an exact duplicateIds entry this specific pattern was protecting against, but the more specific `club and spa` phrase pattern (still present, a few entries below) almost certainly covers whatever real junk case this was meant for, and a bare word-boundary match on 'spa' is exactly the kind of overly-broad pattern that keeps colliding with real golf resorts (spa amenities are extremely common at nicer courses) as the roster grows past MA.",
+  "junkPatterns": [
+    "\\bdemo\\b",
+    "\\btest\\b",
+    "\\(delete\\)",
+    "\\bold delete\\b",
+    "\\bdelete\\b",
+    "cancel(l)?ed",
+    "\\binactive\\b",
+    "catering",
+    "\\bllc\\b",
+    "management",
+    "goulart",
+    "\\bgolf rx\\b",
+    "golf 365",
+    "365 ",
+    "simulator",
+    "indoor",
+    "lounge",
+    "kenmore square",
+    "fenway ridge",
+    "berklee creek",
+    "aberdeen ridge",
+    "club and spa",
+    "kingsbury club"
+  ],
+  "duplicateIds": [
+    "ma-old-pakachoag-golf-course",
+    "ma-old-newbury-golf-club",
+    "ma-the-captains-golf-course-ma",
+    "ma-whaling-city-golf-course-old",
+    "ma-mink-meadows",
+    "ma-pinecrest-golf-course-canceled",
+    "ma-trull-brook-tennis",
+    "ma-st-marks-golf-club-at-st-marks-school",
+    "ma-lynnfield-center-golf-club",
+    "ma-crystal-springs-golf-club",
+    "ma-wading-river-golf-course",
+    "ma-woodbriar-falmouth",
+    "ma-edgewood-golf-club",
+    "ma-green-hill-golf-course-ma",
+    "ma-olde-scotland-links",
+    "ma-river-bend-country-club"
+  ],
+  "privateClubs": [
+    "Andover Country Club",
+    "Country Club of Billerica",
+    "Country Club of Wilbraham",
+    "Nabnasset Lake Country Club",
+    "Nabnasset Lake",
+    "Stockbridge Golf Club",
+    "Whitinsville Golf Club",
+    "Rockport Golf Club",
+    "Lexington Golf Club",
+    "Bear Hill Golf Club",
+    "Tatnuck Country Club",
+    "Wyantenuck Country Club",
+    "Lebaron Hill Country Club",
+    "Cohasse Country Club",
+    "Cohasse Golf Club",
+    "Wenham Country Club",
+    "Nehoiden Golf Club",
+    "Vesper Country Club",
+    "Winchester Country Club",
+    "Concord Country Club",
+    "Charles River Country Club",
+    "Belmont Country Club",
+    "Oakley Country Club",
+    "Brae Burn Country Club",
+    "The Country Club",
+    "Ledgemont Country Club",
+    "Bellevue Golf Club",
+    "Blue Hill Country Club",
+    "Crestwood Country Club",
+    "Indian Ridge Country Club",
+    "Thomson Country Club"
+  ],
+  "closed": [],
+  "knownGap": [
+    {
+      "name": "Hickory Hills Golf Course",
+      "reason": "2026-07-24 roster_failures.tsv triage. Golfmassachusetts spells it 'Hickory Hills' (plural); the real course in Methuen is 'Hickory Hill Golf Course' (singular) and IS shipped live via foreup (ma-hickory-hill-golf-course, course 19557/schedule 1829). Excused here only so the plural directory spelling stops nagging the coverage audit — it is genuinely covered."
+    },
+    {
+      "name": "Elmcrest Country Club",
+      "reason": "2026-07-24 roster_failures.tsv triage. Public (E. Longmeadow) but no confirmed live online booking: its chronogolf /club/ page is a dead SEO stub (onlineBookingEnabled=false, same pattern as Pine Grove). No other provider found. Uncoverable until it turns on online booking or adopts a supported provider."
+    },
+    {
+      "name": "Skyline Country Club",
+      "reason": "2026-07-24 roster_failures.tsv triage. Public/semi (Lanesboro, Berkshires) but chronogolf page is a dead stub (onlineBookingEnabled=false). No live online booking found."
+    },
+    {
+      "name": "The Orchards",
+      "reason": "2026-07-24 roster_failures.tsv triage. The Orchards Golf Club (S. Hadley), public/semi but chronogolf page is a dead stub (onlineBookingEnabled=false); leans on membership. No live online booking found."
+    },
+    {
+      "name": "Hillcrest Country Club",
+      "reason": "2026-07-24 roster_failures.tsv triage. Public 9-hole (Leicester) but phone-only/walk-up — no online tee-time booking on any supported provider."
+    },
+    {
+      "name": "Lakeview Golf Club",
+      "reason": "2026-07-24 roster_failures.tsv triage. Public 9-hole (Wenham); official site defunct, no online booking on any supported provider — phone-only."
+    },
+    {
+      "name": "Pine Oaks Golf Club",
+      "reason": "2026-07-24 roster_failures.tsv triage. Public 9-hole (S. Easton); walk-in / 'no tee times needed' — no online booking to cover."
+    },
+    {
+      "name": "The Golf Course at Wyndhurst Manor",
+      "reason": "2026-07-24 roster_failures.tsv triage. Public resort course (Lenox, Miraval) but books through Miraval's proprietary resort system, not any of the supported providers — no standard-platform tee sheet to adapt."
+    },
+    {
+      "name": "Old Newbury Golf Club",
+      "reason": "same physical course as 'Ould Newbury Golf Club' (correct spelling; identical phone 978-465-9888 area, same road) under an old/misspelled roster name — already covered live via foreup under ma-ould-newbury-golf-club; the town field differs ('Newbury' vs 'Newburyport') so the automatic town-grouped dedupe (lib/dedupe.ts sameCourse()) didn't merge them. Surfaced 2026-07-08 as a side effect of removing the overly-broad '^old ' junkPattern (see junkPatterns comment) which had been silently suppressing this roster row for an unrelated reason."
+    },
+    {
+      "name": "St. Marks Golf Club at St Marks School",
+      "reason": "same physical course as 'Southborough Golf Club' (identical address/rating/website southboroughgolfclub.com) under a different roster name — already covered live via golfrev under ma-southborough-golf-club; kept as a separate roster line item because the two names don't share enough tokens for the automatic town-grouped dedupe (lib/dedupe.ts sameCourse()) to merge them"
+    },
+    {
+      "name": "Lynnfield Center Golf Club",
+      "reason": "same physical course as 'Reedy Meadow Golf Course' (identical google_rating/google_reviews/score, coords ~0.5mi apart, both part of the town's lynnfieldgolf.com two-course operation) under an old/alternate name — already covered live via foreup under ma-reedy-meadow-golf-course; name dissimilarity prevented the automatic town-grouped dedupe from merging them"
+    },
+    {
+      "name": "Crystal Springs Golf Club",
+      "reason": "same physical course as 'Crystal Lake Golf Club' (identical website crystallake-golf.com, google_rating/reviews/score) under an old/alternate name — already covered live via teeitup under ma-crystal-lake-golf-club; found via a catalog-wide sweep for fallback/live pairs sharing identical rating+review+score in the same town"
+    },
+    {
+      "name": "Wading River Golf Course",
+      "reason": "same physical course as 'Links at Mass Golf' (identical website linksatmassgolf.org, google_rating/reviews/score) under an old/alternate name — already covered live via foreup under ma-links-at-mass-golf; found via the same catalog-wide duplicate sweep"
+    },
+    {
+      "name": "Woodbriar - Falmouth",
+      "reason": "same physical course as 'Falmouth Country Club' (identical website falmouthcountryclub.com, google_rating/reviews/score) under an old/alternate name — already covered live via chronogolf under ma-falmouth-country-club (confirmed in iter16 recon before the catalog-wide sweep found it independently)"
+    },
+    {
+      "name": "Edgewood Golf Club",
+      "reason": "duplicate/mislabeled entry for the real course at 161 Sheep Pasture Rd, Southwick, MA (covered live via foreup as ma-edgewood-golf-course-ma, identical courseId/scheduleId/bookingClass) — the 'Auburn, MA' town this roster line claims is wrong; verified via web search there is no Edgewood golf course in Auburn MA, only a same-name course in Auburn, ILLINOIS (golfedgewood.com) that this line was likely conflated with"
+    },
+    {
+      "name": "Green Hill Golf Course (MA)",
+      "reason": "same physical course as 'Worcester Green Hill Municipal Golf Club' (identical courseId/scheduleId 21206/7270) under a shorter/alternate name — kept the Worcester-named record since it has a real street address (2 Green Hill Ave) and explicit bookingClass; already covered live via foreup"
+    },
+    {
+      "name": "Olde Scotland Links",
+      "reason": "same physical course as 'Olde Scotland Links at Bridgewater' (identical teeitup facility 15419) under a shorter name — kept the '...at Bridgewater' record since it carries a real street address (690 Pine St) from the golfmassachusetts roster source; already covered live via teeitup"
+    },
+    {
+      "name": "River Bend Country Club",
+      "reason": "same physical course as 'West Bridgewater Country Club' (identical clubcaddie shard/apikey/courseId) under an old/alternate name — kept the West Bridgewater-named record (higher review count, has phone number); already covered live via clubcaddie"
+    }
+  ]
+}

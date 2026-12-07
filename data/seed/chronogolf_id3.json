@@ -1,0 +1,54 @@
+[
+  {
+    "id": "id-banbury-golf-course",
+    "name": "BanBury Golf Course",
+    "address": null, "town": "Eagle", "state": "ID", "zip": null,
+    "lat": 43.671142, "lng": -116.35809,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Third ID batch, via the Boise-centered chronogolf onlineBookingEnabled=true sweep (round 65) -- ID had only 3 edge-hit courses all session (Moscow/Hayden Lake far north via a Spokane-area sweep, American Falls far south), elongated-state heuristic confirmed. chronogolf club 5443, course 6357 ('BanBury Golf Course'), aff 22594 ('Public') -- verified live 2026-07-10, clean unrestricted slots. NOTE: chronogolf's own marketplace search API returns a malformed slug for this club (a full URL string 'https-www-chronogolf-com-club-banbury-golf-course' instead of a real slug) -- their own club-page routing tolerates it literally as the path, so booking_url below uses that exact literal string; a normal 'banbury-golf-course' guess 404s.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 5443, "courses": [{ "id": 6357, "holes": [18] }], "affiliationTypeId": 22594 },
+    "booking_url": "https://www.chronogolf.com/club/https-www-chronogolf-com-club-banbury-golf-course"
+  },
+  {
+    "id": "id-jug-mountain-ranch-golf-course",
+    "name": "Jug Mountain Ranch Golf Course",
+    "address": null, "town": "McCall", "state": "ID", "zip": null,
+    "lat": 44.83725889899806, "lng": -116.0362024232588,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19741, course 27981 ('Jug Mountain'), aff 146862 -- verified live 2026-07-10, real $77 green fees, unrestricted.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19741, "courses": [{ "id": 27981, "holes": [18] }], "affiliationTypeId": 146862 },
+    "booking_url": "https://www.chronogolf.com/club/jug-mountain-ranch-golf-course"
+  },
+  {
+    "id": "id-bigwood-golf-course",
+    "name": "Bigwood Golf Course",
+    "address": null, "town": "Ketchum", "state": "ID", "zip": null,
+    "lat": 43.6938335054858, "lng": -114.3662595423277,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 5444, course 6358 ('Bigwood'), aff 22598 ('Public') -- verified live 2026-07-10, unrestricted, 7-day booking window.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 5444, "courses": [{ "id": 6358, "holes": [9] }], "affiliationTypeId": 22598 },
+    "booking_url": "https://www.chronogolf.com/club/bigwood-golf-course"
+  },
+  {
+    "id": "id-clear-lake-country-club",
+    "name": "Clear Lake Country Club",
+    "address": null, "town": "Buhl", "state": "ID", "zip": null,
+    "lat": 42.66851715443423, "lng": -114.7757017339457,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 5457, course 6371 ('Clear Lake'), aff 150414 ('Rocky Mountain PGA Pass') -- verified live 2026-07-10, unrestricted, 7-day booking window.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 5457, "courses": [{ "id": 6371, "holes": [18] }], "affiliationTypeId": 150414 },
+    "booking_url": "https://www.chronogolf.com/club/clear-lake-country-club"
+  }
+]

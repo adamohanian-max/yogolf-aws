@@ -1,0 +1,41 @@
+[
+  {
+    "id": "nj-old-tappan-golf-course",
+    "name": "Old Tappan Golf Course",
+    "address": null, "town": "Old Tappan", "state": "NJ", "zip": null,
+    "lat": 41.022792, "lng": -73.97852,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "First NJ batch, via chronogolf onlineBookingEnabled=true sweep (round 9) filtered for province='New Jersey'. chronogolf club 10001, course 11474, aff 118745 -- verified live 2026-07-08, 46/70 unrestricted; the rest blocked for 'Non - Old Tappan Resident Public Weekday' specifically (normal municipal resident-priority tiering, majority of slots still open to non-residents).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 10001, "courses": [{ "id": 11474, "holes": [9] }], "affiliationTypeId": 118745 },
+    "booking_url": "https://www.chronogolf.com/club/old-tappan-golf-course"
+  },
+  {
+    "id": "nj-skyway-golf-course",
+    "name": "Skyway Golf Course",
+    "address": null, "town": "Jersey City", "state": "NJ", "zip": null,
+    "lat": 40.7332817810995, "lng": -74.0918166427154,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 18930, course 23070, aff 111290 -- verified live 2026-07-08, 79/79 slots unrestricted (nb_holes=9).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 18930, "courses": [{ "id": 23070, "holes": [9] }], "affiliationTypeId": 111290 },
+    "booking_url": "https://www.chronogolf.com/club/skyway-golf-course"
+  },
+  {
+    "id": "nj-great-gorge-golf-club",
+    "name": "Great Gorge Golf Club",
+    "address": null, "town": "Vernon Township", "state": "NJ", "zip": null,
+    "lat": 41.1906691791166, "lng": -74.5291790846563,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 18456, course 22314 ('Great Gorge - Red' -- likely one of multiple 9-hole loops at a larger facility, only this one confirmed/verified), aff 94044 -- verified live 2026-07-08, 40/40 slots unrestricted.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 18456, "courses": [{ "id": 22314, "holes": [18] }], "affiliationTypeId": 94044 },
+    "booking_url": "https://www.chronogolf.com/club/great-gorge-golf-club"
+  }
+]

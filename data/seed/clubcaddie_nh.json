@@ -1,0 +1,80 @@
+[
+  {
+    "id": "nh-amherst-country-club",
+    "name": "Amherst Country Club",
+    "address": "72 Ponemah Rd",
+    "town": "Amherst",
+    "state": "NH",
+    "zip": "03031",
+    "lat": 42.828546,
+    "lng": -71.608933,
+    "phone": "603-673-9908",
+    "website": "https://amherstcountryclub.com",
+    "holes_total": 18,
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "clubcaddie cc28 course 103435. Widget config read off the course's own site by scripts/clubcaddie_harvest.ts, so the course identity is verified by construction.",
+    "provider": "clubcaddie",
+    "provider_config": {
+      "shard": "cc28",
+      "apikey": "edfdabab",
+      "courseId": 103435
+    },
+    "booking_url": "https://apimanager-cc28.clubcaddie.com/webapi/view/edfdabab"
+  },
+  {
+    "id": "nh-waumbek-golf-club",
+    "name": "Waumbek Golf Club",
+    "address": "Route 2",
+    "town": "Jefferson",
+    "state": "NH",
+    "zip": "03583",
+    "lat": 44.4161,
+    "lng": -71.4742,
+    "phone": null,
+    "website": "https://waumbek.com",
+    "holes_total": 18,
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "clubcaddie cc28 course 103438. Widget config read off the course's own site by scripts/clubcaddie_harvest.ts, so the course identity is verified by construction.",
+    "provider": "clubcaddie",
+    "provider_config": {
+      "shard": "cc28",
+      "apikey": "hdfdabab",
+      "courseId": 103438
+    },
+    "booking_url": "https://apimanager-cc28.clubcaddie.com/webapi/view/hdfdabab"
+  },
+  {
+    "id": "nh-bretwood-golf-course",
+    "name": "Bretwood Golf Course",
+    "address": "E Surry Rd",
+    "town": "Keene",
+    "state": "NH",
+    "zip": null,
+    "lat": 42.963135,
+    "lng": -72.299568,
+    "phone": null,
+    "website": "https://bretwoodgc.com/",
+    "holes_total": 18,
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "provider": "clubcaddie",
+    "provider_config": {
+      "shard": "cc30",
+      "apikey": "icgdabab",
+      "courseId": 103529
+    },
+    "booking_url": "https://apimanager-cc30.clubcaddie.com/webapi/view/icgdabab",
+    "notes": "clubcaddie cc30 course 103529. Provider and ids read off the course's own website, reached via the newhampshiregolf.com detail page's 'Visit Course Website' / 'Book Tee Time - Direct' redirects (scripts/directory_sites.ts) -- so the course identity is verified by construction, not name-matched against a national provider."
+  }
+]

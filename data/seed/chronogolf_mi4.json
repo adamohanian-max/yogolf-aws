@@ -1,0 +1,15 @@
+[
+  {
+    "id": "mi-youngs-golf-recreation-dining",
+    "name": "Young's Golf & Recreation & Dining",
+    "address": null, "town": "Iron River", "state": "MI", "zip": null,
+    "lat": 46.0520584800495, "lng": -88.5239946452966,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Via a Marquette-centered chronogolf onlineBookingEnabled=true sweep (round 88) -- MI's prior sweeps (round 58) only reached the Lower Peninsula, this is MI's first Upper Peninsula course. chronogolf club 18865, course 22884 ('Young's Golf', a real par-72 18-hole course despite the venue's multi-purpose name), aff 108663 -- verified live 2026-07-11, clean unrestricted slots. Also confirmed MD fully covered (Salisbury sweep, 0 new), CO fully covered (Durango/Grand Junction, 0 new), and Moab UT a genuine 0-presence gap this round.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 18865, "courses": [{ "id": 22884, "holes": [18] }], "affiliationTypeId": 108663 },
+    "booking_url": "https://www.chronogolf.com/club/young-s-golf-recreation-dining"
+  }
+]

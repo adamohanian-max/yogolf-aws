@@ -1,0 +1,54 @@
+[
+  {
+    "id": "oh-split-rock-golf-club",
+    "name": "Split Rock Golf Club",
+    "address": null, "town": "Orient", "state": "OH", "zip": null,
+    "lat": 39.763338, "lng": -83.123197,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Third OH batch, via a fresh chronogolf onlineBookingEnabled=true sweep centered on Columbus (round 54) -- OH had only been swept from Pittsburgh (round 32) and Indianapolis (round 45) edges, no direct center. chronogolf club 11536, course 13231 ('@Split Rock'), aff 46966 -- verified live 2026-07-09, 43/46 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 11536, "courses": [{ "id": 13231, "holes": [18] }], "affiliationTypeId": 46966 },
+    "booking_url": "https://www.chronogolf.com/club/split-rock-golf-club"
+  },
+  {
+    "id": "oh-mill-creek-golf-club",
+    "name": "Mill Creek Golf Club",
+    "address": null, "town": "Columbus", "state": "OH", "zip": null,
+    "lat": 40.269109, "lng": -83.192816,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 11377, course 13046 ('Mill Creek Golf Course (Outdoor)'), aff 46330 -- verified live 2026-07-09, 10/100 clean; confirmed genuine via normal 14-day window under plain 'Public' label.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 11377, "courses": [{ "id": 13046, "holes": [18] }], "affiliationTypeId": 46330 },
+    "booking_url": "https://www.chronogolf.com/club/mill-creek-golf-club-ohio"
+  },
+  {
+    "id": "oh-deer-creek-state-park-golf-club",
+    "name": "Deer Creek State Park Golf Club",
+    "address": null, "town": "Mount Sterling", "state": "OH", "zip": null,
+    "lat": 39.64597, "lng": -83.25016,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 11155, course 12802, aff 45442 -- verified live 2026-07-09, 72/72 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 11155, "courses": [{ "id": 12802, "holes": [18] }], "affiliationTypeId": 45442 },
+    "booking_url": "https://www.chronogolf.com/club/deer-creek-state-park-golf-club"
+  },
+  {
+    "id": "oh-jaycee-golf-course",
+    "name": "Jaycee Golf Course",
+    "address": null, "town": "Chillicothe", "state": "OH", "zip": null,
+    "lat": 39.3668071, "lng": -83.0498229,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19324, course 26708 ('Jaycee'), aff 127981 -- verified live 2026-07-09, 39/45 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19324, "courses": [{ "id": 26708, "holes": [18] }], "affiliationTypeId": 127981 },
+    "booking_url": "https://www.chronogolf.com/club/jaycees-golf-course"
+  }
+]

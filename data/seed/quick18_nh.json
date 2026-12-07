@@ -1,0 +1,27 @@
+[
+  {
+    "id": "nh-pembroke-pines-country-club",
+    "name": "Pembroke Pines Country Club",
+    "address": "42 Whittemore Rd",
+    "town": "Pembroke",
+    "state": "NH",
+    "zip": null,
+    "lat": 43.165951,
+    "lng": -71.476872,
+    "phone": null,
+    "website": "https://www.pembrokepinescc.com/",
+    "holes_total": 18,
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "provider": "quick18",
+    "provider_config": {
+      "subdomain": "pembroke",
+      "courseId": 9532
+    },
+    "booking_url": "https://pembroke.quick18.com/teetimes/searchmatrix",
+    "notes": "quick18 pembroke course 9532. Provider and ids read off the course's own website, reached via the newhampshiregolf.com detail page's 'Visit Course Website' / 'Book Tee Time - Direct' redirects (scripts/directory_sites.ts) -- so the course identity is verified by construction, not name-matched against a national provider."
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "ok-kickingbird-golf",
+    "name": "KickingBird Golf",
+    "address": null, "town": "Edmond", "state": "OK", "zip": null,
+    "lat": 35.667193, "lng": -97.459248,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "First OK batch, via a fresh chronogolf onlineBookingEnabled=true sweep centered on Oklahoma City (round 34). chronogolf club 11756, course 13471, aff 47846 -- verified live 2026-07-09, 5/32 clean; confirmed genuine via normal 7-day window under plain 'Public' label.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 11756, "courses": [{ "id": 13471, "holes": [18] }], "affiliationTypeId": 47846 },
+    "booking_url": "https://www.chronogolf.com/club/kicking-bird-golf-club"
+  },
+  {
+    "id": "ok-jimmie-austin-golf-course",
+    "name": "Jimmie Austin OU Golf Club",
+    "address": null, "town": "Norman", "state": "OK", "zip": null,
+    "lat": 35.1945659, "lng": -97.4330988,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 11850, course 13571, aff 48222 -- verified live 2026-07-09, 48/64 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 11850, "courses": [{ "id": 13571, "holes": [18] }], "affiliationTypeId": 48222 },
+    "booking_url": "https://www.chronogolf.com/club/jimmie-austin-golf-course"
+  },
+  {
+    "id": "ok-winter-creek-golf-country-club",
+    "name": "Winter Creek Golf & Social Club",
+    "address": null, "town": "Blanchard", "state": "OK", "zip": null,
+    "lat": 35.067321, "lng": -97.7062357,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19143, course 23729, aff 120804 -- verified live 2026-07-09, 48/84 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19143, "courses": [{ "id": 23729, "holes": [18] }], "affiliationTypeId": 120804 },
+    "booking_url": "https://www.chronogolf.com/club/winter-creek-golf-country-club"
+  },
+  {
+    "id": "ok-white-barn-estates",
+    "name": "White Barn Estates",
+    "address": null, "town": "Stillwater", "state": "OK", "zip": null,
+    "lat": 36.14648219111757, "lng": -97.03719202888266,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19911, course 28447 ('White Barn'), aff 154166 -- verified live 2026-07-09, 49/49 clean (nb_holes=9).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19911, "courses": [{ "id": 28447, "holes": [9] }], "affiliationTypeId": 154166 },
+    "booking_url": "https://www.chronogolf.com/club/white-barn-estates"
+  },
+  {
+    "id": "ok-boiling-springs-golf-course",
+    "name": "Boiling Springs Golf Course",
+    "address": null, "town": "Woodward", "state": "OK", "zip": null,
+    "lat": 36.5132465, "lng": -99.3893305,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 11695, course 13406, aff 47602 -- verified live 2026-07-09, 54/61 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 11695, "courses": [{ "id": 13406, "holes": [18] }], "affiliationTypeId": 47602 },
+    "booking_url": "https://www.chronogolf.com/club/boiling-springs-golf-course"
+  },
+  {
+    "id": "ok-patricia-island-country-club",
+    "name": "Patricia Island Country Club",
+    "address": null, "town": "Grove", "state": "OK", "zip": null,
+    "lat": 36.593192, "lng": -94.830016,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 11794, course 13514, aff 47998 -- verified live 2026-07-09, 44/56 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 11794, "courses": [{ "id": 13514, "holes": [18] }], "affiliationTypeId": 47998 },
+    "booking_url": "https://www.chronogolf.com/club/patricia-island-golf-club"
+  }
+]

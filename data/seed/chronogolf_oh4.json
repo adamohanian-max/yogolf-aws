@@ -1,0 +1,15 @@
+[
+  {
+    "id": "oh-napoleon-municipal-golf-club",
+    "name": "Napoleon Municipal Golf Club",
+    "address": null, "town": "Napoleon", "state": "OH", "zip": null,
+    "lat": 41.386549, "lng": -84.141259,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Via a Fort Wayne-centered chronogolf onlineBookingEnabled=true sweep (round 95, aimed at NE Indiana). chronogolf club 11391, course 13062 ('Napoleon'), aff 46386 -- verified live 2026-07-11, clean unrestricted slots (nb_holes=9). Sweep also found 2 dead IN leads, both confirmed empty across their entire 14-day booking window with no alternate course_id: LaGrange Country Club (internal course name 'Heron Creek Golf Club') and Logansport Golf Club ('Public Walking' rate).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 11391, "courses": [{ "id": 13062, "holes": [9] }], "affiliationTypeId": 46386 },
+    "booking_url": "https://www.chronogolf.com/club/napoleon-municipal-golf-club"
+  }
+]

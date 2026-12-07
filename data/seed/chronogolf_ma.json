@@ -1,0 +1,633 @@
+[
+  {
+    "id": "ma-highfields-golf-and-country-club",
+    "name": "Highfields Golf & Country Club",
+    "address": null,
+    "town": "Grafton",
+    "state": "MA",
+    "zip": "01519",
+    "lat": 42.19499508414707,
+    "lng": -71.68010470185267,
+    "phone": "508-839-1945",
+    "website": null,
+    "holes_total": 18,
+    "provider": "chronogolf",
+    "provider_config": {
+      "clubId": 7299,
+      "courses": [
+        {
+          "id": 8342,
+          "holes": [
+            9,
+            18
+          ]
+        },
+        {
+          "id": 27955,
+          "holes": [
+            9
+          ]
+        }
+      ],
+      "affiliationTypeId": 30018
+    },
+    "booking_url": "https://www.chronogolf.com/club/highfields-golf-country-club",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 7299"
+  },
+  {
+    "id": "ma-amherst-golf-club",
+    "name": "Amherst Golf Club",
+    "address": null,
+    "town": "Amherst",
+    "state": "MA",
+    "zip": null,
+    "lat": 42.3644622500006,
+    "lng": -72.52397142299274,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "chronogolf",
+    "provider_config": {
+      "clubId": 19528,
+      "courses": [
+        {
+          "id": 27415,
+          "holes": [
+            9,
+            18
+          ]
+        },
+        {
+          "id": 28349,
+          "holes": [
+            18
+          ]
+        }
+      ],
+      "affiliationTypeId": 138172
+    },
+    "booking_url": "https://www.chronogolf.com/club/amherst-golf-club",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19528"
+  },
+  {
+    "id": "ma-olde-salem-greens-golf-course",
+    "name": "Olde Salem Greens Golf Course",
+    "address": null,
+    "town": "Salem",
+    "state": "MA",
+    "zip": null,
+    "lat": 42.50597451867765,
+    "lng": -70.90646866617766,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "chronogolf",
+    "provider_config": {
+      "clubId": 19572,
+      "courses": [
+        {
+          "id": 27539,
+          "holes": [
+            9,
+            18
+          ]
+        }
+      ],
+      "affiliationTypeId": 140931
+    },
+    "booking_url": "https://www.chronogolf.com/club/olde-salem-greens-golf-course",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19572"
+  },
+  {
+    "id": "ma-blackstone-national-golf-club",
+    "name": "Blackstone National Golf Club",
+    "address": null,
+    "town": "Sutton",
+    "state": "MA",
+    "zip": null,
+    "lat": 42.12046025453121,
+    "lng": -71.76694152698511,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "chronogolf",
+    "provider_config": {
+      "clubId": 19793,
+      "courses": [
+        {
+          "id": 28106,
+          "holes": [
+            9,
+            18
+          ]
+        }
+      ],
+      "affiliationTypeId": 148879
+    },
+    "booking_url": "https://www.chronogolf.com/club/blackstone-national-golf-club-massachusetts-sutton",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19793"
+  },
+  {
+    "id": "ma-sassamon-trace-golf-course",
+    "name": "Sassamon Trace Golf Course",
+    "address": null,
+    "town": "Natick",
+    "state": "MA",
+    "zip": null,
+    "lat": 42.2664049,
+    "lng": -71.3630218,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "chronogolf",
+    "provider_config": {
+      "clubId": 7397,
+      "courses": [
+        {
+          "id": 8444,
+          "holes": [
+            9
+          ]
+        }
+      ],
+      "affiliationTypeId": 30410
+    },
+    "booking_url": "https://www.chronogolf.com/club/sassamon-trace",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 7397"
+  },
+  {
+    "id": "ma-scituate-country-club",
+    "name": "Scituate Country Club",
+    "address": null,
+    "town": "Scituate",
+    "state": "MA",
+    "zip": null,
+    "lat": 42.177427,
+    "lng": -70.722228,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "chronogolf",
+    "provider_config": {
+      "clubId": 7398,
+      "courses": [
+        {
+          "id": 8445,
+          "holes": [
+            9,
+            18
+          ]
+        }
+      ],
+      "affiliationTypeId": 30414
+    },
+    "booking_url": "https://www.chronogolf.com/club/scituate-country-club",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 7398"
+  },
+  {
+    "id": "ma-cherry-hill-golf-course",
+    "name": "Cherry Hill Golf Course",
+    "address": null,
+    "town": "Amherst",
+    "state": "MA",
+    "zip": null,
+    "lat": 42.42114550781083,
+    "lng": -72.52585797583382,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "chronogolf",
+    "provider_config": {
+      "clubId": 19823,
+      "courses": [
+        {
+          "id": 28186,
+          "holes": [
+            9,
+            18
+          ]
+        }
+      ],
+      "affiliationTypeId": 149962
+    },
+    "booking_url": "https://www.chronogolf.com/club/cherry-hill-golf-course",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19823"
+  },
+  {
+    "id": "ma-crumpin-fox-club",
+    "name": "Crumpin-Fox Club",
+    "address": null,
+    "town": "Bernardston",
+    "state": "MA",
+    "zip": null,
+    "lat": 42.67296,
+    "lng": -72.531332,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "chronogolf",
+    "provider_config": {
+      "clubId": 7255,
+      "courses": [
+        {
+          "id": 8295,
+          "holes": [
+            9,
+            18
+          ]
+        }
+      ],
+      "affiliationTypeId": 29842
+    },
+    "booking_url": "https://www.chronogolf.com/club/crumpin-fox-club",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 7255"
+  },
+  {
+    "id": "ma-falmouth-country-club",
+    "name": "Falmouth Country Club",
+    "address": null,
+    "town": "East Falmouth",
+    "state": "MA",
+    "zip": null,
+    "lat": 41.598815,
+    "lng": -70.556069,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "chronogolf",
+    "provider_config": {
+      "clubId": 7675,
+      "courses": [
+        {
+          "id": 8751,
+          "holes": [
+            18
+          ]
+        },
+        {
+          "id": 8750,
+          "holes": [
+            18
+          ]
+        }
+      ],
+      "affiliationTypeId": 31522
+    },
+    "booking_url": "https://www.chronogolf.com/club/falmouth-country-club",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 7675"
+  },
+  {
+    "id": "ma-black-swan-country-club",
+    "name": "Black Swan Country Club",
+    "address": null,
+    "town": "Georgetown",
+    "state": "MA",
+    "zip": "01833",
+    "lat": 42.71801729620578,
+    "lng": -71.01120367724491,
+    "phone": "(978) 352-7926",
+    "website": "https://blackswancountryclub.com/",
+    "holes_total": 18,
+    "provider": "chronogolf",
+    "provider_config": {
+      "clubId": 7429,
+      "courses": [
+        {
+          "id": 8478,
+          "holes": [
+            9,
+            18
+          ]
+        }
+      ],
+      "affiliationTypeId": 30538
+    },
+    "booking_url": "https://www.chronogolf.com/club/black-swan-country-club",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 7429"
+  },
+  {
+    "id": "ma-stow-acres-country-club",
+    "name": "Stow Acres Country Club",
+    "address": null,
+    "town": "Stow",
+    "state": "MA",
+    "zip": "01775",
+    "lat": 42.417,
+    "lng": -71.515,
+    "phone": "978-568-1100",
+    "website": "https://www.stowacres.com/",
+    "holes_total": 18,
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19738 (migrated from ForeUp)",
+    "provider": "chronogolf",
+    "provider_config": {
+      "clubId": 19738,
+      "courses": [
+        {
+          "id": 27974,
+          "holes": [
+            9,
+            18
+          ]
+        },
+        {
+          "id": 28002,
+          "holes": [
+            9
+          ]
+        }
+      ],
+      "affiliationTypeId": 146786
+    },
+    "booking_url": "https://www.chronogolf.com/club/stow-acres-country-club"
+  },
+  {
+    "id": "ma-blue-rock-golf-course",
+    "name": "Blue Rock Golf Course",
+    "address": "48 Todd Rd",
+    "town": "South Yarmouth",
+    "state": "MA",
+    "zip": null,
+    "lat": 41.686605,
+    "lng": -70.17763,
+    "phone": null,
+    "website": "http://www.bluerockgolfcourse.com/",
+    "holes_total": 18,
+    "provider": "chronogolf",
+    "provider_config": {
+      "clubId": 7221,
+      "courses": [
+        {
+          "id": 8260,
+          "holes": [
+            9,
+            18
+          ]
+        }
+      ],
+      "affiliationTypeId": 29706
+    },
+    "booking_url": "https://www.chronogolf.com/club/blue-rock-golf-course",
+    "google_rating": 4.4,
+    "google_reviews": 78,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 7221"
+  },
+  {
+    "id": "ma-waubeeka-golf-links",
+    "name": "Waubeeka Golf Links",
+    "address": "137 New Ashford Rd",
+    "town": "Williamstown",
+    "state": "MA",
+    "zip": null,
+    "lat": 42.65709,
+    "lng": -73.24023,
+    "phone": null,
+    "website": "https://www.waubeeka.com/",
+    "holes_total": 18,
+    "provider": "chronogolf",
+    "provider_config": {
+      "clubId": 7453,
+      "courses": [
+        {
+          "id": 8503,
+          "holes": [
+            9,
+            18
+          ]
+        }
+      ],
+      "affiliationTypeId": 30634
+    },
+    "booking_url": "https://www.chronogolf.com/club/waubeeka-golf-links",
+    "google_rating": 4.6,
+    "google_reviews": 133,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 7453"
+  },
+  {
+    "id": "ma-tekoa-country-club",
+    "name": "Tekoa Country Club",
+    "address": "459 Russell Rd",
+    "town": "Westfield",
+    "state": "MA",
+    "zip": null,
+    "lat": 42.132335,
+    "lng": -72.787042,
+    "phone": null,
+    "website": "http://www.tekoacc.com/",
+    "holes_total": 18,
+    "provider": "chronogolf",
+    "provider_config": {
+      "clubId": 7424,
+      "courses": [
+        {
+          "id": 8473,
+          "holes": [
+            9,
+            18
+          ]
+        }
+      ],
+      "affiliationTypeId": 30518
+    },
+    "booking_url": "https://www.chronogolf.com/club/tekoa-country-club",
+    "google_rating": 4.3,
+    "google_reviews": 272,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 7424"
+  },
+  {
+    "id": "ma-westborough-country-club",
+    "name": "Westborough Country Club",
+    "address": "121 W Main St",
+    "town": "Westborough",
+    "state": "MA",
+    "zip": null,
+    "lat": 42.263391,
+    "lng": -71.624114,
+    "phone": null,
+    "website": "http://www.westboroughgolfclub.com/",
+    "holes_total": 18,
+    "provider": "chronogolf",
+    "provider_config": {
+      "clubId": 19771,
+      "courses": [
+        {
+          "id": 28066,
+          "holes": [
+            9,
+            18
+          ]
+        }
+      ],
+      "affiliationTypeId": 148025
+    },
+    "booking_url": "https://www.chronogolf.com/club/westborough-golf-club",
+    "google_rating": 4.4,
+    "google_reviews": 86,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19771"
+  },
+  {
+    "id": "ma-wahconah-country-club",
+    "name": "Wahconah Country Club",
+    "address": "15 Orchard Rd",
+    "town": "Dalton",
+    "state": "MA",
+    "zip": null,
+    "lat": 42.474398,
+    "lng": -73.145248,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "chronogolf",
+    "provider_config": {
+      "clubId": 7450,
+      "courses": [
+        {
+          "id": 8500,
+          "holes": [
+            9,
+            18
+          ]
+        }
+      ],
+      "affiliationTypeId": 30622
+    },
+    "booking_url": "https://www.chronogolf.com/club/wahconah-country-club",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 7450 (verified live 2026-07-07 iter4 -- NOT all MA chronogolf clubs are marketplace-empty)"
+  },
+  {
+    "id": "ma-cape-cod-country-club",
+    "name": "Cape Cod Country Club",
+    "address": "Theater Rd",
+    "town": "North Falmouth",
+    "state": "MA",
+    "zip": null,
+    "lat": 41.6471,
+    "lng": -70.5999,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "chronogolf",
+    "provider_config": {
+      "clubId": 7231,
+      "courses": [
+        {
+          "id": 8270,
+          "holes": [
+            9,
+            18
+          ]
+        }
+      ],
+      "affiliationTypeId": 29746
+    },
+    "booking_url": "https://www.chronogolf.com/club/cape-cod-country-club",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 7231 (verified live 2026-07-07 iter5, 77 slots)"
+  },
+  {
+    "id": "ma-wyckoff-country-club",
+    "name": "Wyckoff Country Club",
+    "address": null,
+    "town": "Holyoke",
+    "state": "MA",
+    "zip": null,
+    "lat": 42.22629442750672,
+    "lng": -72.64132561349358,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "provider": "chronogolf",
+    "provider_config": {
+      "clubId": 19685,
+      "courses": [
+        {
+          "id": 27816,
+          "holes": [18]
+        }
+      ],
+      "affiliationTypeId": 144867
+    },
+    "booking_url": "https://www.chronogolf.com/club/wyckoff-country-club-massachusetts-holyoke",
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "NEW course, not previously in roster at all -- distinct from 'Holyoke Country Club' (a different, already-checked course in the same town with only a non-golf Square site). Found via chronogolf marketplace/v2/search?onlineBookingEnabled=true bulk sweep (2026-07-08). Verified live, real slots for 2026-07-10, 73/73 fully unrestricted (no members-only gating on any slot)."
+  }
+]

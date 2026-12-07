@@ -1,0 +1,28 @@
+[
+  {
+    "id": "ma-berkshire-hills-country-club",
+    "name": "Berkshire Hills Country Club",
+    "address": null, "town": "Pittsfield", "state": "MA", "zip": null,
+    "lat": 42.465295, "lng": -73.229388,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Round 42: re-ran the original round-9 chronogolf MA sweep to check for anything new since then. Started with 5 candidates but 3 turned out to already be covered: Nehoiden Golf Club is explicitly in _exclude_ma.json's privateClubs list (my check only proved 'Guest' access works, consistent with private policy, not evidence of real public access); Northampton Country Club (Leeds) is already shipped via foreup (ma-northampton-country-club); Falmouth Country Club is already shipped via chronogolf under a different clubId/slug (7675/falmouth-country-club vs this sweep's 7273/falmouth-country-club-massachusetts -- likely two marketplace listings for the same real club, or a stale duplicate account). Only 2 genuinely new: this one and ma-weathervane-golf-club. chronogolf club 7214, course 8252, aff 29678 -- only a 3-day 'Guest of a Member' booking window; despite the members-adjacent rate name, verified live 2026-07-09, 50/50 fully unrestricted within that window -- genuinely bookable, not blocked in practice.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 7214, "courses": [{ "id": 8252, "holes": [18] }], "affiliationTypeId": 29678 },
+    "booking_url": "https://www.chronogolf.com/club/berkshire-hills-country-club"
+  },
+  {
+    "id": "ma-weathervane-golf-club",
+    "name": "Weathervane Golf Club",
+    "address": null, "town": "Weymouth", "state": "MA", "zip": null,
+    "lat": 42.2212188, "lng": -70.9391625,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf's own city/province fields correctly say Weymouth, Massachusetts, but its raw location lat/lon field was wrong (placed it ~200mi off in New York, near Long Island) -- same recurring wrong-coordinates bug class as many prior rounds. Corrected via geocoding. chronogolf club 18750, course 22525, aff 102723 -- only a 3-day 'Public' booking window, but verified live 2026-07-09, 67/67 fully unrestricted within that window.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 18750, "courses": [{ "id": 22525, "holes": [9] }], "affiliationTypeId": 102723 },
+    "booking_url": "https://www.chronogolf.com/club/weathervane-golf-club"
+  }
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "id": "al-kiva-dunes-golf-course",
+    "name": "Kiva Dunes",
+    "address": null, "town": "Gulf Shores", "state": "AL", "zip": null,
+    "lat": 30.2350182, "lng": -87.8909598,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Third AL batch, via the New Orleans-centered chronogolf onlineBookingEnabled=true sweep (round 36), deduped against the 8 AL courses already shipped rounds 23/35. chronogolf club 1888, course 2168, aff 8374 -- verified live 2026-07-09, 43/72 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 1888, "courses": [{ "id": 2168, "holes": [18] }], "affiliationTypeId": 8374 },
+    "booking_url": "https://www.chronogolf.com/club/kiva-dunes-golf-course"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "ks-willowbend-golf-club",
+    "name": "Willowbend Golf Club",
+    "address": null, "town": "Wichita", "state": "KS", "zip": null,
+    "lat": 37.760456, "lng": -97.244716,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "First KS batch, via the Oklahoma City-centered chronogolf onlineBookingEnabled=true sweep (round 34). chronogolf club 6790, course 7803, aff 27982 -- verified live 2026-07-09, 58/89 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 6790, "courses": [{ "id": 7803, "holes": [18] }], "affiliationTypeId": 27982 },
+    "booking_url": "https://www.chronogolf.com/club/willowbend-golf-club"
+  },
+  {
+    "id": "ks-prairie-trails-golf",
+    "name": "Prairie Trails Golf",
+    "address": null, "town": "El Dorado", "state": "KS", "zip": null,
+    "lat": 37.836708, "lng": -96.8392677,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 6728, course 7741 ('Prairie Trails'), aff 27734 -- verified live 2026-07-09, 46/48 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 6728, "courses": [{ "id": 7741, "holes": [18] }], "affiliationTypeId": 27734 },
+    "booking_url": "https://www.chronogolf.com/club/prairie-trails-golf-country-club"
+  },
+  {
+    "id": "ks-sand-creek-station",
+    "name": "Sand Creek Station",
+    "address": null, "town": "Newton", "state": "KS", "zip": null,
+    "lat": 38.0218538, "lng": -97.3545375,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 6744, course 7757, aff 84549 -- verified live 2026-07-09, 12/31 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 6744, "courses": [{ "id": 7757, "holes": [18] }], "affiliationTypeId": 84549 },
+    "booking_url": "https://www.chronogolf.com/club/sand-creek-station"
+  },
+  {
+    "id": "ks-the-katy-golf-club",
+    "name": "The Katy Golf Club",
+    "address": null, "town": "Parsons", "state": "KS", "zip": null,
+    "lat": 37.35775793351616, "lng": -95.27171032275305,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19669, course 27789, aff 144065 -- verified live 2026-07-09, 44/45 clean (nb_holes=9).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19669, "courses": [{ "id": 27789, "holes": [9] }], "affiliationTypeId": 144065 },
+    "booking_url": "https://www.chronogolf.com/club/katy-parsons-golf-club"
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "id": "mn-willow-creek-golf-course",
+    "name": "Willow Creek Golf Course",
+    "address": null, "town": "Barnesville", "state": "MN", "zip": null,
+    "lat": 46.6590776, "lng": -96.3599136,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Second MN batch, via the Fargo-centered chronogolf onlineBookingEnabled=true sweep (round 40), deduped against the 39 MN courses already shipped round 29. chronogolf club 19018, course 23314, aff 115440 -- verified live 2026-07-09, 60/60 clean (nb_holes=9).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19018, "courses": [{ "id": 23314, "holes": [9] }], "affiliationTypeId": 115440 },
+    "booking_url": "https://www.chronogolf.com/club/willow-creek-golf-course-minnesota-barnesville"
+  },
+  {
+    "id": "mn-minakwa-golf-course",
+    "name": "Minakwa Golf Course",
+    "address": null, "town": "Crookston", "state": "MN", "zip": null,
+    "lat": 47.82972, "lng": -96.61939,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 18976, course 23196, aff 113260 -- verified live 2026-07-09, 94/113 clean (nb_holes=9).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 18976, "courses": [{ "id": 23196, "holes": [9] }], "affiliationTypeId": 113260 },
+    "booking_url": "https://www.chronogolf.com/club/minakwa-golf-course"
+  },
+  {
+    "id": "mn-warren-riverside-golf-club",
+    "name": "Warren Riverside Golf Club",
+    "address": null, "town": "Warren", "state": "MN", "zip": null,
+    "lat": 48.20438663503921, "lng": -96.75350554417952,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19786, course 28097, aff 148670 -- verified live 2026-07-09, 42/42 clean (nb_holes=9).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19786, "courses": [{ "id": 28097, "holes": [9] }], "affiliationTypeId": 148670 },
+    "booking_url": "https://www.chronogolf.com/club/warren-riverside-golf-club"
+  }
+]

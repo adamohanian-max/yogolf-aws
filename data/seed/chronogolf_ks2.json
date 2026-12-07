@@ -1,0 +1,54 @@
+[
+  {
+    "id": "ks-painted-hills-golf-club",
+    "name": "Painted Hills Golf Club",
+    "address": null, "town": "Kansas City", "state": "KS", "zip": null,
+    "lat": 39.1280888143332, "lng": -94.7430964805458,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Via a Kansas City-centered chronogolf onlineBookingEnabled=true sweep (round 115, KC metro never touched before -- doubles KS's course count in one round). chronogolf club 19349, course 26775 ('Painted Hills'), aff 128577 -- verified live 2026-07-12, clean unrestricted slots.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19349, "courses": [{ "id": 26775, "holes": [18] }], "affiliationTypeId": 128577 },
+    "booking_url": "https://www.chronogolf.com/club/painted-hills-golf-club"
+  },
+  {
+    "id": "ks-falcon-lakes-golf-course",
+    "name": "Falcon Lakes Golf Course",
+    "address": null, "town": "Basehor", "state": "KS", "zip": null,
+    "lat": 39.1675542, "lng": -94.9075539,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 6633, course 7643 ('Falcon Lakes Golf Club'), aff 27354 -- verified live 2026-07-12, clean unrestricted slots.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 6633, "courses": [{ "id": 7643, "holes": [18] }], "affiliationTypeId": 27354 },
+    "booking_url": "https://www.chronogolf.com/club/falcon-lakes-golf-course"
+  },
+  {
+    "id": "ks-canyon-farms-golf-club",
+    "name": "Canyon Farms Golf Club",
+    "address": null, "town": "Lenexa", "state": "KS", "zip": null,
+    "lat": 39.254888663135, "lng": -94.2622009338374,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19335, course 26759 ('Canyon Farms'), aff 128441 -- verified live 2026-07-12, clean unrestricted slots.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19335, "courses": [{ "id": 26759, "holes": [18] }], "affiliationTypeId": 128441 },
+    "booking_url": "https://www.chronogolf.com/club/canyon-farms-golf-club"
+  },
+  {
+    "id": "ks-falcon-ridge-golf-club",
+    "name": "Falcon Ridge Golf Club",
+    "address": null, "town": "Lenexa", "state": "KS", "zip": null,
+    "lat": 39.0993988787293, "lng": -93.962084581957,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19351, course 26777 ('Falcon Ridge Golf Club'), aff 128581 -- verified live 2026-07-12, clean unrestricted slots.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19351, "courses": [{ "id": 26777, "holes": [18] }], "affiliationTypeId": 128581 },
+    "booking_url": "https://www.chronogolf.com/club/falcon-ridge-golf-club-kansas"
+  }
+]

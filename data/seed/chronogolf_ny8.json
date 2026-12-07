@@ -1,0 +1,28 @@
+[
+  {
+    "id": "ny-red-hook-golf-club",
+    "name": "Red Hook Golf Club",
+    "address": null, "town": "Red Hook", "state": "NY", "zip": null,
+    "lat": 41.976364, "lng": -73.830075,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Via a Poughkeepsie-centered chronogolf onlineBookingEnabled=true sweep (round 112, Hudson Valley NY, previously untouched). chronogolf club 10763, course 12354 ('Red Hook'), aff 43874 -- verified live 2026-07-12, clean unrestricted slots.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 10763, "courses": [{ "id": 12354, "holes": [18] }], "affiliationTypeId": 43874 },
+    "booking_url": "https://www.chronogolf.com/club/red-hook-golf-club"
+  },
+  {
+    "id": "ny-stony-ford-golf-course",
+    "name": "Stony Ford Golf Course",
+    "address": null, "town": "Campbell Hall", "state": "NY", "zip": null,
+    "lat": 41.4748, "lng": -74.2722,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 10871, course 12475 ('Stony Ford'), aff 84386 -- verified live 2026-07-12, clean unrestricted slots.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 10871, "courses": [{ "id": 12475, "holes": [18] }], "affiliationTypeId": 84386 },
+    "booking_url": "https://www.chronogolf.com/club/stony-ford-golf-course"
+  }
+]

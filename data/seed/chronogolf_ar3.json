@@ -1,0 +1,15 @@
+[
+  {
+    "id": "ar-millwood-landing-golf-rv-resort",
+    "name": "Millwood Golf & RV Resort",
+    "address": null, "town": "Ashdown", "state": "AR", "zip": null,
+    "lat": 33.71398640240617, "lng": -94.01151527116424,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Third AR batch, via a Jackson MS-centered chronogolf onlineBookingEnabled=true sweep (round 67, motivated by central MS having zero chronogolf presence -- confirmed a genuine market gap, not a sweep-radius problem, even at 400mi). chronogolf club 2078, course 2397, aff 9134 -- verified live 2026-07-10, real $16.50 green fees, unrestricted. The sweep's other AR candidate, Helena Country Club (West Helena), was excluded -- club-page JSON shows active:false, the standard dead-listing signal.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 2078, "courses": [{ "id": 2397, "holes": [18] }], "affiliationTypeId": 9134 },
+    "booking_url": "https://www.chronogolf.com/club/millwood-landing-golf-rv-resort"
+  }
+]

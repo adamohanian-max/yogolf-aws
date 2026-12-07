@@ -1,0 +1,28 @@
+[
+  {
+    "id": "tx-olton-country-club",
+    "name": "Olton Country Club",
+    "address": null, "town": "Olton", "state": "TX", "zip": null,
+    "lat": 34.13741128568203, "lng": -102.1424338773176,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Via a Lubbock-centered chronogolf onlineBookingEnabled=true sweep (round 93, TX panhandle/South Plains, previously untouched -- Waco checked same round, confirmed 0 chronogolf presence there). chronogolf club 19765, course 28049 ('Olton'), aff 147793 -- verified live 2026-07-11, clean unrestricted slots (nb_holes=9).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19765, "courses": [{ "id": 28049, "holes": [9] }], "affiliationTypeId": 147793 },
+    "booking_url": "https://www.chronogolf.com/club/olton-country-club"
+  },
+  {
+    "id": "tx-yoakum-county-golf-club",
+    "name": "Yoakum County Golf Club",
+    "address": null, "town": "Denver City", "state": "TX", "zip": null,
+    "lat": 33.04753323794806, "lng": -102.8134747037064,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 14149, course 16232, aff 147633 ('Public') -- only a 2-day booking window, verified live 2026-07-11 within that window; day 3 correctly showed a release-time notice ('can book this date starting 07:00'), not a dead listing.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 14149, "courses": [{ "id": 16232, "holes": [18] }], "affiliationTypeId": 147633 },
+    "booking_url": "https://www.chronogolf.com/club/yoakum-county-golf-club"
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "id": "nc-maccripine-country-club",
+    "name": "Maccripine Country Club",
+    "address": null, "town": "Pinetops", "state": "NC", "zip": null,
+    "lat": 35.778574, "lng": -77.674158,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Third NC batch, via the Richmond-centered chronogolf onlineBookingEnabled=true sweep (round 44), deduped against the 24 NC courses already shipped rounds 23/43. chronogolf club 9228, course 10612, aff 37734 -- near-term query returned a 'Players \"Guest\" can book this date starting 12:00' booking-release-time notice (not an error), confirming genuine live status, same pattern as mt-pryor-creek-golf-club (round 39).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 9228, "courses": [{ "id": 10612, "holes": [18] }], "affiliationTypeId": 37734 },
+    "booking_url": "https://www.chronogolf.com/club/maccripine-country-club"
+  },
+  {
+    "id": "nc-goldsboro-golf-club",
+    "name": "Goldsboro Golf Course",
+    "address": null, "town": "Goldsboro", "state": "NC", "zip": null,
+    "lat": 35.374623, "lng": -77.966551,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 9132, course 10508, aff 37350 -- verified live 2026-07-09, 55/64 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 9132, "courses": [{ "id": 10508, "holes": [18] }], "affiliationTypeId": 37350 },
+    "booking_url": "https://www.chronogolf.com/club/goldsboro-golf-club"
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "id": "ny-bluff-point-golf-resort",
+    "name": "Bluff Point Golf Resort",
+    "address": null, "town": "Plattsburgh", "state": "NY", "zip": null,
+    "lat": 44.643304, "lng": -73.441304,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Via a Burlington VT-centered chronogolf onlineBookingEnabled=true sweep (round 70) -- Plattsburgh NY edge, near the north end of Lake Champlain. chronogolf club 10328, course 11877 ('Bluff Point'), aff 42134 -- verified live 2026-07-10, clean unrestricted slots.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 10328, "courses": [{ "id": 11877, "holes": [18] }], "affiliationTypeId": 42134 },
+    "booking_url": "https://www.chronogolf.com/club/bluff-point-golf-resort"
+  },
+  {
+    "id": "ny-whiteface-club-and-resort",
+    "name": "Whiteface Club & Resort Golf Course",
+    "address": null, "town": "Lake Placid", "state": "NY", "zip": null,
+    "lat": 44.31089277294741, "lng": -74.00439128606958,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19518, course 27383, aff 137516 -- verified live 2026-07-10, clean unrestricted slots.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19518, "courses": [{ "id": 27383, "holes": [18] }], "affiliationTypeId": 137516 },
+    "booking_url": "https://www.chronogolf.com/club/whiteface-club-and-resort"
+  },
+  {
+    "id": "ny-malone-golf-club",
+    "name": "Malone Golf Club",
+    "address": null, "town": "Malone", "state": "NY", "zip": null,
+    "lat": 44.82375325828179, "lng": -74.27865567976102,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 10627, course 12208 ('East' course), aff 43330 -- verified live 2026-07-10, real slots 3 of 4 near-term dates checked (7-day 'Public' window); some slots carry a time-of-day restriction ('don't have the right to play at that time') but plenty of open slots remain.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 10627, "courses": [{ "id": 12208, "holes": [18] }], "affiliationTypeId": 43330 },
+    "booking_url": "https://www.chronogolf.com/club/malone-golf-club"
+  }
+]

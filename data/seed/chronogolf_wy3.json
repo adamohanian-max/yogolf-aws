@@ -1,0 +1,41 @@
+[
+  {
+    "id": "wy-olive-glenn-golf-country-club",
+    "name": "Olive Glenn Golf & Country Club",
+    "address": null, "town": "Cody", "state": "WY", "zip": null,
+    "lat": 44.5151822, "lng": -109.0719667,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Third WY batch, via the Billings-centered chronogolf onlineBookingEnabled=true sweep (round 39), deduped against the 3 WY courses already shipped rounds 28/31. chronogolf club 15483, course 28089 ('Olive Glenn Golf'), aff 62754 -- verified live 2026-07-09, 64/66 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 15483, "courses": [{ "id": 28089, "holes": [18] }], "affiliationTypeId": 62754 },
+    "booking_url": "https://www.chronogolf.com/club/olive-glenn-golf-country-club"
+  },
+  {
+    "id": "wy-three-crowns-golf-club",
+    "name": "Three Crowns Golf Club",
+    "address": null, "town": "Casper", "state": "WY", "zip": null,
+    "lat": 42.84286, "lng": -106.34775,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 15498, course 17799, aff 62814 -- verified live 2026-07-09, 20/21 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 15498, "courses": [{ "id": 17799, "holes": [18] }], "affiliationTypeId": 62814 },
+    "booking_url": "https://www.chronogolf.com/club/three-crowns-golf-club"
+  },
+  {
+    "id": "wy-douglas-community-club-golf-course",
+    "name": "Douglas Community Club & Golf Course",
+    "address": null, "town": "Douglas", "state": "WY", "zip": null,
+    "lat": 42.736391, "lng": -105.3741774,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 18953, course 23139 ('Douglas'), aff 112120 -- verified live 2026-07-09, 75/86 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 18953, "courses": [{ "id": 23139, "holes": [18] }], "affiliationTypeId": 112120 },
+    "booking_url": "https://www.chronogolf.com/club/douglas-community-club-golf-course"
+  }
+]

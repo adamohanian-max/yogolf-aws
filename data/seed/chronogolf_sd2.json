@@ -1,0 +1,41 @@
+[
+  {
+    "id": "sd-elkhorn-ridge-golf-club",
+    "name": "Elkhorn Ridge Golf Club",
+    "address": null, "town": "Spearfish", "state": "SD", "zip": null,
+    "lat": 44.484, "lng": -103.715,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Second SD batch, via the Billings-centered chronogolf onlineBookingEnabled=true sweep (round 39), deduped against the 1 SD course already shipped round 21. chronogolf club 19320, course 26696, aff 127854 -- verified live 2026-07-09, 30/59 clean under a plain 'Public' label.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19320, "courses": [{ "id": 26696, "holes": [18] }], "affiliationTypeId": 127854 },
+    "booking_url": "https://www.chronogolf.com/club/elkhorn-ridge-golf-club"
+  },
+  {
+    "id": "sd-boulder-canyon-golf-club",
+    "name": "Boulder Canyon Golf Club",
+    "address": null, "town": "Sturgis", "state": "SD", "zip": null,
+    "lat": 44.3953966, "lng": -103.5886378,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 18673, course 22374 ('Boulder Canyon Golf Club'), aff 101048 -- verified live 2026-07-09, 55/73 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 18673, "courses": [{ "id": 22374, "holes": [18] }], "affiliationTypeId": 101048 },
+    "booking_url": "https://www.chronogolf.com/club/boulder-canyon-golf-club"
+  },
+  {
+    "id": "sd-southern-hills-golf-course",
+    "name": "Southern Hills Golf Course",
+    "address": null, "town": "Hot Springs", "state": "SD", "zip": null,
+    "lat": 43.424134, "lng": -103.5042597,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 13128, course 15052, aff 53334 -- verified live 2026-07-09, 36/39 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 13128, "courses": [{ "id": 15052, "holes": [18] }], "affiliationTypeId": 53334 },
+    "booking_url": "https://www.chronogolf.com/club/southern-hills-golf-course-south-dakota"
+  }
+]

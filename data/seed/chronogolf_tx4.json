@@ -1,0 +1,15 @@
+[
+  {
+    "id": "tx-palmilla-beach-resort-golf-community",
+    "name": "Palmilla Beach Resort & Golf Community",
+    "address": null, "town": "Port Aransas", "state": "TX", "zip": null,
+    "lat": 27.83541973683711, "lng": -97.07527003173878,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Via a Corpus Christi-centered chronogolf onlineBookingEnabled=true sweep (round 90, coastal south TX between the RGV round-89 territory and Houston). chronogolf club 19527, course 27406 ('Palmilla'), aff 137961 -- verified live 2026-07-11, clean unrestricted slots (nb_holes=9).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19527, "courses": [{ "id": 27406, "holes": [9] }], "affiliationTypeId": 137961 },
+    "booking_url": "https://www.chronogolf.com/club/palmilla-beach-resort-golf-community"
+  }
+]

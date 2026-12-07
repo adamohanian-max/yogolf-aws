@@ -1,0 +1,28 @@
+[
+  {
+    "id": "nv-the-club-at-sunrise",
+    "name": "The Club at Sunrise",
+    "address": null, "town": "Las Vegas", "state": "NV", "zip": null,
+    "lat": 36.1425708095187, "lng": -115.054722215796,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "First NV batch, via a fresh chronogolf onlineBookingEnabled=true sweep centered on Las Vegas (round 37). chronogolf club 18831, course 22773, aff 112064 -- verified live 2026-07-09, 59/59 clean on a 3rd date (first 2 dates sampled were fully booked-out 0-slot days).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 18831, "courses": [{ "id": 22773, "holes": [18] }], "affiliationTypeId": 112064 },
+    "booking_url": "https://www.chronogolf.com/club/the-club-at-sunrise"
+  },
+  {
+    "id": "nv-coyote-willows-golf-course",
+    "name": "Coyote Willows Golf Course",
+    "address": null, "town": "Mesquite", "state": "NV", "zip": null,
+    "lat": 36.7965505006273, "lng": -114.1009874414972,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19631, course 27719, aff 142966 -- verified live 2026-07-09, 20/22 clean (nb_holes=9).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19631, "courses": [{ "id": 27719, "holes": [9] }], "affiliationTypeId": 142966 },
+    "booking_url": "https://www.chronogolf.com/club/coyote-willows-golf-course"
+  }
+]

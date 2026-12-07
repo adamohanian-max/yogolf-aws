@@ -1,0 +1,28 @@
+[
+  {
+    "id": "al-redmont-country-club",
+    "name": "Redmont Country Club",
+    "address": null, "town": "Red Bay", "state": "AL", "zip": null,
+    "lat": 34.46272616515624, "lng": -88.14393504417929,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Second AL batch, via the Memphis-centered chronogolf onlineBookingEnabled=true sweep (round 35), deduped against the 6 AL courses already shipped round 23. chronogolf club 19835, course 28208, aff 150444 -- verified live 2026-07-09, 55/67 clean under a 'Guest' rate label.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19835, "courses": [{ "id": 28208, "holes": [18] }], "affiliationTypeId": 150444 },
+    "booking_url": "https://www.chronogolf.com/club/redmont-country-club"
+  },
+  {
+    "id": "al-southern-gayles-golf-club",
+    "name": "Southern Gayles Golf Club & Grill",
+    "address": null, "town": "Athens", "state": "AL", "zip": null,
+    "lat": 34.8790477, "lng": -86.8752565,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19193, course 23849 ('Southern Gayles Golf Club'), aff 122567 -- verified live 2026-07-09, 44/73 clean under a plain 'General Public' rate.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19193, "courses": [{ "id": 23849, "holes": [18] }], "affiliationTypeId": 122567 },
+    "booking_url": "https://www.chronogolf.com/club/southern-gayles-golf-club-grill"
+  }
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "id": "wv-van-metre-9-golf-course",
+    "name": "Van Metre 9 at Stonebridge Golf Course",
+    "address": null, "town": "Martinsburg", "state": "WV", "zip": null,
+    "lat": 39.4426306, "lng": -77.9297372,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "First WV entry, via the Pittsburgh-centered chronogolf onlineBookingEnabled=true sweep (round 32). chronogolf club 19449, course 27138, aff 133708 -- verified live 2026-07-09, 16/16 clean (nb_holes=9).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19449, "courses": [{ "id": 27138, "holes": [9] }], "affiliationTypeId": 133708 },
+    "booking_url": "https://www.chronogolf.com/club/van-metre-9-golf-course"
+  }
+]

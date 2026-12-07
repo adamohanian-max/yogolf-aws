@@ -1,0 +1,26 @@
+[
+  {
+    "id": "nh-claremont-country-club",
+    "name": "Claremont Country Club",
+    "address": "Maple Ave",
+    "town": "Claremont",
+    "state": "NH",
+    "zip": null,
+    "lat": 43.36486,
+    "lng": -72.36842,
+    "phone": null,
+    "website": "https://www.claremontcountryclubnh.com/",
+    "holes_total": 9,
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "provider": "easyteegolf",
+    "provider_config": {
+      "slug": "claremont-country-club"
+    },
+    "booking_url": "https://app.easyteegolf.com/course/claremont-country-club/",
+    "notes": "easyteegolf claremont-country-club. Found by scripts/booking_sniff.ts loading the club's own site in a browser; the widget is JS-injected so no static scrape names it."
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "id": "me-bethel-inn-resort",
+    "name": "The Bethel Inn Resort",
+    "address": null, "town": "Bethel", "state": "ME", "zip": null,
+    "lat": 44.40317, "lng": -70.79033,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Second ME batch, via a fresh chronogolf onlineBookingEnabled=true sweep centered north of the original New England sweep (round 47), deduped against the 5 ME courses already shipped round 9. chronogolf club 7657, course 8732 ('Bethel Inn'), aff 31450 -- verified live 2026-07-09, 61/61 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 7657, "courses": [{ "id": 8732, "holes": [18] }], "affiliationTypeId": 31450 },
+    "booking_url": "https://www.chronogolf.com/club/bethel-inn-and-country-club"
+  },
+  {
+    "id": "me-norway-country-club",
+    "name": "Norway Country Club",
+    "address": null, "town": "Norway", "state": "ME", "zip": null,
+    "lat": 44.21677, "lng": -70.598763,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 18447, course 21725, aff 93289 -- only a 5-day 'Public' booking window, but verified live 2026-07-09, 66/66 fully unrestricted within that window (nb_holes=9).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 18447, "courses": [{ "id": 21725, "holes": [9] }], "affiliationTypeId": 93289 },
+    "booking_url": "https://www.chronogolf.com/club/norway-country-club"
+  }
+]

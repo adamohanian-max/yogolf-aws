@@ -1,0 +1,15 @@
+[
+  {
+    "id": "nc-olde-point-country-club",
+    "name": "Olde Point Country Club",
+    "address": null, "town": "Hampstead", "state": "NC", "zip": null,
+    "lat": 34.3857585356968, "lng": -77.67547778828738,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Via a Wilmington-centered chronogolf onlineBookingEnabled=true sweep (round 85, coastal NC/SC's Grand Strand region -- Myrtle Beach itself confirmed a genuine chronogolf platform gap, 0 hits at all despite being a huge golf market, likely dominated by other booking platforms there). chronogolf club 19676, course 27800 ('Olde Point'), aff 144574 -- verified live 2026-07-11, clean unrestricted slots. Note: same sweep's other new hit, Carolina National Golf Club (Bolivia NC), was excluded -- a 27-hole facility with 3 bookable 18-hole nine-combinations (Ibis/Egret, Egret/Heron, Heron/Ibis), all 3 confirmed empty across their entire 14-day 'Public' window.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19676, "courses": [{ "id": 27800, "holes": [18] }], "affiliationTypeId": 144574 },
+    "booking_url": "https://www.chronogolf.com/club/olde-point-country-club"
+  }
+]

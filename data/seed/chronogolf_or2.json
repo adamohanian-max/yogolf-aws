@@ -1,0 +1,15 @@
+[
+  {
+    "id": "or-quail-run-golf-course",
+    "name": "Quail Run Golf Course",
+    "address": null, "town": "La Pine", "state": "OR", "zip": null,
+    "lat": 43.712544, "lng": -121.489478,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Via a Bend-centered chronogolf onlineBookingEnabled=true sweep (round 87, OR had only ever been swept from the Portland/coast area). chronogolf club 11978, course 13710 ('Quail Run Golf Course'), aff 48734 -- verified live 2026-07-11, clean unrestricted slots.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 11978, "courses": [{ "id": 13710, "holes": [18] }], "affiliationTypeId": 48734 },
+    "booking_url": "https://www.chronogolf.com/club/quail-run-golf-course-oregon"
+  }
+]

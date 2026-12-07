@@ -1,0 +1,15 @@
+[
+  {
+    "id": "wv-bridge-haven-golf-club",
+    "name": "Bridge Haven Golf Club",
+    "address": null, "town": "Fayetteville", "state": "WV", "zip": null,
+    "lat": 38.02388465910275, "lng": -81.05605182938672,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Second WV entry, via a fresh chronogolf onlineBookingEnabled=true sweep centered on Charleston, WV (round 48) -- confirms WV genuinely has thin chronogolf presence (only 2 real hits total within 150mi), not just an under-sweep artifact from round 32's Pittsburgh-centered pass. The other hit, Grand Patrician (Milton), was excluded -- its only chronogolf course entry is literally 'Pickleball Court C' (1 hole), no real golf product exposed, same 'no usable product' pattern as il-debary-golf-country-club (round 26)/wv-... Grand Patrician was never added. chronogolf club 15356, course 17645 ('Bridge Haven'), aff 62246 -- verified live 2026-07-09, 68/74 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 15356, "courses": [{ "id": 17645, "holes": [18] }], "affiliationTypeId": 62246 },
+    "booking_url": "https://www.chronogolf.com/club/bridge-haven-golf-club"
+  }
+]

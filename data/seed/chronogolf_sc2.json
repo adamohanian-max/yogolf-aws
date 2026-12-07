@@ -1,0 +1,41 @@
+[
+  {
+    "id": "sc-charwood-golf-club",
+    "name": "Charwood Golf Club",
+    "address": null, "town": "West Columbia", "state": "SC", "zip": null,
+    "lat": 33.901718, "lng": -81.096992,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Second SC batch, via the Charlotte-centered chronogolf onlineBookingEnabled=true sweep (round 43), deduped against the 5 SC courses already shipped round 23. chronogolf club 12792, course 14635, aff 51990 -- verified live 2026-07-09, 77/86 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 12792, "courses": [{ "id": 14635, "holes": [18] }], "affiliationTypeId": 51990 },
+    "booking_url": "https://www.chronogolf.com/club/charwood-golf-club"
+  },
+  {
+    "id": "sc-ponderosa-country-club",
+    "name": "Ponderosa Country Club",
+    "address": null, "town": "Leesville", "state": "SC", "zip": null,
+    "lat": 33.940276, "lng": -81.544548,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 12950, course 14841, aff 52622 -- verified live 2026-07-09, 70/77 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 12950, "courses": [{ "id": 14841, "holes": [18] }], "affiliationTypeId": 52622 },
+    "booking_url": "https://www.chronogolf.com/club/ponderosa-country-club"
+  },
+  {
+    "id": "sc-saluda-valley-country-club",
+    "name": "Saluda Valley Country Club",
+    "address": null, "town": "Williamston", "state": "SC", "zip": null,
+    "lat": 34.6184471, "lng": -82.4779053,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf's own city/province fields correctly say Williamston, South Carolina, but its raw location lat/lon field was wrong (placed it ~150mi off near the NC/VA border) -- same recurring wrong-coordinates bug class as many prior rounds. Corrected via geocoding. chronogolf club 19524, course 27400, aff 137893 -- verified live 2026-07-09, 74/83 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19524, "courses": [{ "id": 27400, "holes": [18] }], "affiliationTypeId": 137893 },
+    "booking_url": "https://www.chronogolf.com/club/saluda-valley-country-club-south-carolina-williamston"
+  }
+]

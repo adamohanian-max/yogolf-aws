@@ -1,0 +1,28 @@
+[
+  {
+    "id": "wa-the-plains-golf-course",
+    "name": "The Plains Golf Course",
+    "address": null, "town": "Cheney", "state": "WA", "zip": null,
+    "lat": 47.575469, "lng": -117.548556,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Second WA batch, via a fresh chronogolf onlineBookingEnabled=true sweep centered on Spokane (round 56) -- WA had only ever been swept once (Seattle-centered, round 27), no overlapping sweep radius reaches eastern WA, a clean second-pass candidate per round 55's refined guidance. chronogolf club 14699, course 23391 ('The Plains'), aff 59618 -- verified live 2026-07-09, 66/67 clean (nb_holes=9).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 14699, "courses": [{ "id": 23391, "holes": [9] }], "affiliationTypeId": 59618 },
+    "booking_url": "https://www.chronogolf.com/club/fairways-at-west-terrace"
+  },
+  {
+    "id": "wa-quail-ridge-golf-course",
+    "name": "Quail Ridge Golf Course",
+    "address": null, "town": "Clarkston", "state": "WA", "zip": null,
+    "lat": 46.370783, "lng": -117.0758642,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 14813, course 17009, aff 60074 -- verified live 2026-07-09, 65/75 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 14813, "courses": [{ "id": 17009, "holes": [18] }], "affiliationTypeId": 60074 },
+    "booking_url": "https://www.chronogolf.com/club/quail-ridge-golf-course-washington"
+  }
+]

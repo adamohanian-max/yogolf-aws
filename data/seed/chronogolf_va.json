@@ -1,0 +1,15 @@
+[
+  {
+    "id": "va-packsaddle-ridge-golf-club",
+    "name": "Packsaddle Ridge Golf Club",
+    "address": null, "town": "Keezletown", "state": "VA", "zip": null,
+    "lat": 38.4661111, "lng": -78.7474665,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "First VA entry, via the Pittsburgh-centered chronogolf onlineBookingEnabled=true sweep (round 32). chronogolf club 19000, course 23264, aff 114552 -- verified live 2026-07-09, 28/34 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19000, "courses": [{ "id": 23264, "holes": [18] }], "affiliationTypeId": 114552 },
+    "booking_url": "https://www.chronogolf.com/club/packsaddle-ridge-golf-club-virginia"
+  }
+]

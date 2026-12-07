@@ -1,0 +1,80 @@
+[
+  {
+    "id": "vt-proctor-pittsford-country-club",
+    "name": "Proctor Pittsford Country Club",
+    "address": null,
+    "town": "Pittsford",
+    "state": "VT",
+    "zip": null,
+    "lat": 43.687809,
+    "lng": -73.006805,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "First VT batch, via chronogolf onlineBookingEnabled=true sweep (round 9/14/15/16) filtered for province='Vermont'. chronogolf club 243, course 170, aff 1632 -- verified live 2026-07-08, 67/67 slots unrestricted. Public booking window is a short 4 days (same class of signal that flagged ma-country-club-of-billerica as private in round 12) but kept because the club's own description explicitly says 'open to members and the public with daily greens fees' and the affiliation type is plainly labeled 'Public', unlike Billerica/Wenham's member-priority framing -- a short window alone isn't disqualifying without other private-club signals.",
+    "provider": "chronogolf",
+    "provider_config": {
+      "clubId": 243,
+      "courses": [{ "id": 170, "holes": [18] }],
+      "affiliationTypeId": 1632
+    },
+    "booking_url": "https://www.chronogolf.com/club/proctor-pittsford"
+  },
+  {
+    "id": "vt-northfield-country-club",
+    "name": "Northfield Country Club",
+    "address": null,
+    "town": "Northfield",
+    "state": "VT",
+    "zip": null,
+    "lat": 44.116751,
+    "lng": -72.654872,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 14610, course 16781, aff 59262 -- verified live 2026-07-08, 61/61 slots unrestricted.",
+    "provider": "chronogolf",
+    "provider_config": {
+      "clubId": 14610,
+      "courses": [{ "id": 16781, "holes": [18] }],
+      "affiliationTypeId": 59262
+    },
+    "booking_url": "https://www.chronogolf.com/club/northfield-country-club"
+  },
+  {
+    "id": "vt-country-club-of-barre",
+    "name": "Country Club of Barre",
+    "address": null,
+    "town": "Plainfield",
+    "state": "VT",
+    "zip": null,
+    "lat": 44.24980190326183,
+    "lng": -72.46335580201249,
+    "phone": null,
+    "website": null,
+    "holes_total": 18,
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 14583, course 16748, aff 59154 -- verified live 2026-07-08, 18/18 slots unrestricted. Booking window is a short 3 days under the 'Daily Fee' player type -- same window length as ma-wenham-country-club (round 12) but 'Daily Fee' is standard industry terminology for the public/non-member rate (unlike Wenham's 'Retail' framing or ri-valley-country-club's 'Prospective Member'), and the club's own description explicitly markets to 'all players... from the beginner to the experienced' with no private/members-only language -- kept.",
+    "provider": "chronogolf",
+    "provider_config": {
+      "clubId": 14583,
+      "courses": [{ "id": 16748, "holes": [18] }],
+      "affiliationTypeId": 59154
+    },
+    "booking_url": "https://www.chronogolf.com/club/country-club-of-barre"
+  }
+]

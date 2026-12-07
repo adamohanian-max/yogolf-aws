@@ -1,0 +1,15 @@
+[
+  {
+    "id": "fl-golf-central-golf-club",
+    "name": "Golf Central Golf Club",
+    "address": null, "town": "Dunnellon", "state": "FL", "zip": null,
+    "lat": 29.0491426, "lng": -82.4609331,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "First FL entry, via the Atlanta-centered chronogolf onlineBookingEnabled=true sweep (round 23). chronogolf's own reported location field was wrong (placed it in western GA, ~350mi off) -- same class of bug as md-crystal-lake-golf-club/round 17; corrected to Dunnellon, FL's real coordinates via geocoding, matching the club's own city field. chronogolf club 19451, course 27142, aff 133740 -- verified live 2026-07-08, 60/60 slots unrestricted (nb_holes=9).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19451, "courses": [{ "id": 27142, "holes": [9] }], "affiliationTypeId": 133740 },
+    "booking_url": "https://www.chronogolf.com/club/golf-central-golf-club"
+  }
+]

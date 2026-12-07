@@ -1,0 +1,28 @@
+[
+  {
+    "id": "mo-holiday-hills-golf-club",
+    "name": "Holiday Hills Golf Club",
+    "address": null, "town": "Branson", "state": "MO", "zip": null,
+    "lat": 36.633998, "lng": -93.1882953,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Third MO batch, via the Memphis-centered chronogolf onlineBookingEnabled=true sweep (round 35), deduped against the 9 MO courses already shipped rounds 30/34. chronogolf club 8685, course 10023 ('Holiday Hills'), aff 101605 -- verified live 2026-07-09, 70/74 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 8685, "courses": [{ "id": 10023, "holes": [18] }], "affiliationTypeId": 101605 },
+    "booking_url": "https://www.chronogolf.com/club/holiday-hills-golf-course"
+  },
+  {
+    "id": "mo-pointe-royale-golf-course",
+    "name": "Pointe Royale Golf Course",
+    "address": null, "town": "Branson", "state": "MO", "zip": null,
+    "lat": 36.597515, "lng": -93.28606,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 8750, course 10097 ('Pointe Royale'), aff 35822 -- verified live 2026-07-09, 41/47 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 8750, "courses": [{ "id": 10097, "holes": [18] }], "affiliationTypeId": 35822 },
+    "booking_url": "https://www.chronogolf.com/club/pointe-royale-country-club"
+  }
+]

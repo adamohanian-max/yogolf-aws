@@ -1,0 +1,28 @@
+[
+  {
+    "id": "nv-ruby-view-golf-course",
+    "name": "Ruby View Golf Course",
+    "address": null, "town": "Elko", "state": "NV", "zip": null,
+    "lat": 40.854649, "lng": -115.762601,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Third NV batch, via an Elko-centered chronogolf onlineBookingEnabled=true sweep (round 80, NE Nevada had never been touched -- prior NV sweeps only covered Vegas round 37 and Reno round 59). chronogolf club 19148, course 23738 ('Ruby View'), aff 120889 -- verified live 2026-07-10, clean unrestricted slots.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19148, "courses": [{ "id": 23738, "holes": [18] }], "affiliationTypeId": 120889 },
+    "booking_url": "https://www.chronogolf.com/club/ruby-view-golf-course"
+  },
+  {
+    "id": "nv-spring-creek-golf-club",
+    "name": "Spring Creek Golf Club",
+    "address": null, "town": "Spring Creek", "state": "NV", "zip": null,
+    "lat": 40.73808, "lng": -115.58661,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 18352, course 21537 ('Spring Creek'), aff 89948 -- verified live 2026-07-10, clean unrestricted slots.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 18352, "courses": [{ "id": 21537, "holes": [18] }], "affiliationTypeId": 89948 },
+    "booking_url": "https://www.chronogolf.com/club/spring-creek-golf-club-nevada"
+  }
+]

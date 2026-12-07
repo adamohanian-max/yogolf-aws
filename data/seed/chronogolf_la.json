@@ -1,0 +1,41 @@
+[
+  {
+    "id": "la-english-turn-golf-country-club",
+    "name": "English Turn Golf & Country Club",
+    "address": null, "town": "New Orleans", "state": "LA", "zip": null,
+    "lat": 29.9090035, "lng": -89.9511829,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "First LA batch, via a fresh chronogolf onlineBookingEnabled=true sweep centered on New Orleans (round 36) -- a small sweep, only 5 hits total. chronogolf club 7097, course 8130, aff 29210 -- verified live 2026-07-09, 33/33 clean on a 3rd date (first 2 dates sampled were fully booked-out 0-slot days).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 7097, "courses": [{ "id": 8130, "holes": [18] }], "affiliationTypeId": 29210 },
+    "booking_url": "https://www.chronogolf.com/club/english-turn-golf-country-club"
+  },
+  {
+    "id": "la-carter-plantation",
+    "name": "Carter Plantation",
+    "address": null, "town": "Springfield", "state": "LA", "zip": null,
+    "lat": 30.4111021, "lng": -90.5730832,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 7078, course 8111, aff 29134 -- verified live 2026-07-09, 33/34 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 7078, "courses": [{ "id": 8111, "holes": [18] }], "affiliationTypeId": 29134 },
+    "booking_url": "https://www.chronogolf.com/club/carter-plantation"
+  },
+  {
+    "id": "la-fennwood-hills-country-club",
+    "name": "Fennwood Hills Country Club",
+    "address": null, "town": "Zachary", "state": "LA", "zip": null,
+    "lat": 30.66705059647605, "lng": -91.18379384722431,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 7102, course 8135 ('Fennwood Hills'), aff 29230 -- verified live 2026-07-09, 7/81 clean under a 'Guest' rate; confirmed genuine via normal 7-day window -- standard semi-private-club-selling-non-member-tee-times pattern, same as many prior Country Clubs this session.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 7102, "courses": [{ "id": 8135, "holes": [9] }], "affiliationTypeId": 29230 },
+    "booking_url": "https://www.chronogolf.com/club/fennwood-hills-country-club"
+  }
+]

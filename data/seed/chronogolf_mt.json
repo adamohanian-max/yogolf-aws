@@ -1,0 +1,67 @@
+[
+  {
+    "id": "mt-eaglerock-golf-course",
+    "name": "Eaglerock Golf Course",
+    "address": null, "town": "Billings", "state": "MT", "zip": null,
+    "lat": 45.901367, "lng": -108.4091834,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "First MT batch, via a fresh chronogolf onlineBookingEnabled=true sweep centered on Billings (round 39). chronogolf club 19783, course 28092, aff 148573 -- verified live 2026-07-09, 83/83 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19783, "courses": [{ "id": 28092, "holes": [18] }], "affiliationTypeId": 148573 },
+    "booking_url": "https://www.chronogolf.com/club/eaglerock-golf-course"
+  },
+  {
+    "id": "mt-pryor-creek-golf-club",
+    "name": "Pryor Creek Golf Club",
+    "address": null, "town": "Huntley", "state": "MT", "zip": null,
+    "lat": 45.87808495611963, "lng": -108.3082390846603,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 8961, course 10317 ('Elmer Link'), aff 36666 -- verified live 2026-07-09; near-term query returned 'Players \"Public\" can book this date starting 05:45' -- a real booking-release-time notice, not an access error, confirms genuine public availability.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 8961, "courses": [{ "id": 10317, "holes": [18] }], "affiliationTypeId": 36666 },
+    "booking_url": "https://www.chronogolf.com/club/pryor-creek-golf-club"
+  },
+  {
+    "id": "mt-livingston-golf-course",
+    "name": "Livingston Golf Course",
+    "address": null, "town": "Livingston", "state": "MT", "zip": null,
+    "lat": 45.6594454082124, "lng": -110.547349830687,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19112, course 23664, aff 119622 -- verified live 2026-07-09, 33/39 clean (nb_holes=9).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19112, "courses": [{ "id": 23664, "holes": [9] }], "affiliationTypeId": 119622 },
+    "booking_url": "https://www.chronogolf.com/club/livingston-golf-course"
+  },
+  {
+    "id": "mt-signal-point-golf-club",
+    "name": "Signal Point Golf Club",
+    "address": null, "town": "Fort Benton", "state": "MT", "zip": null,
+    "lat": 47.8176482, "lng": -110.6716371,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf's own city/province fields correctly say Fort Benton, Montana, but its raw location lat/lon field was wrong (placed it ~450mi off in Wyoming) -- same recurring wrong-coordinates bug class as several prior rounds. Corrected via geocoding. chronogolf club 19116, course 23676, aff 119780 -- verified live 2026-07-09, 14/14 clean (nb_holes=9).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19116, "courses": [{ "id": 23676, "holes": [9] }], "affiliationTypeId": 119780 },
+    "booking_url": "https://www.chronogolf.com/club/signal-point-golf-club"
+  },
+  {
+    "id": "mt-whitetail-golf-course",
+    "name": "Whitetail Golf Course",
+    "address": null, "town": "Stevensville", "state": "MT", "zip": null,
+    "lat": 46.55154211061689, "lng": -114.0933281813148,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19678, course 27803, aff 144631 -- verified live 2026-07-09; only a 2-day booking window under a '*Public' label (short but plain public rate, not a red flag). Distinct from wi-whitetail-golf-course (round 29, same name, different state).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19678, "courses": [{ "id": 27803, "holes": [9] }], "affiliationTypeId": 144631 },
+    "booking_url": "https://www.chronogolf.com/club/whitetail-golf-course-montana"
+  }
+]

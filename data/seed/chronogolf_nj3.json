@@ -1,0 +1,15 @@
+[
+  {
+    "id": "nj-latona-country-club",
+    "name": "Latona Country Club",
+    "address": null, "town": "Vineland", "state": "NJ", "zip": null,
+    "lat": 39.4862777, "lng": -75.0254256,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Third NJ batch, via the Pittsburgh-centered chronogolf onlineBookingEnabled=true sweep (round 32), deduped against the 21 NJ courses already shipped rounds 17/20. chronogolf's own city/province fields correctly say Vineland, New Jersey (confirmed by its own description explicitly saying 'the best greens in New Jersey'), but its raw location lat/lon field was wrong (placed it ~350mi off in western New York, right next to this same round's real NY additions) -- same recurring wrong-coordinates bug class. Corrected via geocoding Vineland, NJ. chronogolf club 9960, course 11420, aff 40662 -- verified live 2026-07-09, 38/55 clean (nb_holes=9).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 9960, "courses": [{ "id": 11420, "holes": [9] }], "affiliationTypeId": 40662 },
+    "booking_url": "https://www.chronogolf.com/club/latona-country-club"
+  }
+]

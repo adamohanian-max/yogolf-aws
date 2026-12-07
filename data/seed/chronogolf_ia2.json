@@ -1,0 +1,80 @@
+[
+  {
+    "id": "ia-copper-creek-golf-club",
+    "name": "Copper Creek Golf Club",
+    "address": null, "town": "Pleasant Hill", "state": "IA", "zip": null,
+    "lat": 41.60435, "lng": -93.52027,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Second IA batch (IA had only 1 course all session, from the Minneapolis sweep's edge, round 29), via a fresh chronogolf onlineBookingEnabled=true sweep centered on Des Moines (round 60). chronogolf club 3286, course 3718, aff 13966 -- only a 7-day 'Public' window, verified live 2026-07-09, 74/74 fully unrestricted on a date within that window.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 3286, "courses": [{ "id": 3718, "holes": [18] }], "affiliationTypeId": 13966 },
+    "booking_url": "https://www.chronogolf.com/club/copper-creek-golf-club"
+  },
+  {
+    "id": "ia-indianola-golf-club",
+    "name": "Indianola Golf Club",
+    "address": null, "town": "Indianola", "state": "IA", "zip": null,
+    "lat": 41.381831, "lng": -93.568078,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 5231, course 6140 ('Indianola'), aff 21746 -- verified live 2026-07-09, 74/74 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 5231, "courses": [{ "id": 6140, "holes": [18] }], "affiliationTypeId": 21746 },
+    "booking_url": "https://www.chronogolf.com/club/indianola-country-club"
+  },
+  {
+    "id": "ia-treynor-recreation-area",
+    "name": "Treynor Recreation Area",
+    "address": null, "town": "Treynor", "state": "IA", "zip": null,
+    "lat": 41.23116, "lng": -95.599421,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 5404, course 6314 ('Treynor Recreation Area Golf Course'), aff 22438 -- only a 7-day 'Public' window, verified live 2026-07-09, 76/76 fully unrestricted within that window.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 5404, "courses": [{ "id": 6314, "holes": [18] }], "affiliationTypeId": 22438 },
+    "booking_url": "https://www.chronogolf.com/club/treynor-recreation-area"
+  },
+  {
+    "id": "ia-saddleback-ridge-golf-course",
+    "name": "Saddleback Ridge Golf Course",
+    "address": null, "town": "Solon", "state": "IA", "zip": null,
+    "lat": 41.80213, "lng": -91.47851,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 5354, course 6264 ('Saddleback Ridge'), aff 22238 -- only a 7-day 'Public' window, verified live 2026-07-09, 40/40 fully unrestricted within that window.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 5354, "courses": [{ "id": 6264, "holes": [18] }], "affiliationTypeId": 22238 },
+    "booking_url": "https://www.chronogolf.com/club/saddleback-ridge-golf-club"
+  },
+  {
+    "id": "ia-dodge-riverside-golf-club",
+    "name": "Dodge Riverside Golf Club",
+    "address": null, "town": "Council Bluffs", "state": "IA", "zip": null,
+    "lat": 41.25311, "lng": -95.91576,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 18785, course 22595 ('Dodge Riverside'), aff 103685 -- only a 7-day 'Public' window, verified live 2026-07-09, 56/56 fully unrestricted within that window.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 18785, "courses": [{ "id": 22595, "holes": [18] }], "affiliationTypeId": 103685 },
+    "booking_url": "https://www.chronogolf.com/club/dodge-riverside-golf-club"
+  },
+  {
+    "id": "ia-shoreline-golf-course",
+    "name": "Shoreline Golf Course",
+    "address": null, "town": "Carter Lake", "state": "IA", "zip": null,
+    "lat": 41.285039, "lng": -95.92821,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 5362, course 6272 ('Shoreline'), aff 94203 -- only a 7-day 'Public' window, verified live 2026-07-09, 85/85 fully unrestricted within that window.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 5362, "courses": [{ "id": 6272, "holes": [18] }], "affiliationTypeId": 94203 },
+    "booking_url": "https://www.chronogolf.com/club/shoreline-golf-course"
+  }
+]

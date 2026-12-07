@@ -1,0 +1,28 @@
+[
+  {
+    "id": "ms-timber-truss-golf-course",
+    "name": "Timber Truss Golf Course",
+    "address": null, "town": "Olive Branch", "state": "MS", "zip": null,
+    "lat": 34.981181, "lng": -89.823178,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "First MS batch, via a fresh chronogolf onlineBookingEnabled=true sweep centered on Memphis (round 35). chronogolf club 18744, course 22510, aff 102554 -- verified live 2026-07-09, 64/64 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 18744, "courses": [{ "id": 22510, "holes": [18] }], "affiliationTypeId": 102554 },
+    "booking_url": "https://www.chronogolf.com/club/timber-truss-golf-course"
+  },
+  {
+    "id": "ms-tunica-national-golf-and-tennis",
+    "name": "Tunica National Golf & Tennis",
+    "address": null, "town": "Tunica Resorts", "state": "MS", "zip": null,
+    "lat": 34.7957576, "lng": -90.3183792,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 8912, course 10268 ('Tunica National Golf'), aff 36470 -- verified live 2026-07-09, 58/67 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 8912, "courses": [{ "id": 10268, "holes": [18] }], "affiliationTypeId": 36470 },
+    "booking_url": "https://www.chronogolf.com/club/tunica-national-golf-and-tennis"
+  }
+]

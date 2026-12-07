@@ -1,0 +1,15 @@
+[
+  {
+    "id": "pa-tall-pines-players-club",
+    "name": "Tall Pines Players Club",
+    "address": null, "town": "Friendsville", "state": "PA", "zip": null,
+    "lat": 41.91223429595028, "lng": -76.0144485674765,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Via a Binghamton NY-centered chronogolf onlineBookingEnabled=true sweep (round 110, PA/NY border area near the Southern Tier). chronogolf club 12599, course 14412 ('Tall Pines Players'), aff 51218 -- verified live 2026-07-11, clean unrestricted slots.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 12599, "courses": [{ "id": 14412, "holes": [18] }], "affiliationTypeId": 51218 },
+    "booking_url": "https://www.chronogolf.com/club/tall-pines-players-club"
+  }
+]

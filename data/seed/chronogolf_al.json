@@ -1,0 +1,67 @@
+[
+  {
+    "id": "al-cider-ridge-golf-club",
+    "name": "Cider Ridge Golf Club",
+    "address": null, "town": "Oxford", "state": "AL", "zip": null,
+    "lat": 33.595307, "lng": -85.749275,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "First AL batch, via the Atlanta-centered chronogolf onlineBookingEnabled=true sweep (round 23). chronogolf club 1829, course 2104, aff 8138 -- verified live 2026-07-08, 64/64 slots unrestricted.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 1829, "courses": [{ "id": 2104, "holes": [18] }], "affiliationTypeId": 8138 },
+    "booking_url": "https://www.chronogolf.com/club/cider-ridge-golf-club"
+  },
+  {
+    "id": "al-twin-bridges-golf-club",
+    "name": "Twin Bridges Golf Club",
+    "address": null, "town": "Gadsden", "state": "AL", "zip": null,
+    "lat": 34.027415, "lng": -85.982599,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 1976, course 2278, aff 8726 -- verified live 2026-07-08, 69/69 slots unrestricted.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 1976, "courses": [{ "id": 2278, "holes": [18] }], "affiliationTypeId": 8726 },
+    "booking_url": "https://www.chronogolf.com/club/twin-bridges-golf-club-alabama"
+  },
+  {
+    "id": "al-the-meadows-golf-course",
+    "name": "The Meadows Golf Course",
+    "address": null, "town": "Harpersville", "state": "AL", "zip": null,
+    "lat": 33.324922, "lng": -86.454339,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 18613, course 22274, aff 100002 -- verified live 2026-07-08, 54/54 slots unrestricted.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 18613, "courses": [{ "id": 22274, "holes": [18] }], "affiliationTypeId": 100002 },
+    "booking_url": "https://www.chronogolf.com/club/the-meadows-golf-course"
+  },
+  {
+    "id": "al-the-silos-golf-club",
+    "name": "The Silos Golf Club",
+    "address": null, "town": "Trussville", "state": "AL", "zip": null,
+    "lat": 33.6030186, "lng": -86.5557087,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 1974, course 28251, aff 8718 -- verified live 2026-07-08, 49/61 unrestricted, plain 'Public' label -- normal member-priority partial pattern.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 1974, "courses": [{ "id": 28251, "holes": [18] }], "affiliationTypeId": 8718 },
+    "booking_url": "https://www.chronogolf.com/club/the-silos-golf-club"
+  },
+  {
+    "id": "al-sunset-landing-golf-course",
+    "name": "Sunset Landing Golf Course & Grille",
+    "address": null, "town": "Huntsville", "state": "AL", "zip": null,
+    "lat": 34.658504, "lng": -86.774256,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 1960, course 2262, aff 8662 -- verified live 2026-07-08, 88/88 slots unrestricted.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 1960, "courses": [{ "id": 2262, "holes": [18] }], "affiliationTypeId": 8662 },
+    "booking_url": "https://www.chronogolf.com/club/sunset-landing-golf-course"
+  }
+]

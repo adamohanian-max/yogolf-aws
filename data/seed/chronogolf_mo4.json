@@ -1,0 +1,15 @@
+[
+  {
+    "id": "mo-shiloh-springs-golf-club",
+    "name": "Shiloh Springs Golf Club",
+    "address": null, "town": "Platte City", "state": "MO", "zip": null,
+    "lat": 40.3231767040902, "lng": -94.2790501336141,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Fourth MO batch, via the Des Moines-centered chronogolf onlineBookingEnabled=true sweep (round 60), deduped against the 11 MO courses already shipped rounds 30/34/35. chronogolf club 19346, course 26772, aff 129421 -- only a 7-day 'Online w/Cart' window, verified live 2026-07-09, 49/60 clean within that window.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19346, "courses": [{ "id": 26772, "holes": [18] }], "affiliationTypeId": 129421 },
+    "booking_url": "https://www.chronogolf.com/club/shiloh-springs-golf-club-missouri-platte-city"
+  }
+]

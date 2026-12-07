@@ -1,0 +1,28 @@
+[
+  {
+    "id": "me-northport-golf-club",
+    "name": "Northport Golf Club",
+    "address": null, "town": "Northport", "state": "ME", "zip": null,
+    "lat": 45.94641540455171, "lng": -68.57193728418522,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Third ME batch, via a fresh chronogolf onlineBookingEnabled=true sweep centered on Bangor (round 57) -- ME's far north/downeast area wasn't reached by either the round-9 (MA-centered) or round-47 (northern-New-England) sweep radii. chronogolf club 19701, course 27864 ('Northport'), aff 145650 -- only a 1-day 'Public' booking window, but verified live 2026-07-09, 62/62 fully unrestricted within that window (nb_holes=9).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19701, "courses": [{ "id": 27864, "holes": [9] }], "affiliationTypeId": 145650 },
+    "booking_url": "https://www.chronogolf.com/club/northport-golf-club"
+  },
+  {
+    "id": "me-castine-golf-club",
+    "name": "Castine Golf Club",
+    "address": null, "town": "Castine", "state": "ME", "zip": null,
+    "lat": 44.39113, "lng": -68.80337,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 7667, course 8742 ('Castine'), aff 31490 -- verified live 2026-07-09, 54/54 clean (nb_holes=9).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 7667, "courses": [{ "id": 8742, "holes": [9] }], "affiliationTypeId": 31490 },
+    "booking_url": "https://www.chronogolf.com/club/castine-golf-club"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "vt-links-at-lang-farm",
+    "name": "The Links at Lang Farm",
+    "address": null, "town": "Essex Junction", "state": "VT", "zip": null,
+    "lat": 44.50265360472139, "lng": -73.08195654916915,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Via a Burlington-centered chronogolf onlineBookingEnabled=true sweep (round 70, VT had no dedicated center). chronogolf club 19623, course 27702 ('Lang Farm'), aff 142819 -- verified live 2026-07-10, clean unrestricted slots.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19623, "courses": [{ "id": 27702, "holes": [18] }], "affiliationTypeId": 142819 },
+    "booking_url": "https://www.chronogolf.com/club/the-links-at-lang-farm"
+  },
+  {
+    "id": "vt-rocky-ridge-golf-club",
+    "name": "Rocky Ridge Golf Club",
+    "address": null, "town": "St. George", "state": "VT", "zip": null,
+    "lat": 44.369939, "lng": -73.130018,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 14616, course 16787, aff 59286 -- verified live 2026-07-10, clean unrestricted slots.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 14616, "courses": [{ "id": 16787, "holes": [18] }], "affiliationTypeId": 59286 },
+    "booking_url": "https://www.chronogolf.com/club/rocky-ridge-golf-club--2"
+  },
+  {
+    "id": "vt-basin-harbor-golf-club",
+    "name": "Basin Harbor Golf Club",
+    "address": null, "town": "Vergennes", "state": "VT", "zip": null,
+    "lat": 44.18919847139686, "lng": -73.36766094695696,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19839, course 28232, aff 150702 -- verified live 2026-07-10, clean unrestricted slots.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19839, "courses": [{ "id": 28232, "holes": [18] }], "affiliationTypeId": 150702 },
+    "booking_url": "https://www.chronogolf.com/club/basin-harbor-golf-club"
+  },
+  {
+    "id": "vt-alburg-golf-links",
+    "name": "Alburg Golf Links",
+    "address": null, "town": "Alburg", "state": "VT", "zip": null,
+    "lat": 44.90824, "lng": -73.30552,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 14569, course 16730 (internally named 'Lakewood Links Golf Club'), aff 59098 -- verified live 2026-07-10, clean unrestricted slots.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 14569, "courses": [{ "id": 16730, "holes": [18] }], "affiliationTypeId": 59098 },
+    "booking_url": "https://www.chronogolf.com/club/alburg-golf-links"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "ri-south-shore-village-golf-club",
+    "name": "South Shore Village Golf Club",
+    "address": null,
+    "town": "South Kingstown",
+    "state": "RI",
+    "zip": null,
+    "lat": 41.4137087,
+    "lng": -71.6039463,
+    "phone": "401-777-0107",
+    "website": null,
+    "holes_total": 9,
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "First RI course. chronogolf club 19384, course 26888, aff 130097 -- verified live 2026-07-08, 61/61 slots unrestricted (nb_holes=9, no 18-hole product), normal 7-day booking window. Found via the same onlineBookingEnabled=true marketplace sweep from round 9/14, filtered for province='Rhode Island'.",
+    "provider": "chronogolf",
+    "provider_config": {
+      "clubId": 19384,
+      "courses": [{ "id": 26888, "holes": [9] }],
+      "affiliationTypeId": 130097
+    },
+    "booking_url": "https://www.chronogolf.com/club/south-shore-golf-club-rhode-island"
+  },
+  {
+    "id": "ri-crystal-lake-golf-club",
+    "name": "Crystal Lake Golf Club",
+    "address": "100 Broncos Hwy",
+    "town": "Mapleville",
+    "state": "RI",
+    "zip": "02839",
+    "lat": 41.9721,
+    "lng": -71.6825,
+    "phone": "401-567-4500",
+    "website": "https://crystallakegolfclub.com/",
+    "holes_total": 18,
+    "google_rating": null,
+    "google_reviews": null,
+    "golfpass_rating": null,
+    "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19622, course 27701, aff 142817 -- verified live 2026-07-08, 76/76 slots unrestricted, normal 7-day window. NOTE: chronogolf's own location field for this club was wrong (lon -70.496, ~60mi off, would place it near Cape Cod not Burrillville RI) -- used the real address (100 Broncos Hwy, Mapleville RI, via web search) and its correct approximate lat/lng instead. Distinct from ma-crystal-lake-golf-club (Haverhill, MA, teeitup) -- same name, different course, already correctly noted as a collision in round 9.",
+    "provider": "chronogolf",
+    "provider_config": {
+      "clubId": 19622,
+      "courses": [{ "id": 27701, "holes": [18] }],
+      "affiliationTypeId": 142817
+    },
+    "booking_url": "https://www.chronogolf.com/club/crystal-lake-golf-club-rhode-island-mapleville"
+  }
+]

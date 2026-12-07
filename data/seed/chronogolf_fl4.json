@@ -1,0 +1,15 @@
+[
+  {
+    "id": "fl-perry-golf-and-country-club",
+    "name": "Perry Golf and Country Club",
+    "address": null, "town": "Perry", "state": "FL", "zip": null,
+    "lat": 30.05234873391353, "lng": -83.61554575092492,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Via a Valdosta GA-centered chronogolf onlineBookingEnabled=true sweep (round 86, aimed at south GA -- GA itself confirmed a genuine gap in the south/Albany/Valdosta/Augusta/Macon area, this FL hit surfaced instead, just south of the GA line). chronogolf club 4234, course 4942 ('Perry'), aff 17758 -- verified live 2026-07-11, clean unrestricted slots (nb_holes=9).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 4234, "courses": [{ "id": 4942, "holes": [9] }], "affiliationTypeId": 17758 },
+    "booking_url": "https://www.chronogolf.com/club/perry-golf-and-country-club"
+  }
+]

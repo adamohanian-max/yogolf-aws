@@ -1,0 +1,54 @@
+[
+  {
+    "id": "sc-the-golf-club-at-wescott-plantation",
+    "name": "The Golf Club at Wescott Plantation",
+    "address": null, "town": "Summerville", "state": "SC", "zip": null,
+    "lat": 32.945586, "lng": -80.138197,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Third SC batch (SC was thin at 8 relative to its neighbors), via a fresh chronogolf onlineBookingEnabled=true sweep centered on Columbia (round 46), deduped against the 8 SC courses already shipped rounds 23/43. chronogolf club 13011, course 14916 ('Wescott Course #1'), aff 52866 -- verified live 2026-07-09, 56/76 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 13011, "courses": [{ "id": 14916, "holes": [18] }], "affiliationTypeId": 52866 },
+    "booking_url": "https://www.chronogolf.com/club/the-golf-club-at-wescott-plantation"
+  },
+  {
+    "id": "sc-the-legends-at-parris-island",
+    "name": "The Legends Golf Course at Parris Island",
+    "address": null, "town": "Parris Island", "state": "SC", "zip": null,
+    "lat": 32.30651, "lng": -80.67858,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19056, course 23490 ('The Legends'), aff 117323 -- empty on the first date sampled but confirmed live with 83 real slots on a second date. Located aboard Marine Corps Recruit Depot Parris Island -- another military-adjacent course (same category as rounds 25/33/44's Barstow/Miramar/Kaneohe Klipper/Medal of Honor); own description reads as welcoming/public-facing without explicit civilian-day-pass language, consistent with the established precedent of keeping these when the online booking widget itself returns genuine unrestricted slots.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19056, "courses": [{ "id": 23490, "holes": [18] }], "affiliationTypeId": 117323 },
+    "booking_url": "https://www.chronogolf.com/club/the-legends-at-parris-island"
+  },
+  {
+    "id": "sc-rose-hill-golf-club",
+    "name": "Rose Hill Golf Club",
+    "address": null, "town": "Bluffton", "state": "SC", "zip": null,
+    "lat": 32.279517, "lng": -80.883001,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 12966, course 14863 ('Rose Hill'), aff 127524 -- verified live 2026-07-09, 36/42 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 12966, "courses": [{ "id": 14863, "holes": [18] }], "affiliationTypeId": 127524 },
+    "booking_url": "https://www.chronogolf.com/club/rose-hill-golf-club--2"
+  },
+  {
+    "id": "sc-bear-creek-golf-club",
+    "name": "Bear Creek Golf Club",
+    "address": null, "town": "Hilton Head Island", "state": "SC", "zip": null,
+    "lat": 32.248866, "lng": -80.729885,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 12762, course 14597, aff 80831 -- verified live 2026-07-09, 68/76 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 12762, "courses": [{ "id": 14597, "holes": [18] }], "affiliationTypeId": 80831 },
+    "booking_url": "https://www.chronogolf.com/club/bear-creek-golf-club-south-carolina"
+  }
+]

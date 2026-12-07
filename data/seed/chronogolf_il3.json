@@ -1,0 +1,15 @@
+[
+  {
+    "id": "il-wee-ma-tuk-hills-golf-club",
+    "name": "Wee-Ma-Tuk Hills Golf Club",
+    "address": null, "town": "Cuba", "state": "IL", "zip": null,
+    "lat": 40.4928181, "lng": -90.1906768,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Via a Cedar Rapids-centered chronogolf onlineBookingEnabled=true sweep (round 79, aimed at eastern IA). chronogolf club 19111, course 23662 ('Wee-Ma-Tuk'), aff 119610 -- verified live 2026-07-10, clean unrestricted slots. WRONG-COORDINATES BUG: chronogolf's own location field for this club is ~150mi off (reads as Dubuque IA area) while city/province fields correctly say 'Cuba, Illinois' -- coords here are geocoded via Nominatim for 'Cuba, Illinois' instead.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19111, "courses": [{ "id": 23662, "holes": [18] }], "affiliationTypeId": 119610 },
+    "booking_url": "https://www.chronogolf.com/club/wee-ma-tuk-hills-golf-club"
+  }
+]

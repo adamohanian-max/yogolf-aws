@@ -1,0 +1,28 @@
+[
+  {
+    "id": "id-avondale-golf-club",
+    "name": "Avondale Golf Club",
+    "address": null, "town": "Hayden Lake", "state": "ID", "zip": null,
+    "lat": 47.767706, "lng": -116.758721,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Second ID entry, via the Spokane-centered chronogolf onlineBookingEnabled=true sweep (round 56). chronogolf club 5442, course 6356, aff 22590 -- verified live 2026-07-09, 17/37 clean under a plain 'Public' label.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 5442, "courses": [{ "id": 6356, "holes": [18] }], "affiliationTypeId": 22590 },
+    "booking_url": "https://www.chronogolf.com/club/avondale-golf-tennis-club"
+  },
+  {
+    "id": "id-vandal-golf-course",
+    "name": "Vandal Golf Course",
+    "address": null, "town": "Moscow", "state": "ID", "zip": null,
+    "lat": 46.7243405, "lng": -117.0173409,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 5529, course 6445 ('Vandal Golf Course'), aff 151459 -- verified live 2026-07-09, 40/42 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 5529, "courses": [{ "id": 6445, "holes": [18] }], "affiliationTypeId": 151459 },
+    "booking_url": "https://www.chronogolf.com/club/university-of-idaho-golf-club"
+  }
+]

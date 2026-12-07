@@ -1,0 +1,54 @@
+[
+  {
+    "id": "de-back-creek-golf-club",
+    "name": "Back Creek Golf Club",
+    "address": null, "town": "Middletown", "state": "DE", "zip": null,
+    "lat": 39.50077, "lng": -75.76026,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "First DE batch, via the Philadelphia-centered chronogolf onlineBookingEnabled=true sweep (round 18/19). chronogolf club 19216, course 23921, aff 123819 -- verified live 2026-07-08, 58/58 slots unrestricted.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19216, "courses": [{ "id": 23921, "holes": [18] }], "affiliationTypeId": 123819 },
+    "booking_url": "https://www.chronogolf.com/club/back-creek-golf-club-delaware-middletown"
+  },
+  {
+    "id": "de-southern-delaware-golf-club",
+    "name": "Southern Delaware Golf Club",
+    "address": null, "town": "Milford", "state": "DE", "zip": null,
+    "lat": 38.9030147, "lng": -75.4185292,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19363, course 26807, aff 128978 -- verified live 2026-07-08, 77/77 slots unrestricted.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19363, "courses": [{ "id": 26807, "holes": [18] }], "affiliationTypeId": 128978 },
+    "booking_url": "https://www.chronogolf.com/club/southern-delaware-golf-club"
+  },
+  {
+    "id": "de-mulligans-pointe",
+    "name": "Mulligan's Pointe",
+    "address": null, "town": "Georgetown", "state": "DE", "zip": null,
+    "lat": 38.666206, "lng": -75.354668,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 18011, course 20599, aff 80277 -- verified live 2026-07-08, 56/56 slots unrestricted.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 18011, "courses": [{ "id": 20599, "holes": [18] }], "affiliationTypeId": 80277 },
+    "booking_url": "https://www.chronogolf.com/club/mulligan-s-pointe"
+  },
+  {
+    "id": "de-the-salt-pond-golf-course",
+    "name": "The Salt Pond Golf Course",
+    "address": null, "town": "Bethany Beach", "state": "DE", "zip": null,
+    "lat": 38.5520314, "lng": -75.080439,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 3668, course 4163, aff 15494 -- verified live 2026-07-08, 76/76 slots unrestricted.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 3668, "courses": [{ "id": 4163, "holes": [18] }], "affiliationTypeId": 15494 },
+    "booking_url": "https://www.chronogolf.com/club/the-salt-pond-golf-course"
+  }
+]

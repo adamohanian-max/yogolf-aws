@@ -1,0 +1,54 @@
+[
+  {
+    "id": "tn-valleybrook-golf-country-club",
+    "name": "Valleybrook Golf & Country Club",
+    "address": null, "town": "Hixson", "state": "TN", "zip": null,
+    "lat": 35.156503, "lng": -85.206546,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "First TN batch, via the Atlanta-centered chronogolf onlineBookingEnabled=true sweep (round 23). chronogolf club 13391, course 15335, aff 139987 -- verified live 2026-07-08, 52/52 slots unrestricted. Distinct from nj-valleybrook-country-club (Blackwood, NJ) -- same name, different course/state.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 13391, "courses": [{ "id": 15335, "holes": [18] }], "affiliationTypeId": 139987 },
+    "booking_url": "https://www.chronogolf.com/club/valleybrook-golf-country-club"
+  },
+  {
+    "id": "tn-the-course-at-sewanee",
+    "name": "The Course at Sewanee",
+    "address": null, "town": "Sewanee", "state": "TN", "zip": null,
+    "lat": 35.2177510383363, "lng": -85.91548583069262,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19858, course 28267 ('Sewanee'), aff 153550 -- verified live 2026-07-08, 55/55 slots unrestricted (nb_holes=9).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19858, "courses": [{ "id": 28267, "holes": [9] }], "affiliationTypeId": 153550 },
+    "booking_url": "https://www.chronogolf.com/club/the-course-at-sewanee"
+  },
+  {
+    "id": "tn-concord-park-golf-course",
+    "name": "Concord Park Par 3 Golf Course",
+    "address": null, "town": "Knoxville", "state": "TN", "zip": null,
+    "lat": 35.86407691634456, "lng": -84.12524412698636,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19606, course 27677, aff 142444 -- verified live 2026-07-08, 95/95 slots unrestricted (nb_holes=9).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19606, "courses": [{ "id": 27677, "holes": [9] }], "affiliationTypeId": 142444 },
+    "booking_url": "https://www.chronogolf.com/club/concord-park-golf-course-tennessee"
+  },
+  {
+    "id": "tn-bent-creek-golf-resort",
+    "name": "Bent Creek Golf Resort",
+    "address": null, "town": "Gatlinburg", "state": "TN", "zip": null,
+    "lat": 35.760263, "lng": -83.345575,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 13156, course 15080, aff 53446 -- verified live 2026-07-08, 63/63 slots unrestricted.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 13156, "courses": [{ "id": 15080, "holes": [18] }], "affiliationTypeId": 53446 },
+    "booking_url": "https://www.chronogolf.com/club/bent-creek-golf-resort"
+  }
+]

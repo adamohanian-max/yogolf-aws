@@ -1,0 +1,28 @@
+[
+  {
+    "id": "vt-st-johnsbury-country-club",
+    "name": "St Johnsbury Country Club",
+    "address": null, "town": "St. Johnsbury", "state": "VT", "zip": null,
+    "lat": 44.72224470067481, "lng": -71.70090491405686,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Second VT batch, via a fresh chronogolf onlineBookingEnabled=true sweep centered north of the original New England sweep (round 47), deduped against the 3 VT courses already shipped round 9. chronogolf club 14618, course 16789, aff 59294 -- verified live 2026-07-09, 58/67 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 14618, "courses": [{ "id": 16789, "holes": [18] }], "affiliationTypeId": 59294 },
+    "booking_url": "https://www.chronogolf.com/club/st-johnsbury-country-club"
+  },
+  {
+    "id": "vt-ryder-brook-golf-club",
+    "name": "Ryder Brook Golf Club",
+    "address": null, "town": "Morristown", "state": "VT", "zip": null,
+    "lat": 44.5228850585671, "lng": -72.62027883068687,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19840, course 28215 ('Ryder Brook Golf Club'), aff 150736 -- verified live 2026-07-09, 103/103 clean (nb_holes=9).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19840, "courses": [{ "id": 28215, "holes": [9] }], "affiliationTypeId": 150736 },
+    "booking_url": "https://www.chronogolf.com/club/ryder-brook-golf-course"
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "id": "ny-ives-hill-country-club",
+    "name": "Ives Hill Country Club",
+    "address": null, "town": "Watertown", "state": "NY", "zip": null,
+    "lat": 43.96607964726899, "lng": -75.92552719510412,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Via a Watertown-centered chronogolf onlineBookingEnabled=true sweep (round 111, far northern NY near the Thousand Islands/Canadian border, previously untouched). chronogolf club 10582, course 27495 ('Ives Hill'), aff 43150 -- verified live 2026-07-11, clean unrestricted slots (nb_holes=9).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 10582, "courses": [{ "id": 27495, "holes": [9] }], "affiliationTypeId": 43150 },
+    "booking_url": "https://www.chronogolf.com/club/ives-hill-country-club"
+  },
+  {
+    "id": "ny-carlowden-country-club",
+    "name": "Carlowden Country Club",
+    "address": null, "town": "Denmark", "state": "NY", "zip": null,
+    "lat": 43.897089, "lng": -75.596212,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 10368, course 11918 ('Carlowden Country Club'), aff 76059 -- verified live 2026-07-11, clean unrestricted slots.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 10368, "courses": [{ "id": 11918, "holes": [18] }], "affiliationTypeId": 76059 },
+    "booking_url": "https://www.chronogolf.com/club/carlowden-country-club"
+  }
+]

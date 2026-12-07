@@ -1,0 +1,54 @@
+[
+  {
+    "id": "ny-wa-noa-golf-club",
+    "name": "Wa-Noa Golf Club",
+    "address": null, "town": "East Syracuse", "state": "NY", "zip": null,
+    "lat": 43.1057739, "lng": -76.0040502,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Via a Syracuse-centered chronogolf onlineBookingEnabled=true sweep (round 108, upstate NY corridor -- Rochester checked same round, confirmed already covered). chronogolf club 10967, course 12596 ('Wanoa Front'), aff 110291 -- verified live 2026-07-11, clean unrestricted slots (nb_holes=9). Note: sweep also found Drumlins Country Club (Syracuse) -- excluded, its only course entry is literally named 'Drumlins East Course (Private)'.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 10967, "courses": [{ "id": 12596, "holes": [9] }], "affiliationTypeId": 110291 },
+    "booking_url": "https://www.chronogolf.com/club/wa-noa-golf-club"
+  },
+  {
+    "id": "ny-west-hill-golf-course",
+    "name": "West Hill Golf Course",
+    "address": null, "town": "Camillus", "state": "NY", "zip": null,
+    "lat": 43.03546, "lng": -76.3375,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 18315, course 21482 ('West Hill Golf Course'), aff 89649 -- verified live 2026-07-11, clean unrestricted slots.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 18315, "courses": [{ "id": 21482, "holes": [18] }], "affiliationTypeId": 89649 },
+    "booking_url": "https://www.chronogolf.com/club/west-hill-golf-course"
+  },
+  {
+    "id": "ny-northern-pines-golf-club",
+    "name": "Northern Pines Golf Club",
+    "address": null, "town": "Cicero", "state": "NY", "zip": null,
+    "lat": 43.1776084, "lng": -76.0562744,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19309, course 24186 ('Northern Pines'), aff 127347 -- verified live 2026-07-11, clean unrestricted slots.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19309, "courses": [{ "id": 24186, "holes": [18] }], "affiliationTypeId": 127347 },
+    "booking_url": "https://www.chronogolf.com/club/northern-pines-golf-club-new-york-cicero"
+  },
+  {
+    "id": "ny-oneida-community-golf-club",
+    "name": "Oneida Community Golf Club",
+    "address": null, "town": "Oneida", "state": "NY", "zip": null,
+    "lat": 43.078054, "lng": -75.662453,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 10701, course 12289 ('Oneida Community'), aff 43626 -- verified live 2026-07-11, clean unrestricted slots.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 10701, "courses": [{ "id": 12289, "holes": [18] }], "affiliationTypeId": 43626 },
+    "booking_url": "https://www.chronogolf.com/club/oneida-community-golf-club"
+  }
+]

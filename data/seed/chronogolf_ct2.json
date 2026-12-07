@@ -1,0 +1,15 @@
+[
+  {
+    "id": "ct-tower-ridge-country-club",
+    "name": "Tower Ridge Country Club",
+    "address": null, "town": "Weatogue", "state": "CT", "zip": null,
+    "lat": 41.82800260823641, "lng": -72.8091388269892,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Via a Hartford-centered chronogolf onlineBookingEnabled=true sweep (round 78, CT had no dedicated Hartford center; Stamford-area sweep the same round found 0 new, southwestern CT confirmed already fully covered). chronogolf club 3611, course 4095 ('Main Course'), aff 15266 -- verified live 2026-07-10, real public-bookable slots both dates checked.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 3611, "courses": [{ "id": 4095, "holes": [18] }], "affiliationTypeId": 15266 },
+    "booking_url": "https://www.chronogolf.com/club/tower-ridge-country-club"
+  }
+]

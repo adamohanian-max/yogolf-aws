@@ -1,0 +1,15 @@
+[
+  {
+    "id": "ms-hickory-hill-country-club",
+    "name": "Hickory Hill Country Club & Resort",
+    "address": null, "town": "Gautier", "state": "MS", "zip": null,
+    "lat": 30.4572532, "lng": -88.6235777,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Second MS batch, via the New Orleans-centered chronogolf onlineBookingEnabled=true sweep (round 36), deduped against the 2 MS courses already shipped round 35. chronogolf club 19199, course 23875, aff 122992 -- verified live 2026-07-09, 73/73 clean. Distinct from ma-hickory-hill-golf-course (and other same-name collisions in MA/RI/NY noted earlier this session) -- a different physical course entirely, in Gautier, Mississippi.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19199, "courses": [{ "id": 23875, "holes": [18] }], "affiliationTypeId": 122992 },
+    "booking_url": "https://www.chronogolf.com/club/hickory-hill-country-club-resort"
+  }
+]

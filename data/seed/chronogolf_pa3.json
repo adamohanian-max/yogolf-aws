@@ -1,0 +1,15 @@
+[
+  {
+    "id": "pa-walnut-lane-golf-club",
+    "name": "Walnut Lane Golf Club",
+    "address": null, "town": "Philadelphia", "state": "PA", "zip": null,
+    "lat": 40.0306496, "lng": -75.2135556,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Third PA batch, via the Buffalo-centered chronogolf onlineBookingEnabled=true sweep (round 53), deduped against the 24/37 PA courses already shipped rounds 18/32. chronogolf's own city field correctly says Philadelphia, but its raw location lat/lon field was wrong (placed it ~250mi off in the NY Southern Tier, near this same round's other NY additions) -- same recurring wrong-coordinates bug class. Corrected via geocoding Roxborough, the Philadelphia neighborhood this course is actually in. chronogolf club 12652, course 14470, aff 51430 -- verified live 2026-07-09, 43/47 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 12652, "courses": [{ "id": 14470, "holes": [18] }], "affiliationTypeId": 51430 },
+    "booking_url": "https://www.chronogolf.com/club/walnut-lane-golf-club"
+  }
+]

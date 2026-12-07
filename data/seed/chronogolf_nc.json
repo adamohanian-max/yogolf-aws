@@ -1,0 +1,28 @@
+[
+  {
+    "id": "nc-smoky-mountain-country-club",
+    "name": "Smoky Mountain Country Club",
+    "address": null, "town": "Whittier", "state": "NC", "zip": null,
+    "lat": 35.415424, "lng": -83.367092,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "First NC batch, via the Atlanta-centered chronogolf onlineBookingEnabled=true sweep (round 23). chronogolf club 9387, course 10800, aff 38370 -- verified live 2026-07-08, 48/48 slots unrestricted.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 9387, "courses": [{ "id": 10800, "holes": [18] }], "affiliationTypeId": 38370 },
+    "booking_url": "https://www.chronogolf.com/club/smoky-mountain-country-club-north-carolina"
+  },
+  {
+    "id": "nc-sequoyah-national-golf-club",
+    "name": "Sequoyah National Golf Club",
+    "address": null, "town": "Whittier", "state": "NC", "zip": null,
+    "lat": 35.431864, "lng": -83.328968,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 18242, course 22149, aff 87350 -- verified live 2026-07-08, 38/38 slots unrestricted on a third date checked (first 2 dates tried were fully booked out, not a real restriction -- own description explicitly says 'open to the public').",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 18242, "courses": [{ "id": 22149, "holes": [18] }], "affiliationTypeId": 87350 },
+    "booking_url": "https://www.chronogolf.com/club/sequoyah-national-golf-club"
+  }
+]

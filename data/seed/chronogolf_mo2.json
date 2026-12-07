@@ -1,0 +1,28 @@
+[
+  {
+    "id": "mo-twin-hills-golf-country-club",
+    "name": "Twin Hills Golf & Country Club",
+    "address": null, "town": "Joplin", "state": "MO", "zip": null,
+    "lat": 37.06889294273389, "lng": -94.56556023123444,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Second MO batch, via the Oklahoma City-centered chronogolf onlineBookingEnabled=true sweep (round 34), deduped against the 7 MO courses already shipped round 30. chronogolf club 19471, course 27222 ('Twin Hills Golf & CC'), aff 135507 -- verified live 2026-07-09, 72/73 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19471, "courses": [{ "id": 27222, "holes": [18] }], "affiliationTypeId": 135507 },
+    "booking_url": "https://www.chronogolf.com/club/twin-hills-golf-country-club-missouri-joplin"
+  },
+  {
+    "id": "mo-carthage-golf-course",
+    "name": "Carthage Golf Course",
+    "address": null, "town": "Carthage", "state": "MO", "zip": null,
+    "lat": 37.173996, "lng": -94.34365,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 5609, course 27605, aff 23258 -- verified live 2026-07-09, 44/67 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 5609, "courses": [{ "id": 27605, "holes": [18] }], "affiliationTypeId": 23258 },
+    "booking_url": "https://www.chronogolf.com/club/carthage-golf-course"
+  }
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "id": "wy-airport-golf-course",
+    "name": "Airport Golf Course",
+    "address": null, "town": "Cheyenne", "state": "WY", "zip": null,
+    "lat": 41.162115, "lng": -104.831024,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Via a Cheyenne-centered chronogolf onlineBookingEnabled=true sweep (round 74, aimed at WV -- WV came back fully covered, this WY hit surfaced instead). chronogolf club 15458, course 17756 ('Airport'), aff 62654 -- verified live 2026-07-10, clean unrestricted slots. Sweep also found 3 dead leads: Greeley Country Club (CO) -- tested rate literally named 'DO NOT USE' (6th occurrence this session); Bella Rosa Golf Course (Frederick CO) -- empty across its entire 7-day 'Public' window; Legend Buttes Golf Course (Crawford NE) -- empty across its entire 14-day 'Walk On' window. See [[yogolf-dead-listings]] round 74.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 15458, "courses": [{ "id": 17756, "holes": [18] }], "affiliationTypeId": 62654 },
+    "booking_url": "https://www.chronogolf.com/club/airport-golf-course-wyoming"
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "id": "ut-black-desert-resort",
+    "name": "Black Desert Resort",
+    "address": null, "town": "Ivins", "state": "UT", "zip": null,
+    "lat": 37.162546, "lng": -113.6471038,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Second UT batch, via the Las Vegas-centered chronogolf onlineBookingEnabled=true sweep (round 37), deduped against the 16 UT courses already shipped round 31. chronogolf club 19226, course 23960, aff 124509 -- verified live 2026-07-09, 26/35 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19226, "courses": [{ "id": 23960, "holes": [18] }], "affiliationTypeId": 124509 },
+    "booking_url": "https://www.chronogolf.com/club/black-desert-resort"
+  },
+  {
+    "id": "ut-the-ledges-golf-club",
+    "name": "The Ledges Golf Club",
+    "address": null, "town": "St. George", "state": "UT", "zip": null,
+    "lat": 37.198025, "lng": -113.6188553,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 14257, course 16351 ('The Ledges'), aff 57850 -- verified live 2026-07-09, 57/66 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 14257, "courses": [{ "id": 16351, "holes": [18] }], "affiliationTypeId": 57850 },
+    "booking_url": "https://www.chronogolf.com/club/the-ledges-golf-club"
+  },
+  {
+    "id": "ut-sand-hollow-resort",
+    "name": "The Golf Course at Sand Hollow Resort",
+    "address": null, "town": "Hurricane", "state": "UT", "zip": null,
+    "lat": 37.11474010400141, "lng": -113.4144527020093,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 14225, course 16313 ('Championship'), aff 57722 -- verified live 2026-07-09, 58/69 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 14225, "courses": [{ "id": 16313, "holes": [18] }], "affiliationTypeId": 57722 },
+    "booking_url": "https://www.chronogolf.com/club/sand-hollow-resort"
+  }
+]

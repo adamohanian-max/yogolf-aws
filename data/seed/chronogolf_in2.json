@@ -1,0 +1,93 @@
+[
+  {
+    "id": "in-prairie-view-golf-club",
+    "name": "Prairie View Golf Club",
+    "address": null, "town": "Carmel", "state": "IN", "zip": null,
+    "lat": 39.978268, "lng": -86.047687,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Second IN batch (IN was thin at 7 relative to its population), via a fresh chronogolf onlineBookingEnabled=true sweep centered on Indianapolis (round 45), deduped against the 7 IN courses already shipped round 22. chronogolf club 6441, course 7436, aff 26586 -- verified live 2026-07-09, 61/72 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 6441, "courses": [{ "id": 7436, "holes": [18] }], "affiliationTypeId": 26586 },
+    "booking_url": "https://www.chronogolf.com/club/prairie-view-golf-club-indiana"
+  },
+  {
+    "id": "in-gray-eagle-golf-course",
+    "name": "Gray Eagle Golf Course",
+    "address": null, "town": "Fishers", "state": "IN", "zip": null,
+    "lat": 39.97135522788579, "lng": -85.93993791534422,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 6294, course 7272 ('Gray Eagle Golf Club'), aff 142746 -- verified live 2026-07-09, 42/51 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 6294, "courses": [{ "id": 7272, "holes": [18] }], "affiliationTypeId": 142746 },
+    "booking_url": "https://www.chronogolf.com/club/gray-eagle-golf-club-academy"
+  },
+  {
+    "id": "in-timbergate-golf-club",
+    "name": "Timbergate Golf Club",
+    "address": null, "town": "Edinburgh", "state": "IN", "zip": null,
+    "lat": 39.3612994, "lng": -85.9466149,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 6525, course 7528, aff 26922 -- verified live 2026-07-09, 4/37 clean under a 'Public Play' rate; confirmed genuine via normal 14-day window.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 6525, "courses": [{ "id": 7528, "holes": [18] }], "affiliationTypeId": 26922 },
+    "booking_url": "https://www.chronogolf.com/club/timbergate-golf-club"
+  },
+  {
+    "id": "in-rolling-meadows-golf-club",
+    "name": "Rolling Meadows Golf Club",
+    "address": null, "town": "Gosport", "state": "IN", "zip": null,
+    "lat": 39.348543, "lng": -86.66147,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 6463, course 7461, aff 75350 -- verified live 2026-07-09, 44/53 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 6463, "courses": [{ "id": 7461, "holes": [18] }], "affiliationTypeId": 75350 },
+    "booking_url": "https://www.chronogolf.com/club/rolling-meadows-golf-club-indiana"
+  },
+  {
+    "id": "in-crawfordsville-country-club",
+    "name": "Crawfordsville Country Club",
+    "address": null, "town": "Crawfordsville", "state": "IN", "zip": null,
+    "lat": 40.03407888767876, "lng": -86.96816954232767,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 6232, course 7209, aff 135885 -- verified live 2026-07-09, 60/60 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 6232, "courses": [{ "id": 7209, "holes": [18] }], "affiliationTypeId": 135885 },
+    "booking_url": "https://www.chronogolf.com/club/crawfordsville-country-club"
+  },
+  {
+    "id": "in-the-golf-club-at-eagle-pointe",
+    "name": "The Golf Club at Eagle Pointe",
+    "address": null, "town": "Bloomington", "state": "IN", "zip": null,
+    "lat": 39.03319030853373, "lng": -86.51074915114667,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19505, course 27317, aff 136501 -- verified live 2026-07-09, 46/53 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19505, "courses": [{ "id": 27317, "holes": [18] }], "affiliationTypeId": 136501 },
+    "booking_url": "https://www.chronogolf.com/club/the-golf-club-at-eagle-pointe"
+  },
+  {
+    "id": "in-french-lick-resort",
+    "name": "French Lick Resort",
+    "address": null, "town": "French Lick", "state": "IN", "zip": null,
+    "lat": 38.5561018, "lng": -86.6149139,
+    "phone": null, "website": null, "holes_total": 9,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 6284, course 26924 ('The Sand Creek Course'), aff 148004 -- verified live 2026-07-09, 53/81 clean (nb_holes=9).",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 6284, "courses": [{ "id": 26924, "holes": [9] }], "affiliationTypeId": 148004 },
+    "booking_url": "https://www.chronogolf.com/club/french-lick-resort"
+  }
+]

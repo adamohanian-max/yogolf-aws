@@ -1,0 +1,15 @@
+[
+  {
+    "id": "fl-debary-golf-country-club",
+    "name": "DeBary Golf & Country Club",
+    "address": null, "town": "DeBary", "state": "FL", "zip": null,
+    "lat": 28.891035, "lng": -81.306849,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Via a Daytona Beach-centered chronogolf onlineBookingEnabled=true sweep (round 104; Gainesville/Ocala/St Augustine checked same round, all confirmed already covered or empty). Club's own courses array has 7 entries, mostly tennis/racket courts (DCC Racket Court #1-4, DCC Tennis Court #5/6) -- the real 18-hole golf course is 'DeBary', course_id 4386, buried further down the list, not the first match. chronogolf club 3833, aff 16154 -- verified live 2026-07-11, clean unrestricted slots.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 3833, "courses": [{ "id": 4386, "holes": [18] }], "affiliationTypeId": 16154 },
+    "booking_url": "https://www.chronogolf.com/club/debary-golf-country-club"
+  }
+]

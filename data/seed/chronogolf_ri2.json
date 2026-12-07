@@ -1,0 +1,15 @@
+[
+  {
+    "id": "ri-winnapaug-country-club",
+    "name": "Winnapaug Country Club",
+    "address": null, "town": "Westerly", "state": "RI", "zip": null,
+    "lat": 41.3775996, "lng": -71.8272911,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Surfaced via a Utica NY-centered chronogolf sweep (round 109), despite being an RI course -- RI had been stuck at 2 courses since round 68's Providence sweep found nothing new. WRONG-COORDINATES BUG (again): chronogolf's location field placed it in central NY near Utica while city/province correctly said 'Westerly, Rhode Island' -- geocoded via Nominatim instead. Club bundles 2 course entries: 'Winnapaug' (18 holes, course_id 23265, the real course -- used here) and '9 Holes - MORNINGS ONLY' (course_id 23339, confirmed empty across an 11-day sample of its full 30-day window -- likely a legacy/inactive short-course listing). chronogolf club 19007, aff 114720 -- verified live 2026-07-11 on course 23265.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19007, "courses": [{ "id": 23265, "holes": [18] }], "affiliationTypeId": 114720 },
+    "booking_url": "https://www.chronogolf.com/club/winnapaug-country-club"
+  }
+]

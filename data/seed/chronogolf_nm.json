@@ -1,0 +1,41 @@
+[
+  {
+    "id": "nm-university-of-new-mexico-golf-courses",
+    "name": "University of New Mexico Golf Courses",
+    "address": null, "town": "Albuquerque", "state": "NM", "zip": null,
+    "lat": 35.0316, "lng": -106.6310073,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "First NM batch, via a fresh chronogolf onlineBookingEnabled=true sweep centered on Albuquerque (round 38) -- a small sweep, only 3 real NM hits, confirming NM has genuinely thin chronogolf presence (matching the earlier round-37 hunch that Vegas's radius wasn't reaching it). chronogolf club 17203, course 19694 ('Championship Course'), aff 75540 -- verified live 2026-07-09, 56/58 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 17203, "courses": [{ "id": 19694, "holes": [18] }], "affiliationTypeId": 75540 },
+    "booking_url": "https://www.chronogolf.com/club/university-of-new-mexico-golf-courses"
+  },
+  {
+    "id": "nm-taos-country-club",
+    "name": "Taos Country Club",
+    "address": null, "town": "Ranchos de Taos", "state": "NM", "zip": null,
+    "lat": 35.359007, "lng": -105.653403,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 10167, course 11672, aff 41490 -- verified live 2026-07-09, 53/64 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 10167, "courses": [{ "id": 11672, "holes": [18] }], "affiliationTypeId": 41490 },
+    "booking_url": "https://www.chronogolf.com/club/taos-country-club"
+  },
+  {
+    "id": "nm-rainmakers-resort-and-club",
+    "name": "Rainmakers Resort and Club",
+    "address": null, "town": "Alto", "state": "NM", "zip": null,
+    "lat": 33.4251418, "lng": -105.6764461,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 10168, course 11673 ('Rainmakers'), aff 41494 -- verified live 2026-07-09, 40/45 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 10168, "courses": [{ "id": 11673, "holes": [18] }], "affiliationTypeId": 41494 },
+    "booking_url": "https://www.chronogolf.com/club/the-golf-club-at-rainmakers"
+  }
+]

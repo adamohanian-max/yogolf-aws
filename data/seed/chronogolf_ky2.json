@@ -1,0 +1,28 @@
+[
+  {
+    "id": "ky-glenoaks-country-club",
+    "name": "GlenOaks Country Club",
+    "address": null, "town": "Prospect", "state": "KY", "zip": null,
+    "lat": 38.332118, "lng": -85.554224,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Second KY batch (only 1 KY course all session before this), via the Indianapolis-centered chronogolf onlineBookingEnabled=true sweep (round 45). chronogolf club 6878, course 7899 ('GlenOaks'), aff 28334 -- verified live 2026-07-09, 58/69 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 6878, "courses": [{ "id": 7899, "holes": [18] }], "affiliationTypeId": 28334 },
+    "booking_url": "https://www.chronogolf.com/club/glen-oaks-country-club-kentucky"
+  },
+  {
+    "id": "ky-pendleton-hills",
+    "name": "Pendleton Hills",
+    "address": null, "town": "Butler", "state": "KY", "zip": null,
+    "lat": 38.7578, "lng": -84.3574,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 18135, course 21131, aff 84587 -- verified live 2026-07-09, 70/70 clean.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 18135, "courses": [{ "id": 21131, "holes": [18] }], "affiliationTypeId": 84587 },
+    "booking_url": "https://www.chronogolf.com/club/pendleton-hills"
+  }
+]

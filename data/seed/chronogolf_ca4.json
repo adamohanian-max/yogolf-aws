@@ -1,0 +1,28 @@
+[
+  {
+    "id": "ca-beau-pre-golf-club",
+    "name": "Beau Pre Golf Club",
+    "address": null, "town": "McKinleyville", "state": "CA", "zip": null,
+    "lat": 40.963431, "lng": -124.097071,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "Via a Eureka-centered chronogolf onlineBookingEnabled=true sweep (round 105, far NW coastal CA -- Fresno/Bakersfield/Redding checked same round, all confirmed already covered or empty). chronogolf club 2502, course 2884 ('Beau Pre'), aff 10830 -- verified live 2026-07-11, clean unrestricted slots.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 2502, "courses": [{ "id": 2884, "holes": [18] }], "affiliationTypeId": 10830 },
+    "booking_url": "https://www.chronogolf.com/club/beau-pre-golf-club"
+  },
+  {
+    "id": "ca-sea-ranch-golf-links",
+    "name": "The Sea Ranch Golf Links",
+    "address": null, "town": "Sea Ranch", "state": "CA", "zip": null,
+    "lat": 38.7128520, "lng": -123.4427425,
+    "phone": null, "website": null, "holes_total": 18,
+    "google_rating": null, "google_reviews": null, "golfpass_rating": null, "other_ratings": null,
+    "is_public": 1,
+    "notes": "chronogolf club 19668, course 27787 ('Sea Ranch Golf Links'), aff 144015 -- verified live 2026-07-11, clean unrestricted slots. WRONG-COORDINATES BUG: chronogolf's own location field for this club reads ~200mi north of the real Sea Ranch (near the Oregon border) while city/province fields correctly say 'Sea Ranch, California' -- coords here are geocoded via Nominatim for 'Sea Ranch, California' instead.",
+    "provider": "chronogolf",
+    "provider_config": { "clubId": 19668, "courses": [{ "id": 27787, "holes": [18] }], "affiliationTypeId": 144015 },
+    "booking_url": "https://www.chronogolf.com/club/the-sea-ranch-golf-links"
+  }
+]
