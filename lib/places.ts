@@ -8,47 +8,10 @@
  */
 import { getDb, hasPlaces } from './db';
 
-/** 1 incorporated place, 2 active town/MCD, 3 CDP. Lower wins a name collision. */
-export type PlaceKind = 1 | 2 | 3;
-
-export interface PlaceCandidate {
-  name: string;
-  state: string;
-  lat: number;
-  lng: number;
-  kind: PlaceKind;
-  /** Courses within 25 miles, precomputed at seed time. Drives ranking. */
-  courses: number;
-  /** Zip centroids within 10 miles — a population proxy, the tiebreak. */
-  zips: number;
-  /** "Springfield, MA" — what the input box and the dropdown show. */
-  label: string;
-}
-
-/**
- * Fold a typed place name to its search key.
- *
- * Diacritics are stripped so `Cañon City` is reachable by typing `canon city`
- * (81 gazetteer rows are non-ASCII), and the abbreviations people actually type
- * are expanded — nobody types "Saint Louis". This MUST stay identical across
- * the generator, the loader and the query, or a row becomes unreachable.
- */
-export function normalizePlace(s: string): string {
-  const expand: Record<string, string> = {
-    st: 'saint', 'st.': 'saint', ste: 'sainte', 'ste.': 'sainte',
-    ft: 'fort', 'ft.': 'fort', mt: 'mount', 'mt.': 'mount',
-    n: 'north', s: 'south', e: 'east', w: 'west',
-  };
-  return s
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, ' ')
-    .trim()
-    .split(' ')
-    .map((w) => expand[w] ?? w)
-    .join(' ');
-}
+// Types, normalization and ranking are shared with the AWS Lambda's JSON store.
+import { normalizePlace, toCandidate, type PlaceCandidate } from './places-core';
+export { normalizePlace } from './places-core';
+export type { PlaceCandidate, PlaceKind } from './places-core';
 
 /**
  * Ranked by golf relevance, not by population: a place with courses near it
@@ -58,10 +21,6 @@ export function normalizePlace(s: string): string {
  */
 const ORDER = `ORDER BY (courses > 0) DESC, courses DESC, kind ASC, zips DESC, name ASC`;
 const COLS = `name, state, lat, lng, kind, courses, zips`;
-
-function toCandidate(r: Omit<PlaceCandidate, 'label'>): PlaceCandidate {
-  return { ...r, label: `${r.name}, ${r.state}` };
-}
 
 /** `IN (?,?,…)` fragment plus its params, or null for "no state filter". */
 function stateFilter(states?: string[]): { sql: string; params: string[] } {

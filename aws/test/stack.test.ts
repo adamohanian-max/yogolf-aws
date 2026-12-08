@@ -66,18 +66,19 @@ describe('stack: configuration', () => {
     t.hasResourceProperties('AWS::Logs::LogGroup', { RetentionInDays: 7 });
   });
 
-  it('search Lambda: Node 22, 512 MB, 30 s, mock-only by default', () => {
+  it('API Lambda: Node 22, 1024 MB, 60 s, all real providers by default', () => {
     t.hasResourceProperties('AWS::Lambda::Function', {
       Runtime: 'nodejs22.x',
-      MemorySize: 512,
-      Timeout: 30,
-      Environment: { Variables: Match.objectLike({ LIVE_PROVIDERS: '', MAX_LIVE_LOOKUPS: '20' }) },
+      MemorySize: 1024,
+      Timeout: 60,
+      Environment: { Variables: Match.objectLike({ LIVE_PROVIDERS: '*', MAX_LIVE_LOOKUPS: '420' }) },
     });
   });
 
-  it('function URL is public but CORS is limited to the site, GET only', () => {
+  it('function URL streams, is public, but CORS is limited to the site, GET only', () => {
     t.hasResourceProperties('AWS::Lambda::Url', {
       AuthType: 'NONE',
+      InvokeMode: 'RESPONSE_STREAM',
       Cors: { AllowMethods: ['GET'], AllowOrigins: [{ 'Fn::GetAtt': [Match.stringLikeRegexp('SiteBucket'), 'WebsiteURL'] }] },
     });
   });

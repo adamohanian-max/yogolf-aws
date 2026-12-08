@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { CourseResult, Ride, TeeTimeSlot } from '@/lib/types';
 import { effectivePrice, representativePrice } from '@/lib/types';
+import { apiFetch } from '@/lib/api-base';
 
 // 'best' (score sort) is dormant pending the scoring rework — see lib/score.ts.
 type Sort = 'nearest' | 'drive' | 'price_asc' | 'price_desc';
@@ -115,7 +116,7 @@ export default function Home() {
         setSuggests([]);
         return;
       }
-      fetch(`/api/places?q=${encodeURIComponent(term)}`)
+      apiFetch(`/api/places?q=${encodeURIComponent(term)}`)
         .then((r) => (r.ok ? r.json() : null))
         .then((d) => {
           if (!live || !d?.places) return;
@@ -151,7 +152,7 @@ export default function Home() {
         setCatalog([]);
         return;
       }
-      fetch(`/api/courses?q=${encodeURIComponent(term)}`)
+      apiFetch(`/api/courses?q=${encodeURIComponent(term)}`)
         .then((r) => (r.ok ? r.json() : null))
         .then((d) => live && d?.courses && setCatalog(d.courses))
         .catch(() => {});
@@ -201,7 +202,7 @@ export default function Home() {
       } else {
         let data: { resolved?: { lat: number; lng: number; label: string }; candidates?: PlaceSuggestion[]; error?: string };
         try {
-          const r = await fetch(`/api/geocode?q=${encodeURIComponent(term)}`);
+          const r = await apiFetch(`/api/geocode?q=${encodeURIComponent(term)}`);
           data = await r.json();
           if (!r.ok) {
             setError(data.error ?? "We couldn't find that place.");
@@ -257,7 +258,7 @@ export default function Home() {
     if (maxPrice) params.set('maxPrice', maxPrice);
 
     try {
-      const res = await fetch(`/api/search?${params}`, { signal: controller.signal });
+      const res = await apiFetch(`/api/search?${params}`, { signal: controller.signal });
       if (!res.ok || !res.body) {
         setError('Search failed. Try again.');
         setPhase('idle');
@@ -727,6 +728,26 @@ function FlagMark() {
   );
 }
 
+/**
+ * Freshness of the tee times shown, when the API reports it (the AWS build's
+ * DynamoDB cache). Without it — Vercel / next dev — the dot just says Live.
+ */
+function ago(seconds: number): string {
+  if (seconds < 60) return `${seconds}s ago`;
+  if (seconds < 3600) return `${Math.round(seconds / 60)} min ago`;
+  return `${(seconds / 3600).toFixed(1)} h ago`;
+}
+function freshnessLabel(r: CourseResult): string {
+  if (r.freshness === 'cached' && r.checkedAgeSeconds != null) return `Cached · ${ago(r.checkedAgeSeconds)}`;
+  if (r.freshness === 'stale' && r.checkedAgeSeconds != null) return `Stale · ${ago(r.checkedAgeSeconds)}`;
+  return 'Live';
+}
+function freshnessTitle(r: CourseResult): string {
+  if (r.freshness === 'cached') return 'Served from the tee-time cache (checked under 2 minutes ago)';
+  if (r.freshness === 'stale') return 'Provider did not answer in time; showing the last times we got';
+  return 'Live availability';
+}
+
 function CourseCard({ r, showDates, ride }: { r: CourseResult; showDates: boolean; ride: Ride }) {
   const [expanded, setExpanded] = useState(false);
   const byDate = useMemo(() => {
@@ -787,7 +808,9 @@ function CourseCard({ r, showDates, ride }: { r: CourseResult; showDates: boolea
             </a>
           </div>
           <div className="card-meta">
-            <span className="livedot" title="Live availability">Live</span>
+            <span className={`livedot ${r.freshness ?? ''}`} title={freshnessTitle(r)}>
+              {freshnessLabel(r)}
+            </span>
             <span>
               {r.course.town}
               {r.distanceMiles >= 0 ? ` · ${r.distanceMiles} mi` : ''}
@@ -867,7 +890,7 @@ function CatalogCard({
 
   useEffect(() => {
     let live = true;
-    fetch(`/api/course?id=${encodeURIComponent(course.id)}&${params}`)
+    apiFetch(`/api/course?id=${encodeURIComponent(course.id)}&${params}`)
       .then((r) => (r.ok ? r.json() : Promise.reject()))
       .then((d) => {
         if (!live) return;

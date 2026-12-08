@@ -72,57 +72,40 @@ export const PROVIDER_TIMEOUT_MS = 6_000;
 export const CACHE_TTL_SECONDS = 6 * 60 * 60;
 const TIMEOUT_MESSAGE = 'adapter timeout'; // thrown by lib/search-core withTimeout
 
-export async function resolveLookups(lookups: Lookup[], policy: CachePolicy): Promise<LookupOutcome[]> {
-  const now = policy.now ?? Date.now;
-  const freshMs = policy.freshMs ?? FRESH_MS;
-  const timeoutMs = policy.timeoutMs ?? PROVIDER_TIMEOUT_MS;
-  const ttlSeconds = policy.ttlSeconds ?? CACHE_TTL_SECONDS;
-  const emit = policy.onEvent ?? (() => {});
+interface Resolved {
+  now: () => number;
+  freshMs: number;
+  timeoutMs: number;
+  ttlSeconds: number;
+  emit: (e: LookupEvent) => void;
+}
 
-  // One batched read for every key in the search (BatchGetItem, 100 per call).
-  const stored = await policy.store.getMany([...new Set(lookups.map((l) => l.key))]);
+function settings(policy: CachePolicy): Resolved {
+  return {
+    now: policy.now ?? Date.now,
+    freshMs: policy.freshMs ?? FRESH_MS,
+    timeoutMs: policy.timeoutMs ?? PROVIDER_TIMEOUT_MS,
+    ttlSeconds: policy.ttlSeconds ?? CACHE_TTL_SECONDS,
+    emit: policy.onEvent ?? (() => {}),
+  };
+}
+
+/** One batched read (BatchGetItem, 100 keys per call) for every key a search needs. */
+export function prefetch(store: CacheStore, keys: string[]): Promise<Map<string, CacheItem>> {
+  return store.getMany([...new Set(keys)]);
+}
+
+/**
+ * Apply the cache policy to one lookup, given the stored copy (if any) from
+ * prefetch(). Searches call this per course so results can stream as soon as
+ * each course is ready.
+ */
+export async function resolveLookup(l: Lookup, copy: CacheItem | undefined, policy: CachePolicy): Promise<LookupOutcome> {
+  const { now, freshMs, timeoutMs, ttlSeconds, emit } = settings(policy);
   const age = (item: CacheItem) => Math.max(0, Math.round((now() - item.fetchedAt) / 1000));
 
-  return Promise.all(
-    lookups.map(async (l): Promise<LookupOutcome> => {
-      const copy = stored.get(l.key);
-
-      // 1. Fresh hit: no provider call at all.
-      if (copy && !l.forceRefresh && now() - copy.fetchedAt < freshMs) {
-        emit({ provider: l.provider, freshness: 'cached', called: false, latencyMs: null, timedOut: false });
-        return { key: l.key, freshness: 'cached', payload: copy.payload, ageSeconds: age(copy) };
-      }
-
-      // 2. Budget exhausted: behave like a failed call (old copy or nothing).
-      if (l.spendsBudget && policy.budget) {
-        if (policy.budget.remaining <= 0) {
-          return fallback(l, copy, 'live lookup budget exhausted', null, false);
-        }
-        policy.budget.remaining--;
-      }
-
-      // 3. Ask the provider, bounded by the timeout.
-      const started = now();
-      try {
-        const payload = await withTimeout(l.call(), timeoutMs);
-        const fetchedAt = now();
-        try {
-          await policy.store.put(l.key, { payload, fetchedAt }, Math.floor(fetchedAt / 1000) + ttlSeconds);
-        } catch (err) {
-          // A failed cache write must not fail the search; the user still gets live data.
-          policy.onWriteError?.(l.key, err);
-        }
-        emit({ provider: l.provider, freshness: 'live', called: true, latencyMs: fetchedAt - started, timedOut: false });
-        return { key: l.key, freshness: 'live', payload, ageSeconds: 0 };
-      } catch (err) {
-        const timedOut = err instanceof Error && err.message === TIMEOUT_MESSAGE;
-        return fallback(l, copy, String(err instanceof Error ? err.message : err), now() - started, timedOut);
-      }
-    })
-  );
-
   // 4. Stale-if-error: serve the stored copy with its age, or report unavailable.
-  function fallback(l: Lookup, copy: CacheItem | undefined, error: string, latencyMs: number | null, timedOut: boolean): LookupOutcome {
+  const fallback = (error: string, latencyMs: number | null, timedOut: boolean): LookupOutcome => {
     const called = latencyMs !== null;
     if (copy) {
       emit({ provider: l.provider, freshness: 'stale', called, latencyMs, timedOut });
@@ -130,7 +113,43 @@ export async function resolveLookups(lookups: Lookup[], policy: CachePolicy): Pr
     }
     emit({ provider: l.provider, freshness: 'unavailable', called, latencyMs, timedOut });
     return { key: l.key, freshness: 'unavailable', payload: null, ageSeconds: null, error };
+  };
+
+  // 1. Fresh hit: no provider call at all.
+  if (copy && !l.forceRefresh && now() - copy.fetchedAt < freshMs) {
+    emit({ provider: l.provider, freshness: 'cached', called: false, latencyMs: null, timedOut: false });
+    return { key: l.key, freshness: 'cached', payload: copy.payload, ageSeconds: age(copy) };
   }
+
+  // 2. Budget exhausted: behave like a failed call (old copy or nothing).
+  if (l.spendsBudget && policy.budget) {
+    if (policy.budget.remaining <= 0) return fallback('live lookup budget exhausted', null, false);
+    policy.budget.remaining--;
+  }
+
+  // 3. Ask the provider, bounded by the timeout.
+  const started = now();
+  try {
+    const payload = await withTimeout(l.call(), timeoutMs);
+    const fetchedAt = now();
+    try {
+      await policy.store.put(l.key, { payload, fetchedAt }, Math.floor(fetchedAt / 1000) + ttlSeconds);
+    } catch (err) {
+      // A failed cache write must not fail the search; the user still gets live data.
+      policy.onWriteError?.(l.key, err);
+    }
+    emit({ provider: l.provider, freshness: 'live', called: true, latencyMs: fetchedAt - started, timedOut: false });
+    return { key: l.key, freshness: 'live', payload, ageSeconds: 0 };
+  } catch (err) {
+    const timedOut = err instanceof Error && err.message === TIMEOUT_MESSAGE;
+    return fallback(String(err instanceof Error ? err.message : err), now() - started, timedOut);
+  }
+}
+
+/** Resolve many lookups: one batched read, then the policy per lookup. */
+export async function resolveLookups(lookups: Lookup[], policy: CachePolicy): Promise<LookupOutcome[]> {
+  const stored = await prefetch(policy.store, lookups.map((l) => l.key));
+  return Promise.all(lookups.map((l) => resolveLookup(l, stored.get(l.key), policy)));
 }
 
 /** In-process store for local runs and tests (no AWS needed). */

@@ -7,7 +7,32 @@
  * synchronous and reads only the bundled zip table and the places table, so the
  * ranking rules can be iterated here directly. Requires `npm run seed` first.
  */
-import { resolveLocation, suggestLocations } from '../lib/geo';
+import fs from 'fs';
+import path from 'path';
+import * as sqliteGeo from '../lib/geo';
+import { makeGeo } from '../lib/geo-core';
+import { makeJsonPlaceStore, type PlaceRow } from '../lib/places-core';
+
+// --json: run the same fixtures against the AWS Lambda's bundled data
+// (aws/lambda/data/places.json + zips.json) instead of SQLite + zips.csv.
+const useJson = process.argv.includes('--json');
+const { resolveLocation, suggestLocations } = useJson ? jsonGeo() : sqliteGeo;
+console.log(`resolver: ${useJson ? 'JSON (AWS Lambda data)' : 'SQLite (Next.js app)'}`);
+
+function jsonGeo() {
+  const dir = path.join(__dirname, '..', 'aws', 'lambda', 'data');
+  const rows = JSON.parse(fs.readFileSync(path.join(dir, 'places.json'), 'utf8')) as PlaceRow[];
+  const zips = JSON.parse(fs.readFileSync(path.join(dir, 'zips.json'), 'utf8')) as Record<string, [number, number]>;
+  const store = makeJsonPlaceStore(rows);
+  return makeGeo({
+    zipToLatLng: (zip) => {
+      const z = zips[zip.trim().slice(0, 5)];
+      return z ? { lat: z[0], lng: z[1] } : null;
+    },
+    lookupPlaces: store.lookupPlaces,
+    prefixPlaces: store.prefixPlaces,
+  });
+}
 import { haversineMiles } from '../lib/distance';
 
 type Expect =

@@ -24,6 +24,9 @@ jobs:
     defaults:
       run:
         working-directory: aws
+    env:
+      # Synth/tests use a placeholder page; `cdk deploy` builds the real site.
+      YOGOLF_SKIP_SITE_BUILD: '1'
     steps:
       - uses: actions/checkout@v4
 

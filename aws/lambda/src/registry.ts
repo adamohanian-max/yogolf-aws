@@ -36,8 +36,13 @@ export const REAL_ADAPTERS: Record<string, Adapter> = {
   easyteegolf: easyteegolfAdapter,
 };
 
-/** LIVE_PROVIDERS="chronogolf,foreup" -> Set {chronogolf, foreup}. Empty/unset = mock only. */
+/**
+ * LIVE_PROVIDERS allowlist: unset or "*" = every real adapter (the default:
+ * this is the working site); "chronogolf,foreup" = just those; "none" = mock only.
+ */
 export function parseLiveProviders(raw: string | undefined): Set<string> {
+  const v = (raw ?? '*').trim().toLowerCase();
+  if (v === '*' || v === 'all') return new Set(Object.keys(REAL_ADAPTERS));
   return new Set(
     (raw ?? '')
       .split(',')
@@ -52,11 +57,13 @@ export interface AdapterChoice {
 }
 
 /**
- * A provider uses its real adapter only if it is on the LIVE_PROVIDERS
- * allowlist; everything else (including unknown providers) gets the mock.
+ * A provider uses its real adapter if it is on the LIVE_PROVIDERS allowlist;
+ * everything else (including unknown providers) gets the mock. The demo
+ * control `mockMode=slow|fail` sends the request to the failing/slow mock
+ * instead, simulating a provider outage over real cached data.
  */
 export function adapterFor(provider: string, live: Set<string>, mockMode: MockMode): AdapterChoice {
   const real = REAL_ADAPTERS[provider];
-  if (real && live.has(provider)) return { adapter: real, source: 'live' };
+  if (real && live.has(provider) && mockMode === 'ok') return { adapter: real, source: 'live' };
   return { adapter: makeMockAdapter(mockMode), source: 'mock' };
 }

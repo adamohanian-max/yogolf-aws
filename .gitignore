@@ -11,3 +11,5 @@ data/seed/test_smoke.json
 data/credentials.json
 data/.ratings_cache.json
 .vercel
+/out/
+.api-parked-for-static-build/

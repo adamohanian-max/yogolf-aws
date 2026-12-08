@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
-# Smoke test the deployed stack: call ApiUrl twice and check the response.
-#   ./scripts/smoke.sh            # reads ApiUrl from the YoGolfAws stack outputs
-#   ./scripts/smoke.sh <api-url>  # or pass it explicitly
+# Smoke test the deployed stack: the website and every API route.
+#   ./scripts/smoke.sh            # reads SiteUrl / ApiUrl from the YoGolfAws stack outputs
+#   ./scripts/smoke.sh <api-url>  # or pass the API URL explicitly
 # Needs: aws CLI (for the lookup), curl, jq. Uses region us-east-2 explicitly,
 # regardless of your CLI default region.
 set -euo pipefail
@@ -19,39 +19,64 @@ output() {
 }
 
 API="${1:-$(output ApiUrl)}"
+API="${API%/}"
 [ -n "$API" ] && [ "$API" != "None" ] || { echo "FAIL: no ApiUrl (is $STACK deployed in $REGION?)"; exit 1; }
+SITE="$(output SiteUrl 2>/dev/null || true)"
 DATE="$(date -v+1d +%F 2>/dev/null || date -d tomorrow +%F)"
 QUERY="lat=42.36&lng=-71.06&radius=10&players=2&dateFrom=$DATE"
 pass=0; fail=0
 check() { if eval "$2"; then echo "  ok   $1"; pass=$((pass+1)); else echo "  FAIL $1"; fail=$((fail+1)); fi; }
 
 echo "Profile: $AWS_PROFILE  Account: $ACCOUNT  Region: $REGION"
-echo "API: $API"
-echo "1) search (Boston, 10 mi, $DATE)"
-BODY1="$(curl -sS --max-time 35 -w '\n%{http_code}' "${API}?${QUERY}")"
-CODE1="$(tail -n1 <<<"$BODY1")"; JSON1="$(sed '$d' <<<"$BODY1")"
-check "HTTP 200"                       '[ "$CODE1" = 200 ]'
-check "valid JSON with results array"  'jq -e ".results | type == \"array\"" >/dev/null <<<"$JSON1"'
-check "found courses"                  'jq -e ".total > 0" >/dev/null <<<"$JSON1"'
-check "every resolved course has a freshness flag" \
-  'jq -e "[.results[] | select(.source != \"none\") | .freshness] | all(. == \"live\" or . == \"cached\" or . == \"stale\" or . == \"unavailable\")" >/dev/null <<<"$JSON1"'
-echo "     $(jq -c '{total, lookups, elapsedMs}' <<<"$JSON1")"
+echo "Site: $SITE"
+echo "API:  $API"
 
-echo "2) same search again (should be served from the DynamoDB cache)"
-JSON2="$(curl -sS --max-time 35 "${API}?${QUERY}")"
-check "repeat search is cache hits" 'jq -e ".lookups.cached > 0 and .lookups.live == 0" >/dev/null <<<"$JSON2"'
-echo "     $(jq -c '{lookups, elapsedMs}' <<<"$JSON2")"
-
-echo "3) bad input is rejected"
-CODE3="$(curl -sS -o /dev/null -w '%{http_code}' "${API}?lng=1")"
-check "missing lat -> HTTP 400" '[ "$CODE3" = 400 ]'
-
-echo "4) CORS only allows the site origin"
-SITE="$(output SiteUrl 2>/dev/null || true)"
 if [ -n "$SITE" ] && [ "$SITE" != "None" ]; then
-  ACAO="$(curl -sS -D - -o /dev/null -H "Origin: $SITE" "${API}?${QUERY}" | tr -d '\r' | awk -F': ' 'tolower($1)=="access-control-allow-origin"{print $2}')"
-  check "site origin allowed"   '[ "$ACAO" = "$SITE" ]'
-  EVIL="$(curl -sS -D - -o /dev/null -H "Origin: https://evil.example" "${API}?${QUERY}" | tr -d '\r' | awk -F': ' 'tolower($1)=="access-control-allow-origin"{print $2}')"
+  echo "0) website"
+  HTML="$(curl -sS --max-time 15 "$SITE/")"
+  check "home page is the YoGolf app"       'grep -q "id=\"location\"" <<<"$HTML"'
+  CFG="$(curl -sS --max-time 15 "$SITE/config.json")"
+  check "config.json points at this API"     '[ "$(jq -r .apiUrl <<<"$CFG" | sed "s:/*$::")" = "$API" ]'
+  check "about page exists"                  '[ "$(curl -s -o /dev/null -w "%{http_code}" "$SITE/about/")" = 200 ]'
+fi
+
+echo "1) search (Boston, 10 mi, $DATE): NDJSON stream with real providers"
+T0=$(date +%s)
+S1="$(curl -sS --max-time 70 "$API/api/search?$QUERY")"
+T1=$(( $(date +%s) - T0 ))
+check "first line is meta"                 '[ "$(head -n1 <<<"$S1" | jq -r .type)" = meta ]'
+check "last line is done"                  '[ "$(tail -n1 <<<"$S1" | jq -r .type)" = done ]'
+check "one line per course"                '[ "$(grep -c "\"type\":\"course\"" <<<"$S1")" = "$(head -n1 <<<"$S1" | jq .total)" ]'
+LIVE1="$(grep '"type":"course"' <<<"$S1" | jq -s '[.[].result | select(.slots|length>0)] | length')"
+check "some courses have tee times"        '[ "$LIVE1" -gt 0 ]'
+echo "     $(head -n1 <<<"$S1" | jq -c '{total}') courses, $LIVE1 with tee times, ${T1}s"
+
+echo "2) same search again (DynamoDB cache)"
+T0=$(date +%s)
+S2="$(curl -sS --max-time 70 "$API/api/search?$QUERY")"
+T2=$(( $(date +%s) - T0 ))
+check "tee-time courses served from cache" \
+  '[ "$(grep "\"type\":\"course\"" <<<"$S2" | jq -s "[.[].result | select(.slots|length>0) | .freshness] | all(. == \"cached\")")" = true ]'
+echo "     ${T2}s"
+
+echo "3) provider outage demo (?mockMode=fail)"
+S3="$(curl -sS --max-time 70 "$API/api/search?$QUERY&mockMode=fail")"
+check "cached results served as stale" \
+  '[ "$(grep "\"type\":\"course\"" <<<"$S3" | jq -s "[.[].result | select(.slots|length>0) | .freshness] | (length > 0 and all(. == \"stale\"))")" = true ]'
+
+echo "4) other routes"
+check "geocode town"   '[ "$(curl -sS "$API/api/geocode?q=Natick,%20MA" | jq -r .resolved.label)" = "Natick, MA" ]'
+check "geocode zip"    '[ "$(curl -sS "$API/api/geocode?zip=02134" | jq "has(\"lat\")")" = true ]'
+check "places typeahead" '[ "$(curl -sS "$API/api/places?q=bost" | jq -r ".places[0].label")" = "Boston, MA" ]'
+check "course search"  '[ "$(curl -sS "$API/api/courses?q=franklin%20park" | jq ".courses | length")" -gt 0 ]'
+check "bad input -> 400" '[ "$(curl -sS -o /dev/null -w "%{http_code}" "$API/api/search?lng=1")" = 400 ]'
+check "unknown path -> 404" '[ "$(curl -sS -o /dev/null -w "%{http_code}" "$API/api/nope")" = 404 ]'
+
+if [ -n "$SITE" ] && [ "$SITE" != "None" ]; then
+  echo "5) CORS only allows the site origin"
+  ACAO="$(curl -sS -D - -o /dev/null -H "Origin: $SITE" "$API/api/places?q=bo" | tr -d '\r' | awk -F': ' 'tolower($1)=="access-control-allow-origin"{print $2}')"
+  check "site origin allowed"      '[ "$ACAO" = "$SITE" ]'
+  EVIL="$(curl -sS -D - -o /dev/null -H "Origin: https://evil.example" "$API/api/places?q=bo" | tr -d '\r' | awk -F': ' 'tolower($1)=="access-control-allow-origin"{print $2}')"
   check "other origin not allowed" '[ -z "$EVIL" ]'
 fi
 

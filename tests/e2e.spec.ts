@@ -1,6 +1,9 @@
 import { test, expect } from '@playwright/test';
 
 const DATE = nextSaturday();
+// API origin for the direct-request test: same origin by default; the AWS build
+// serves the API from a Lambda function URL (API_URL) on another origin.
+const api = (path: string) => (process.env.API_URL ?? '').replace(/\/$/, '') + path;
 
 function nextSaturday(): string {
   const d = new Date();
@@ -64,19 +67,19 @@ test('an ambiguous town name asks instead of guessing', async ({ page }) => {
 });
 
 test('geocode API: zip contract is unchanged, and free text resolves', async ({ request }) => {
-  const zip = await request.get('/api/geocode?zip=02134');
+  const zip = await request.get(api('/api/geocode?zip=02134'));
   expect(zip.ok()).toBeTruthy();
   expect(await zip.json()).toEqual({ lat: 42.3535, lng: -71.1329 });
 
-  const town = await request.get('/api/geocode?q=' + encodeURIComponent('Natick, MA'));
+  const town = await request.get(api('/api/geocode?q=' + encodeURIComponent('Natick, MA')));
   const resolved = (await town.json()).resolved;
   expect(resolved.label).toBe('Natick, MA');
   expect(Math.abs(resolved.lat - 42.2848)).toBeLessThan(0.1);
 
-  const many = await request.get('/api/geocode?q=Springfield');
+  const many = await request.get(api('/api/geocode?q=Springfield'));
   expect((await many.json()).candidates.length).toBeGreaterThan(1);
 
-  const none = await request.get('/api/geocode?q=zzzzqqqq');
+  const none = await request.get(api('/api/geocode?q=zzzzqqqq'));
   expect(none.status()).toBe(404);
 });
 

@@ -2,10 +2,22 @@ import { describe, expect, it } from 'vitest';
 import { REAL_ADAPTERS, adapterFor, parseLiveProviders } from '../lambda/src/registry';
 
 describe('LIVE_PROVIDERS allowlist', () => {
-  it('defaults to mock only', () => {
-    expect(parseLiveProviders(undefined).size).toBe(0);
+  it('defaults to every real provider (the working site)', () => {
+    expect([...parseLiveProviders(undefined)].sort()).toEqual(Object.keys(REAL_ADAPTERS).sort());
+    expect(parseLiveProviders('*').size).toBe(Object.keys(REAL_ADAPTERS).length);
+    expect(adapterFor('chronogolf', parseLiveProviders(undefined), 'ok').source).toBe('live');
+  });
+
+  it('"none" (or empty) means mock only', () => {
+    expect(parseLiveProviders('none').size).toBe(0);
     expect(parseLiveProviders('').size).toBe(0);
-    expect(adapterFor('chronogolf', parseLiveProviders(''), 'ok').source).toBe('mock');
+    expect(adapterFor('chronogolf', parseLiveProviders('none'), 'ok').source).toBe('mock');
+  });
+
+  it('demo outage: mockMode=fail|slow routes even live providers to the mock', () => {
+    const live = parseLiveProviders('*');
+    expect(adapterFor('chronogolf', live, 'fail').source).toBe('mock');
+    expect(adapterFor('chronogolf', live, 'slow').source).toBe('mock');
   });
 
   it('enables only listed, known providers', () => {

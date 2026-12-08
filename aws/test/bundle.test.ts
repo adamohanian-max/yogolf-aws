@@ -7,7 +7,7 @@ import { describe, expect, it } from 'vitest';
  * CI fails if a native module or the credentials reader ever sneaks in.
  */
 describe('Lambda bundle', () => {
-  it('contains no SQLite, no credentials reader and no drive-time code', async () => {
+  it('contains no SQLite and no credentials reader', async () => {
     const out = await build({
       entryPoints: [path.join(__dirname, '..', 'lambda', 'src', 'handler.ts')],
       bundle: true,
@@ -25,9 +25,11 @@ describe('Lambda bundle', () => {
     expect(inputs.some((f) => f.includes('better-sqlite3'))).toBe(false);
     expect(inputs.some((f) => f.endsWith('lib/db.ts'))).toBe(false);
     expect(inputs.some((f) => f.endsWith('lib/credentials.ts'))).toBe(false);
-    expect(inputs.some((f) => f.endsWith('lib/drivetime.ts'))).toBe(false);
+    // Drive times (OSRM) are part of the API now, like on the website.
+    expect(inputs.some((f) => f.endsWith('lib/drivetime.ts'))).toBe(true);
     expect(code).not.toMatch(/credentials/i);
     expect(inputs.some((f) => f.endsWith('lib/adapters/foreup-core.ts'))).toBe(true);
-    expect(out.outputFiles[0].contents.byteLength).toBeLessThan(5 * 1024 * 1024);
+    // Code + catalog + places + zips tables; Lambda allows 50 MB zipped / 250 MB unzipped.
+    expect(out.outputFiles[0].contents.byteLength).toBeLessThan(10 * 1024 * 1024);
   });
 });

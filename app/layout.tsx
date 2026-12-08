@@ -4,6 +4,8 @@ import { Analytics } from "@vercel/analytics/next";
 import Script from "next/script";
 import "./globals.css";
 
+const STATIC_EXPORT = process.env.NEXT_PUBLIC_STATIC_EXPORT === "1";
+
 // Display — course names, wordmark, headings. Printed-form character.
 const bricolage = Bricolage_Grotesque({
   variable: "--font-display",
@@ -59,13 +61,17 @@ export default function RootLayout({
     >
       <body>
         {children}
-        <Analytics />
-        <Script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1832367628724761"
-          crossOrigin="anonymous"
-          strategy="beforeInteractive"
-        />
+        {/* Vercel Analytics and AdSense belong to yogolf.net only; the AWS
+            static build (STATIC_EXPORT=1) is served from an S3 domain. */}
+        {!STATIC_EXPORT && <Analytics />}
+        {!STATIC_EXPORT && (
+          <Script
+            async
+            src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1832367628724761"
+            crossOrigin="anonymous"
+            strategy="beforeInteractive"
+          />
+        )}
       </body>
     </html>
   );

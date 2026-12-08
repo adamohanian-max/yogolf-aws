@@ -10,8 +10,13 @@ import { NodejsFunction, OutputFormat } from 'aws-cdk-lib/aws-lambda-nodejs';
 import * as s3 from 'aws-cdk-lib/aws-s3';
 import * as s3deploy from 'aws-cdk-lib/aws-s3-deployment';
 
+export interface YoGolfStackProps extends StackProps {
+  /** Folder with the built website (Next.js static export). Defaults to a placeholder page. */
+  siteDir?: string;
+}
+
 export class YoGolfStack extends Stack {
-  constructor(scope: Construct, id: string, props?: StackProps) {
+  constructor(scope: Construct, id: string, props: YoGolfStackProps = {}) {
     super(scope, id, props);
 
     // ---- Tee-time cache -------------------------------------------------
@@ -66,17 +71,20 @@ export class YoGolfStack extends Stack {
       handler: 'handler',
       runtime: lambda.Runtime.NODEJS_22_X,
       architecture: lambda.Architecture.ARM_64,
-      memorySize: 512,
-      timeout: Duration.seconds(30),
+      // Real-provider fan-out (60 courses x dates, 6 s timeout per call) plus
+      // the bundled place/zip tables: more memory = more CPU for JSON parsing.
+      memorySize: 1024,
+      timeout: Duration.seconds(60),
       role,
       logGroup,
       environment: {
         TABLE_NAME: table.tableName,
-        // Comma-separated allowlist of providers that make real outbound calls;
-        // empty = mock only. Set at deploy: npx cdk deploy -c liveProviders=chronogolf,foreup
-        LIVE_PROVIDERS: String(this.node.tryGetContext('liveProviders') ?? ''),
-        // Cap on real-provider calls per search (the function URL is public).
-        MAX_LIVE_LOOKUPS: String(this.node.tryGetContext('maxLiveLookups') ?? 20),
+        // Providers that make real outbound calls: "*" = all (the working site);
+        // "none" = mock only; or a list. npx cdk deploy -c liveProviders=chronogolf,foreup
+        LIVE_PROVIDERS: String(this.node.tryGetContext('liveProviders') ?? '*'),
+        // Cap on real-provider calls per search; 420 = 60 courses x 7 dates,
+        // the same fan-out as the website.
+        MAX_LIVE_LOOKUPS: String(this.node.tryGetContext('maxLiveLookups') ?? 420),
       },
       bundling: {
         format: OutputFormat.CJS,
@@ -121,6 +129,8 @@ export class YoGolfStack extends Stack {
     const siteOrigin = site.bucketWebsiteUrl; // http://<bucket>.s3-website-<region>.amazonaws.com
     const fnUrl = fn.addFunctionUrl({
       authType: lambda.FunctionUrlAuthType.NONE,
+      // Stream /api/search as NDJSON, course by course, like the website.
+      invokeMode: lambda.InvokeMode.RESPONSE_STREAM,
       cors: {
         allowedOrigins: [siteOrigin],
         allowedMethods: [lambda.HttpMethod.GET],
@@ -134,7 +144,7 @@ export class YoGolfStack extends Stack {
     const deploySite = new s3deploy.BucketDeployment(this, 'DeploySite', {
       destinationBucket: site,
       sources: [
-        s3deploy.Source.asset(path.join(__dirname, '..', 'site')),
+        s3deploy.Source.asset(props.siteDir ?? path.join(__dirname, '..', 'site-placeholder')),
         s3deploy.Source.jsonData('config.json', { apiUrl: fnUrl.url }),
       ],
       memoryLimit: 256,
@@ -179,7 +189,7 @@ export class YoGolfStack extends Stack {
     });
     dashboard.addWidgets(
       new cloudwatch.TextWidget({
-        markdown: '## YoGolf on AWS\nSearch Lambda -> DynamoDB tee-time cache -> provider adapters (mock unless in LIVE_PROVIDERS). Metrics are emitted per course x date lookup via EMF.',
+        markdown: '## YoGolf on AWS\nWebsite on S3 -> API Lambda (search, course, courses, geocode, places) -> DynamoDB tee-time cache -> real provider adapters. Metrics are emitted per course x date lookup via EMF.',
         width: 24,
         height: 2,
       })

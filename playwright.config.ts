@@ -7,13 +7,16 @@ export default defineConfig({
   fullyParallel: false,
   reporter: [['line']],
   use: {
-    baseURL: 'http://localhost:3000',
+    // BASE_URL runs the suite against another deployment (e.g. the AWS S3 site).
+    baseURL: process.env.BASE_URL ?? 'http://localhost:3000',
     viewport: { width: 1280, height: 900 },
   },
-  webServer: {
-    command: 'npm run dev',
-    url: 'http://localhost:3000',
-    reuseExistingServer: true,
-    timeout: 60_000,
-  },
+  webServer: process.env.BASE_URL
+    ? undefined
+    : {
+        command: 'npm run dev',
+        url: 'http://localhost:3000',
+        reuseExistingServer: true,
+        timeout: 60_000,
+      },
 });

@@ -110,4 +110,8 @@ export interface CourseResult {
   slots: TeeTimeSlot[];
   unavailable: boolean; // true = no live adapter, show booking link
   error?: string;
+  /** AWS build only: where these tee times came from (DynamoDB cache policy). */
+  freshness?: 'live' | 'cached' | 'stale' | 'unavailable';
+  /** AWS build only: age in seconds of the oldest data shown. */
+  checkedAgeSeconds?: number | null;
 }

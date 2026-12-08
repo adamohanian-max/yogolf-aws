@@ -14,7 +14,8 @@
     "ratings": "tsx scripts/fetch_ratings.ts",
     "audit": "tsx scripts/audit_coverage.ts",
     "build:data": "npm run directory && npm run seed && npm run audit",
-    "test": "playwright test"
+    "test": "playwright test",
+    "build:static": "tsx scripts/build_static.ts"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",

@@ -448,3 +448,9 @@ input[type="date"].control::-webkit-calendar-picker-indicator:hover { opacity: 0
   }
   .results { padding: 22px 20px 64px; }
 }
+
+/* AWS build: tee times served from the cache, or stale after a provider failure */
+.livedot.cached { color: var(--ink-soft, #4a5a52); }
+.livedot.cached::before { background: #5a7fb8; box-shadow: 0 0 0 3px rgba(90, 127, 184, 0.18); }
+.livedot.stale { color: #a0620a; }
+.livedot.stale::before { background: #d08a1e; box-shadow: 0 0 0 3px rgba(208, 138, 30, 0.2); }

@@ -55,3 +55,51 @@ export function coursesInRadius(
     .filter((x) => x.distanceMiles <= radiusMiles)
     .sort((a, b) => a.distanceMiles - b.distanceMiles);
 }
+
+let byId: Map<string, Course> | null = null;
+/** Course by id (for /api/course), any provider. */
+export function getCourseById(id: string): Course | null {
+  byId ??= new Map(getCatalog().map((c) => [c.id, c]));
+  return byId.get(id) ?? null;
+}
+
+/** Shape of lib/db.ts CatalogCourse (what /api/courses returns). */
+export interface CatalogHit {
+  id: string;
+  name: string;
+  town: string;
+  state: string;
+  lat: number;
+  lng: number;
+  google_rating: number | null;
+  google_reviews: number | null;
+  score: number;
+  booking_url: string;
+  website: string | null;
+}
+
+/**
+ * Port of lib/db.ts searchCatalog (SQL LIKE over name/town, ORDER BY score
+ * DESC, name, LIMIT) over the in-memory catalog. All catalog courses are public.
+ */
+export function searchCatalog(q: string, limit = 20, courses: Course[] = getCatalog()): CatalogHit[] {
+  const term = q.trim().toLowerCase();
+  if (term.length < 2) return [];
+  return courses
+    .filter((c) => c.name.toLowerCase().includes(term) || c.town.toLowerCase().includes(term))
+    .sort((a, b) => b.score - a.score || (a.name < b.name ? -1 : a.name > b.name ? 1 : 0))
+    .slice(0, limit)
+    .map((c) => ({
+      id: c.id,
+      name: c.name,
+      town: c.town,
+      state: c.state,
+      lat: c.lat,
+      lng: c.lng,
+      google_rating: c.google_rating,
+      google_reviews: c.google_reviews,
+      score: c.score,
+      booking_url: c.booking_url,
+      website: c.website,
+    }));
+}
