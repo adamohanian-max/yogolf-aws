@@ -1,5 +1,12 @@
 {
   "app": "npx tsx bin/app.ts",
-  "watch": { "include": ["bin", "lib", "lambda/src"] },
+  "profile": "personal",
+  "watch": {
+    "include": [
+      "bin",
+      "lib",
+      "lambda/src"
+    ]
+  },
   "context": {}
 }

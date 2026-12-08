@@ -1,11 +1,14 @@
 import * as path from 'path';
-import { ArnFormat, CfnOutput, Duration, RemovalPolicy, Stack, StackProps } from 'aws-cdk-lib';
+import { ArnFormat, CfnOutput, CfnResource, CustomResourceProvider, Duration, RemovalPolicy, Stack, StackProps } from 'aws-cdk-lib';
 import { Construct } from 'constructs';
+import * as cloudwatch from 'aws-cdk-lib/aws-cloudwatch';
 import * as dynamodb from 'aws-cdk-lib/aws-dynamodb';
 import * as iam from 'aws-cdk-lib/aws-iam';
 import * as lambda from 'aws-cdk-lib/aws-lambda';
 import * as logs from 'aws-cdk-lib/aws-logs';
 import { NodejsFunction, OutputFormat } from 'aws-cdk-lib/aws-lambda-nodejs';
+import * as s3 from 'aws-cdk-lib/aws-s3';
+import * as s3deploy from 'aws-cdk-lib/aws-s3-deployment';
 
 export class YoGolfStack extends Stack {
   constructor(scope: Construct, id: string, props?: StackProps) {
@@ -69,8 +72,11 @@ export class YoGolfStack extends Stack {
       logGroup,
       environment: {
         TABLE_NAME: table.tableName,
-        LIVE_PROVIDERS: '', // comma-separated allowlist; empty = mock only
-        MAX_LIVE_LOOKUPS: '20',
+        // Comma-separated allowlist of providers that make real outbound calls;
+        // empty = mock only. Set at deploy: npx cdk deploy -c liveProviders=chronogolf,foreup
+        LIVE_PROVIDERS: String(this.node.tryGetContext('liveProviders') ?? ''),
+        // Cap on real-provider calls per search (the function URL is public).
+        MAX_LIVE_LOOKUPS: String(this.node.tryGetContext('maxLiveLookups') ?? 20),
       },
       bundling: {
         format: OutputFormat.CJS,
@@ -82,18 +88,147 @@ export class YoGolfStack extends Stack {
       },
     });
 
-    // Public HTTPS endpoint, no API Gateway needed. CORS is GET-only; step 4
-    // narrows the allowed origin to the S3 website.
+    // ---- Static site -------------------------------------------------------
+    // S3 website hosting serves plain HTTP from a public bucket. Only object
+    // ACLs stay blocked; public access is granted by a bucket policy that
+    // allows s3:GetObject on this bucket's objects (publicReadAccess).
+    const site = new s3.Bucket(this, 'SiteBucket', {
+      websiteIndexDocument: 'index.html',
+      publicReadAccess: true,
+      blockPublicAccess: s3.BlockPublicAccess.BLOCK_ACLS_ONLY,
+      enforceSSL: false, // the S3 website endpoint is HTTP-only; enforceSSL would block it
+      removalPolicy: RemovalPolicy.DESTROY,
+      autoDeleteObjects: true, // empty the bucket on destroy so it can be deleted
+    });
+
+    // autoDeleteObjects runs a CDK helper Lambda. Give it a log group the stack
+    // owns, created before and deleted after the helper's last run, so no
+    // /aws/lambda/... group outlives `cdk destroy`.
+    const autoDelete = this.node.findChild('Custom::S3AutoDeleteObjectsCustomResourceProvider') as CustomResourceProvider;
+    const autoDeleteFn = autoDelete.node.findChild('Handler') as CfnResource;
+    const autoDeleteLogs = new logs.LogGroup(this, 'AutoDeleteLogs', {
+      logGroupName: `/aws/lambda/${autoDeleteFn.ref}`,
+      retention: logs.RetentionDays.ONE_DAY,
+      removalPolicy: RemovalPolicy.DESTROY,
+    });
+    site.node.findChild('AutoDeleteObjectsCustomResource').node.addDependency(autoDeleteLogs);
+    // Lambda delivers log lines asynchronously; a line arriving after the group
+    // is deleted would recreate it. Denying CreateLogGroup makes it drop instead.
+    autoDelete.addToRolePolicy({ Effect: 'Deny', Action: 'logs:CreateLogGroup', Resource: '*' });
+
+    // Public HTTPS endpoint, no API Gateway needed. Browsers may only call it
+    // from the site's own origin (CORS), with GET.
+    const siteOrigin = site.bucketWebsiteUrl; // http://<bucket>.s3-website-<region>.amazonaws.com
     const fnUrl = fn.addFunctionUrl({
       authType: lambda.FunctionUrlAuthType.NONE,
       cors: {
-        allowedOrigins: ['*'],
+        allowedOrigins: [siteOrigin],
         allowedMethods: [lambda.HttpMethod.GET],
         allowedHeaders: ['content-type'],
         maxAge: Duration.minutes(5),
       },
     });
 
+    // Upload site/ and write config.json with the function URL, so the page
+    // never hardcodes it. Its helper Lambda logs to a stack-owned group.
+    const deploySite = new s3deploy.BucketDeployment(this, 'DeploySite', {
+      destinationBucket: site,
+      sources: [
+        s3deploy.Source.asset(path.join(__dirname, '..', 'site')),
+        s3deploy.Source.jsonData('config.json', { apiUrl: fnUrl.url }),
+      ],
+      memoryLimit: 256,
+      logGroup: new logs.LogGroup(this, 'DeploySiteLogs', {
+        retention: logs.RetentionDays.ONE_DAY,
+        removalPolicy: RemovalPolicy.DESTROY,
+      }),
+    });
+    // Same late-log race as above: never let it recreate its log group.
+    deploySite.handlerRole.addToPrincipalPolicy(
+      new iam.PolicyStatement({ effect: iam.Effect.DENY, actions: ['logs:CreateLogGroup'], resources: ['*'] })
+    );
+
+    // ---- Observability -------------------------------------------------------
+    // Metrics come from EMF log lines (lambda/src/metrics.ts). SEARCH expressions
+    // graph every Provider value without listing providers here.
+    const NS = 'YoGolf';
+    const perProvider = (metric: string, stat: string, label: string) =>
+      new cloudwatch.MathExpression({
+        expression: `SEARCH('{${NS},Provider} MetricName="${metric}"', '${stat}', 60)`,
+        label,
+        period: Duration.minutes(1),
+      });
+    const total = (metric: string, statistic: string, label: string, color?: string) =>
+      new cloudwatch.Metric({ namespace: NS, metricName: metric, statistic, label, color, period: Duration.minutes(1) });
+
+    const timeoutRate = total('Timeout', 'Average', 'Timeout rate (share of provider calls)');
+    const timeoutAlarm = new cloudwatch.Alarm(this, 'ProviderTimeoutAlarm', {
+      alarmDescription: 'Half or more of provider calls are timing out (2 of the last 3 minutes)',
+      metric: timeoutRate,
+      threshold: 0.5,
+      comparisonOperator: cloudwatch.ComparisonOperator.GREATER_THAN_OR_EQUAL_TO_THRESHOLD,
+      evaluationPeriods: 3,
+      datapointsToAlarm: 2,
+      treatMissingData: cloudwatch.TreatMissingData.NOT_BREACHING, // no traffic is not an outage
+    });
+
+    const dashboardName = `${id}-${this.region}`;
+    const dashboard = new cloudwatch.Dashboard(this, 'Dashboard', {
+      dashboardName,
+      defaultInterval: Duration.hours(1),
+    });
+    dashboard.addWidgets(
+      new cloudwatch.TextWidget({
+        markdown: '## YoGolf on AWS\nSearch Lambda -> DynamoDB tee-time cache -> provider adapters (mock unless in LIVE_PROVIDERS). Metrics are emitted per course x date lookup via EMF.',
+        width: 24,
+        height: 2,
+      })
+    );
+    dashboard.addWidgets(
+      new cloudwatch.GraphWidget({ title: 'Provider latency p50 (ms)', left: [perProvider('LatencyMs', 'p50', '')], width: 8 }),
+      new cloudwatch.GraphWidget({ title: 'Provider latency p90 (ms)', left: [perProvider('LatencyMs', 'p90', '')], width: 8 }),
+      new cloudwatch.GraphWidget({ title: 'Provider timeouts', left: [perProvider('Timeout', 'Sum', '')], width: 8 })
+    );
+    dashboard.addWidgets(
+      new cloudwatch.GraphWidget({
+        title: 'Cache: hits vs stale served (all providers)',
+        left: [total('CacheHit', 'Sum', 'Fresh cache hits', '#2b5ea7'), total('StaleServed', 'Sum', 'Stale served', '#a0620a')],
+        right: [total('CacheHit', 'SampleCount', 'All lookups', '#7a7f7c')],
+        width: 12,
+      }),
+      new cloudwatch.AlarmWidget({ title: 'Timeout rate alarm', alarm: timeoutAlarm, width: 12 })
+    );
+    dashboard.addWidgets(
+      new cloudwatch.GraphWidget({
+        title: 'Search Lambda',
+        left: [fn.metricInvocations({ period: Duration.minutes(1) }), fn.metricErrors({ period: Duration.minutes(1) }), fn.metricThrottles({ period: Duration.minutes(1) })],
+        right: [fn.metricDuration({ statistic: 'p90', period: Duration.minutes(1) })],
+        width: 12,
+      }),
+      new cloudwatch.GraphWidget({
+        title: 'DynamoDB consumed capacity',
+        left: [table.metricConsumedReadCapacityUnits({ period: Duration.minutes(1) }), table.metricConsumedWriteCapacityUnits({ period: Duration.minutes(1) })],
+        width: 12,
+      })
+    );
+    dashboard.addWidgets(
+      new cloudwatch.LogQueryWidget({
+        title: 'Recent lookups (Logs Insights)',
+        logGroupNames: [logGroup.logGroupName],
+        queryLines: [
+          'fields @timestamp, Provider, Freshness, LatencyMs, Timeout',
+          'filter ispresent(Provider)',
+          'sort @timestamp desc',
+          'limit 50',
+        ],
+        width: 24,
+      })
+    );
+
+    new CfnOutput(this, 'SiteUrl', { value: siteOrigin });
+    new CfnOutput(this, 'DashboardUrl', {
+      value: `https://${this.region}.console.aws.amazon.com/cloudwatch/home?region=${this.region}#dashboards/dashboard/${dashboardName}`,
+    });
     new CfnOutput(this, 'ApiUrl', { value: fnUrl.url });
     new CfnOutput(this, 'TableName', { value: table.tableName });
   }

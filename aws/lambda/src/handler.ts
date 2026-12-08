@@ -1,10 +1,12 @@
 import type { LambdaFunctionURLEvent, LambdaFunctionURLResult } from 'aws-lambda';
 import { parseCriteriaParams } from '../../../lib/criteria';
 import { Semaphore, courseBase, filterSlots, listCourse, sortResults } from '../../../lib/search-core';
-import type { Adapter, CourseResult, SearchCriteria, TeeTimeSlot } from '../../../lib/types';
+import type { CourseResult, SearchCriteria, TeeTimeSlot } from '../../../lib/types';
 import { coursesInRadius, type InRadius } from './catalog';
 import { DynamoStore } from './dynamo-store';
-import { makeMockAdapter, parseMockMode, type MockMode } from './mock-adapter';
+import { logLookup } from './metrics';
+import { parseMockMode } from './mock-adapter';
+import { adapterFor, parseLiveProviders } from './registry';
 import { MemoryStore, resolveLookups, type CacheStore, type Freshness, type Lookup, type LookupOutcome } from './tee-cache';
 
 // Same limits as app/api/search/route.ts.
@@ -22,6 +24,8 @@ function providerGate(p: string): Semaphore {
 // Created once per container and reused by warm invocations. Without
 // TABLE_NAME (local runs) the cache lives in memory instead of DynamoDB.
 const store: CacheStore = process.env.TABLE_NAME ? new DynamoStore(process.env.TABLE_NAME) : new MemoryStore();
+// Providers allowed to make real outbound calls; all others use the mock.
+const liveProviders = parseLiveProviders(process.env.LIVE_PROVIDERS);
 
 export type CourseFreshness = Freshness;
 
@@ -38,11 +42,6 @@ function json(statusCode: number, body: unknown): LambdaFunctionURLResult {
     headers: { 'content-type': 'application/json', 'cache-control': 'no-store' },
     body: JSON.stringify(body),
   };
-}
-
-/** Which adapter serves a provider. Step 5 adds real adapters behind LIVE_PROVIDERS. */
-function adapterFor(_provider: string, mockMode: MockMode): { adapter: Adapter; source: 'mock' | 'live' } {
-  return { adapter: makeMockAdapter(mockMode), source: 'mock' };
 }
 
 /** Roll a course's per-date outcomes up into one status for the results list. */
@@ -72,7 +71,7 @@ export async function handler(event: LambdaFunctionURLEvent): Promise<LambdaFunc
 
   // One lookup per course x date, all resolved through the cache policy.
   const plan: { entry: InRadius; source: 'mock' | 'live'; lookups: Lookup[] }[] = liveEntries.map((entry) => {
-    const { adapter, source } = adapterFor(entry.course.provider, mockMode);
+    const { adapter, source } = adapterFor(entry.course.provider, liveProviders, mockMode);
     const provider = source === 'mock' ? 'mock' : entry.course.provider;
     const lookups = c.dates.map<Lookup>((date) => ({
       key: `tt:${entry.course.id}:${date}:${c.players}:${c.holes}`,
@@ -91,6 +90,7 @@ export async function handler(event: LambdaFunctionURLEvent): Promise<LambdaFunc
     {
       store,
       budget: { remaining: Number(process.env.MAX_LIVE_LOOKUPS ?? 20) },
+      onEvent: logLookup,
       onWriteError: (key, err) => console.warn(`cache write failed for ${key}: ${String(err)}`),
     }
   );
@@ -126,5 +126,5 @@ export async function handler(event: LambdaFunctionURLEvent): Promise<LambdaFunc
   const counts: Record<string, number> = { live: 0, cached: 0, stale: 0, unavailable: 0 };
   for (const o of outcomes) counts[o.freshness]++;
 
-  return json(200, { criteria: c, mockMode, total: inRadius.length, lookups: counts, results, elapsedMs: Date.now() - started });
+  return json(200, { criteria: c, mockMode, liveProviders: [...liveProviders], total: inRadius.length, lookups: counts, results, elapsedMs: Date.now() - started });
 }

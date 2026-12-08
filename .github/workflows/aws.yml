@@ -1,0 +1,51 @@
+name: AWS backend
+
+# Unit tests + CDK synth for the aws/ package on every push and pull request.
+# CI never deploys: there are no AWS credentials in this workflow. Synth works
+# without them because the stack pins only a region, not an account.
+on:
+  push:
+    paths:
+      - 'aws/**'
+      - 'lib/**'
+      - '.github/workflows/aws.yml'
+  pull_request:
+    paths:
+      - 'aws/**'
+      - 'lib/**'
+      - '.github/workflows/aws.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  test-and-synth:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: aws
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: aws/package-lock.json
+
+      - run: npm ci
+
+      - name: Type-check
+        run: npx tsc --noEmit
+
+      - name: Unit tests (cache policy, DynamoDB store, registry, metrics, bundle, stack assertions)
+        run: npm test
+
+      - name: CDK synth
+        run: npx cdk synth --quiet
+
+      - name: Upload synthesized template
+        uses: actions/upload-artifact@v4
+        with:
+          name: cloudformation-template
+          path: aws/cdk.out/YoGolfAws.template.json

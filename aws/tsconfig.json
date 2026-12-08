@@ -13,5 +13,5 @@
     "types": ["node"]
   },
   "include": ["bin", "lib", "lambda/src", "scripts", "test"],
-  "exclude": ["node_modules", "cdk.out"]
+  "exclude": ["node_modules", "cdk.out", "scripts/build-catalog.ts"]
 }
